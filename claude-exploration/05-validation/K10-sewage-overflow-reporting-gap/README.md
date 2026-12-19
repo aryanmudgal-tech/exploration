@@ -164,7 +164,7 @@ In EPA's file dated 2026-12-17, seven states that publish their own event-level 
 
 ## 9. Feasibility notes
 
-- **Volumes:** about 96 MB for everything; the whole pipeline ran in RUNTIME on a laptop with the Python standard library only.
+- **Volumes:** about 96 MB for everything; the whole pipeline ran in about 10 seconds on a laptop with the Python standard library only.
 - **Rate limits:** none met. Socrata served 56,545 rows in one unauthenticated request. ArcGIS pages at 1,000 records.
 - **Hardest step:** New York. Six header layouts in one workbook, three date formats, no incident id after March 2025, a month missing, latitude and longitude headers swapped in some sheets. Expect it to change again.
 - **What broke:** the Census API now asks for a key (the published CSV was used instead); Connecticut links carry revision tokens and file names are a year ahead of their contents; Indiana's file is ten years stale; EPA's extension memos are PDFs whose text does not extract; the North Carolina layer was rebuilt in November 2026, so identifiers may not be stable; Massachusetts was read from a third-party archive rather than the state portal.
