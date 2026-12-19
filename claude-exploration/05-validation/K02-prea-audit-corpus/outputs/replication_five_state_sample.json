@@ -1,0 +1,23 @@
+{
+ "reports": 84,
+ "summary_parsed": 84,
+ "zero_not_met": 82,
+ "not_met_distribution": {
+  "0": 82,
+  "1": 2
+ },
+ "any_exceeded": 45,
+ "five_plus_exceeded": 11,
+ "interim_date_present": 34,
+ "sa_table_parsed": 84,
+ "sa_allegations_sum": 472,
+ "sa_zero_reports": 20,
+ "sa_and_sh_zero_reports": 18,
+ "criminal_investigations_sum": 57,
+ "administrative_investigations_sum": 400,
+ "both_sum": 95,
+ "template": {
+  "oas": 83,
+  "legacy": 1
+ }
+}

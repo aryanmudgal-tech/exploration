@@ -1,0 +1,10 @@
+stratum,reports,zero_not_met,any_exceeded,median_exceeded,interim_report_present,median_day_one_population,median_onsite_span_days,sa_allegations_median,sa_allegations_sum,sa_zero_reports,sh_allegations_sum,both_zero_reports,substantiated_sa_admin_sum,reports_below_interview_minimum
+CA_Lockup,5,3,2,0,3,2,3,0.0,1,3,0,3,0,0
+CA_Prison,50,47,24,0,15,2550.0,4.0,16.5,1747,4,790,3,34,0
+IL_Jail,19,19,11,1,6,136,2,2,62,7,85,5,3,1
+NY_Prison,55,55,49,16,2,728,3,9,807,1,135,1,8,0
+OH_JuvenileFacility,24,24,2,0.0,2,23.0,1.0,0.0,29,13,22,9,2,0
+OK_Prison,23,23,21,11,2,1037,3,6,286,1,94,0,26,0
+TX_Jail,38,37,32,4.0,9,518.5,3.0,3.5,390,5,447,3,35,1
+WA_CommunityConfinement,18,18,11,1.0,5,42.5,2.0,0.5,17,9,8,6,6,0
+ALL,232,226,152,2,44,604.0,3.0,5,3339,43,1581,30,114,2

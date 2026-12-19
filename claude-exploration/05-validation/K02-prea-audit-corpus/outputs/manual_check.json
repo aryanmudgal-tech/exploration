@@ -1,0 +1,36 @@
+{
+ "method": "Ten reports chosen with a fixed random seed (one per stratum from single-block OAS reports, plus one legacy-template report and one report with an agency-level section). For each, the raw text regions were printed with a keyword viewer that does not use the parser patterns (scripts/05_manual_view.py) and compared by eye with the parser output. One further report was read in full while designing the parser.",
+ "reports_read": 10,
+ "scalar_fields_per_report": [
+  "interim report date",
+  "final report date",
+  "onsite start",
+  "onsite end",
+  "standards exceeded",
+  "standards met",
+  "standards not met",
+  "designated capacity",
+  "average daily population",
+  "population on day one",
+  "random confined-person interviews",
+  "targeted confined-person interviews",
+  "random staff interviews",
+  "specialized staff interviews",
+  "sexual abuse investigation files reviewed"
+ ],
+ "scalar_fields_total": 150,
+ "scalar_fields_verified_correct": 144,
+ "scalar_fields_wrong": 0,
+ "scalar_fields_not_extracted": 2,
+ "scalar_fields_not_checked_by_eye": 4,
+ "tables_per_report": 6,
+ "tables_total": 60,
+ "tables_all_cells_correct": 60,
+ "tables_wrong": 0,
+ "notes": [
+  "The 2 fields not extracted are targeted interviews and files reviewed in the legacy-template report (returned as missing, not as a wrong value).",
+  "The 4 fields not checked by eye are files reviewed in the first four reports viewed (the viewer did not show the answer line).",
+  "In 1 of the 10 reports a Total row differs from the sum of its two detail rows in the source document itself; the parser reproduces the document.",
+  "Selected radio buttons are drawings, not text; the payer field was checked separately by rendering 3 pages to images (3 of 3 matched the position heuristic)."
+ ]
+}

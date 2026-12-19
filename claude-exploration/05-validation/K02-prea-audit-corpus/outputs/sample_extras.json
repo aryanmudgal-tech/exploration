@@ -1,0 +1,137 @@
+{
+ "question_number_of_sexual_abuse_allegation_table_by_template_and_final_year": {
+  "legacy|q67|2024": 2,
+  "legacy|q67|2025": 2,
+  "legacy|q67|2026": 2,
+  "oas|q72|2024": 10,
+  "oas|q72|2025": 38,
+  "oas|q79|2025": 25,
+  "oas|q79|2026": 40,
+  "oas|q92|2022": 2,
+  "oas|q92|2023": 61,
+  "oas|q92|2024": 50
+ },
+ "distinct_layout_versions": 4,
+ "pages_per_report": {
+  "min": 98,
+  "median": 172,
+  "max": 285
+ },
+ "standards_exceeded_variance_between": {
+  "stratum": {
+   "groups": 8,
+   "n": 231,
+   "eta_squared": 0.655
+  },
+  "agency": {
+   "groups": 60,
+   "n": 231,
+   "eta_squared": 0.832
+  },
+  "auditor": {
+   "groups": 54,
+   "n": 231,
+   "eta_squared": 0.771
+  }
+ },
+ "crossing": {
+  "auditors": 55,
+  "auditors_seen_in_2plus_agencies": 14,
+  "agencies": 60,
+  "agencies_with_2plus_auditors": 12,
+  "reports_in_agencies_with_single_auditor": 68
+ },
+ "two_largest_single_agency_blocks": [
+  {
+   "reports": 51,
+   "auditors": 8,
+   "auditors_with_3plus_reports": 3,
+   "auditor_median_exceeded_min": 12,
+   "auditor_median_exceeded_max": 17,
+   "eta_squared_auditor_within_agency": 0.945
+  },
+  {
+   "reports": 34,
+   "auditors": 12,
+   "auditors_with_3plus_reports": 5,
+   "auditor_median_exceeded_min": 0,
+   "auditor_median_exceeded_max": 1,
+   "eta_squared_auditor_within_agency": 0.373
+  }
+ ],
+ "sa_admin_outcomes_by_stratum": {
+  "CA_Lockup": {
+   "ongoing": 0,
+   "unfounded": 1,
+   "unsubstantiated": 0,
+   "substantiated": 0,
+   "ongoing_pct": 0.0,
+   "substantiated_pct_of_closed": 0.0
+  },
+  "CA_Prison": {
+   "ongoing": 692,
+   "unfounded": 177,
+   "unsubstantiated": 828,
+   "substantiated": 34,
+   "ongoing_pct": 40.0,
+   "substantiated_pct_of_closed": 3.3
+  },
+  "IL_Jail": {
+   "ongoing": 1,
+   "unfounded": 23,
+   "unsubstantiated": 9,
+   "substantiated": 3,
+   "ongoing_pct": 2.8,
+   "substantiated_pct_of_closed": 8.6
+  },
+  "NY_Prison": {
+   "ongoing": 489,
+   "unfounded": 66,
+   "unsubstantiated": 253,
+   "substantiated": 8,
+   "ongoing_pct": 59.9,
+   "substantiated_pct_of_closed": 2.4
+  },
+  "OH_JuvenileFacility": {
+   "ongoing": 11,
+   "unfounded": 4,
+   "unsubstantiated": 12,
+   "substantiated": 2,
+   "ongoing_pct": 37.9,
+   "substantiated_pct_of_closed": 11.1
+  },
+  "OK_Prison": {
+   "ongoing": 61,
+   "unfounded": 60,
+   "unsubstantiated": 61,
+   "substantiated": 26,
+   "ongoing_pct": 29.3,
+   "substantiated_pct_of_closed": 17.7
+  },
+  "TX_Jail": {
+   "ongoing": 45,
+   "unfounded": 172,
+   "unsubstantiated": 135,
+   "substantiated": 35,
+   "ongoing_pct": 11.6,
+   "substantiated_pct_of_closed": 10.2
+  },
+  "WA_CommunityConfinement": {
+   "ongoing": 3,
+   "unfounded": 1,
+   "unsubstantiated": 7,
+   "substantiated": 6,
+   "ongoing_pct": 17.6,
+   "substantiated_pct_of_closed": 42.9
+  }
+ },
+ "completed_rows_in_sampled_strata": 244,
+ "completed_rows_without_report_in_zip": 12,
+ "share_final_within_90_days_of_onsite_end": 78.0,
+ "onsite_end_month_of_completed_rows_without_report": {
+  "2022-08": 1,
+  "2026-02": 1,
+  "2026-03": 3,
+  "2026-10": 7
+ }
+}

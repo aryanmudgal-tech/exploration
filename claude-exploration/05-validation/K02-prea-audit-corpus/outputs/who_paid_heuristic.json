@@ -1,0 +1,19 @@
+{
+ "who_paid_heuristic": {
+  "government_employer_or_consortium": 36,
+  "third_party_entity": 102,
+  "facility_or_parent_agency": 87,
+  "not_oas_or_missing": 6,
+  "other": 1
+ },
+ "by_directory_third_party_field": {
+  "facility_or_parent_agency|contractor_listed": 18,
+  "facility_or_parent_agency|no_contractor_listed": 69,
+  "government_employer_or_consortium|contractor_listed": 23,
+  "government_employer_or_consortium|no_contractor_listed": 13,
+  "not_oas_or_missing|contractor_listed": 6,
+  "other|contractor_listed": 1,
+  "third_party_entity|contractor_listed": 101,
+  "third_party_entity|no_contractor_listed": 1
+ }
+}

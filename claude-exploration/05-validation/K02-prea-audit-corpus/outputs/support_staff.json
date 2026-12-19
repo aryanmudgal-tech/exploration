@@ -1,0 +1,9 @@
+{
+ "oas_reports": 226,
+ "certified_auditor_support|no": 136,
+ "certified_auditor_support|not_found": 58,
+ "certified_auditor_support|yes": 32,
+ "non_certified_support|no": 96,
+ "non_certified_support|not_found": 62,
+ "non_certified_support|yes": 68
+}

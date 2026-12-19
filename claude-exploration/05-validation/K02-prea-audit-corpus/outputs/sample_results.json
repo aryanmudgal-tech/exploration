@@ -1,0 +1,1228 @@
+{
+ "n_reports": 232,
+ "by_stratum_n": {
+  "CA_Lockup": 5,
+  "CA_Prison": 50,
+  "IL_Jail": 19,
+  "NY_Prison": 55,
+  "OH_JuvenileFacility": 24,
+  "OK_Prison": 23,
+  "TX_Jail": 38,
+  "WA_CommunityConfinement": 18
+ },
+ "template": {
+  "oas": 226,
+  "legacy": 6
+ },
+ "oas_reports_with_agency_level_section": 5,
+ "final_report_year": {
+  "2022": 2,
+  "2023": 61,
+  "2024": 62,
+  "2025": 65,
+  "2026": 42
+ },
+ "distinct_auditors_in_sample": 55,
+ "distinct_agencies_in_sample": 60,
+ "directory_join_missing": 0,
+ "standards_determined_per_report": {
+  "35": 5,
+  "45": 179,
+  "51": 5,
+  "None": 1,
+  "43": 24,
+  "41": 18
+ },
+ "standards": {
+  "parsed": {
+   "k": 231,
+   "n": 232,
+   "pct": 99.6
+  },
+  "zero_not_met": {
+   "k": 226,
+   "n": 231,
+   "pct": 97.8
+  },
+  "not_met_distribution": {
+   "16": 2,
+   "0": 226,
+   "4": 1,
+   "3": 1,
+   "28": 1
+  },
+  "any_exceeded": {
+   "k": 152,
+   "n": 231,
+   "pct": 65.8
+  },
+  "five_plus_exceeded": {
+   "k": 93,
+   "n": 231,
+   "pct": 40.3
+  },
+  "exceeded_quantiles": {
+   "n": 231,
+   "p0": 0,
+   "p10": 0,
+   "p25": 0,
+   "p50": 2,
+   "p75": 11,
+   "p90": 17,
+   "p100": 22,
+   "mean": 5.7,
+   "sum": 1322
+  },
+  "exceeded_hist": {
+   "0": 79,
+   "1": 18,
+   "2": 19,
+   "3": 11,
+   "4": 11,
+   "5": 9,
+   "6": 8,
+   "7": 7,
+   "8": 3,
+   "9": 2,
+   "10": 3,
+   "11": 3,
+   "12": 3,
+   "13": 3,
+   "14": 6,
+   "15": 3,
+   "16": 15,
+   "17": 13,
+   "18": 13,
+   "20": 2
+  },
+  "summary_equals_determination_lines_oas": {
+   "k": 226,
+   "n": 226,
+   "pct": 100.0
+  }
+ },
+ "corrective_action": {
+  "interim_report_date_present": {
+   "k": 44,
+   "n": 232,
+   "pct": 19.0
+  },
+  "by_stratum": {
+   "CA_Lockup": {
+    "k": 3,
+    "n": 5,
+    "pct": 60.0
+   },
+   "CA_Prison": {
+    "k": 15,
+    "n": 50,
+    "pct": 30.0
+   },
+   "IL_Jail": {
+    "k": 6,
+    "n": 19,
+    "pct": 31.6
+   },
+   "NY_Prison": {
+    "k": 2,
+    "n": 55,
+    "pct": 3.6
+   },
+   "OH_JuvenileFacility": {
+    "k": 2,
+    "n": 24,
+    "pct": 8.3
+   },
+   "OK_Prison": {
+    "k": 2,
+    "n": 23,
+    "pct": 8.7
+   },
+   "TX_Jail": {
+    "k": 9,
+    "n": 38,
+    "pct": 23.7
+   },
+   "WA_CommunityConfinement": {
+    "k": 5,
+    "n": 18,
+    "pct": 27.8
+   }
+  },
+  "narrative_has_verification_section_given_interim": {
+   "k": 4,
+   "n": 44,
+   "pct": 9.1
+  },
+  "narrative_has_verification_section_given_no_interim": {
+   "k": 0,
+   "n": 188,
+   "pct": 0.0
+  },
+  "days_onsite_end_to_final_quantiles": {
+   "n": 232,
+   "p0": 1,
+   "p10": 26,
+   "p25": 35,
+   "p50": 45,
+   "p75": 76,
+   "p90": 251,
+   "p100": 390,
+   "mean": 86.4,
+   "sum": 20043
+  },
+  "days_onsite_end_to_final_with_interim": {
+   "n": 44,
+   "p0": 20,
+   "p10": 71,
+   "p25": 144,
+   "p50": 223,
+   "p75": 255,
+   "p90": 286,
+   "p100": 335,
+   "mean": 200.1,
+   "sum": 8805
+  },
+  "days_onsite_end_to_final_without_interim": {
+   "n": 188,
+   "p0": 1,
+   "p10": 24,
+   "p25": 34,
+   "p50": 43,
+   "p75": 50,
+   "p90": 79,
+   "p100": 390,
+   "mean": 59.8,
+   "sum": 11238
+  }
+ },
+ "population_day_one": {
+  "all": {
+   "n": 232,
+   "p0": 0,
+   "p10": 25,
+   "p25": 119,
+   "p50": 607,
+   "p75": 1211,
+   "p90": 2633,
+   "p100": 4833,
+   "mean": 933.4,
+   "sum": 216540
+  },
+  "zero_population_on_day_one": 3,
+  "by_stratum": {
+   "CA_Lockup": {
+    "n": 5,
+    "p0": 0,
+    "p10": 0,
+    "p25": 1,
+    "p50": 2,
+    "p75": 5,
+    "p90": 6,
+    "p100": 6,
+    "mean": 2.8,
+    "sum": 14
+   },
+   "CA_Prison": {
+    "n": 50,
+    "p0": 72,
+    "p10": 359,
+    "p25": 1231,
+    "p50": 2537,
+    "p75": 3128,
+    "p90": 3830,
+    "p100": 4833,
+    "mean": 2281.9,
+    "sum": 114094
+   },
+   "IL_Jail": {
+    "n": 19,
+    "p0": 0,
+    "p10": 23,
+    "p25": 48,
+    "p50": 136,
+    "p75": 286,
+    "p90": 338,
+    "p100": 505,
+    "mean": 174.7,
+    "sum": 3320
+   },
+   "NY_Prison": {
+    "n": 55,
+    "p0": 119,
+    "p10": 239,
+    "p25": 493,
+    "p50": 728,
+    "p75": 1135,
+    "p90": 1438,
+    "p100": 1841,
+    "mean": 815.9,
+    "sum": 44876
+   },
+   "OH_JuvenileFacility": {
+    "n": 24,
+    "p0": 9,
+    "p10": 11,
+    "p25": 18,
+    "p50": 26,
+    "p75": 49,
+    "p90": 134,
+    "p100": 159,
+    "mean": 47.1,
+    "sum": 1131
+   },
+   "OK_Prison": {
+    "n": 23,
+    "p0": 452,
+    "p10": 684,
+    "p25": 836,
+    "p50": 1037,
+    "p75": 1266,
+    "p90": 1678,
+    "p100": 2611,
+    "mean": 1130.8,
+    "sum": 26008
+   },
+   "TX_Jail": {
+    "n": 38,
+    "p0": 46,
+    "p10": 136,
+    "p25": 281,
+    "p50": 514,
+    "p75": 951,
+    "p90": 1196,
+    "p100": 2421,
+    "mean": 687.1,
+    "sum": 26110
+   },
+   "WA_CommunityConfinement": {
+    "n": 18,
+    "p0": 10,
+    "p10": 22,
+    "p25": 28,
+    "p50": 40,
+    "p75": 69,
+    "p90": 83,
+    "p100": 170,
+    "mean": 54.8,
+    "sum": 987
+   }
+  }
+ },
+ "adp_12m": {
+  "all": {
+   "n": 232,
+   "p0": 0,
+   "p10": 23,
+   "p25": 122,
+   "p50": 601,
+   "p75": 1206,
+   "p90": 2734,
+   "p100": 4625,
+   "mean": 940.5,
+   "sum": 218200
+  }
+ },
+ "onsite_days_span": {
+  "hist": {
+   "1": 25,
+   "2": 52,
+   "3": 102,
+   "4": 42,
+   "5": 5,
+   "6": 2,
+   "10": 1,
+   "32": 1,
+   "94": 1,
+   "96": 1
+  },
+  "by_stratum_median": {
+   "CA_Lockup": 3,
+   "CA_Prison": 4,
+   "IL_Jail": 2,
+   "NY_Prison": 3,
+   "OH_JuvenileFacility": 1,
+   "OK_Prison": 3,
+   "TX_Jail": 3,
+   "WA_CommunityConfinement": 2
+  },
+  "report_dates_equal_directory_dates": {
+   "k": 232,
+   "n": 232,
+   "pct": 100.0
+  }
+ },
+ "allegations_12m": {
+  "all": {
+   "n": 232,
+   "sa_stated": 231,
+   "sh_stated": 231,
+   "sa_zero": {
+    "k": 43,
+    "n": 231,
+    "pct": 18.6
+   },
+   "sh_zero": {
+    "k": 78,
+    "n": 231,
+    "pct": 33.8
+   },
+   "both_zero": {
+    "k": 30,
+    "n": 231,
+    "pct": 13.0
+   },
+   "sa_quantiles": {
+    "n": 231,
+    "p0": 0,
+    "p10": 0,
+    "p25": 1,
+    "p50": 5,
+    "p75": 16,
+    "p90": 36,
+    "p100": 317,
+    "mean": 14.5,
+    "sum": 3339
+   },
+   "sh_quantiles": {
+    "n": 231,
+    "p0": 0,
+    "p10": 0,
+    "p25": 0,
+    "p50": 2,
+    "p75": 5,
+    "p90": 14,
+    "p100": 115,
+    "mean": 6.8,
+    "sum": 1581
+   }
+  },
+  "by_stratum": {
+   "CA_Lockup": {
+    "n": 5,
+    "sa_stated": 4,
+    "sh_stated": 4,
+    "sa_zero": {
+     "k": 3,
+     "n": 4,
+     "pct": 75.0
+    },
+    "sh_zero": {
+     "k": 4,
+     "n": 4,
+     "pct": 100.0
+    },
+    "both_zero": {
+     "k": 3,
+     "n": 4,
+     "pct": 75.0
+    },
+    "sa_quantiles": {
+     "n": 4,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 0,
+     "p90": 1,
+     "p100": 1,
+     "mean": 0.2,
+     "sum": 1
+    },
+    "sh_quantiles": {
+     "n": 4,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 0,
+     "p90": 0,
+     "p100": 0,
+     "mean": 0.0,
+     "sum": 0
+    }
+   },
+   "CA_Prison": {
+    "n": 50,
+    "sa_stated": 50,
+    "sh_stated": 50,
+    "sa_zero": {
+     "k": 4,
+     "n": 50,
+     "pct": 8.0
+    },
+    "sh_zero": {
+     "k": 8,
+     "n": 50,
+     "pct": 16.0
+    },
+    "both_zero": {
+     "k": 3,
+     "n": 50,
+     "pct": 6.0
+    },
+    "sa_quantiles": {
+     "n": 50,
+     "p0": 0,
+     "p10": 2,
+     "p25": 6,
+     "p50": 16,
+     "p75": 46,
+     "p90": 76,
+     "p100": 317,
+     "mean": 34.9,
+     "sum": 1747
+    },
+    "sh_quantiles": {
+     "n": 50,
+     "p0": 0,
+     "p10": 0,
+     "p25": 3,
+     "p50": 6,
+     "p75": 18,
+     "p90": 41,
+     "p100": 115,
+     "mean": 15.8,
+     "sum": 790
+    }
+   },
+   "IL_Jail": {
+    "n": 19,
+    "sa_stated": 19,
+    "sh_stated": 19,
+    "sa_zero": {
+     "k": 7,
+     "n": 19,
+     "pct": 36.8
+    },
+    "sh_zero": {
+     "k": 5,
+     "n": 19,
+     "pct": 26.3
+    },
+    "both_zero": {
+     "k": 5,
+     "n": 19,
+     "pct": 26.3
+    },
+    "sa_quantiles": {
+     "n": 19,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 2,
+     "p75": 3,
+     "p90": 7,
+     "p100": 26,
+     "mean": 3.3,
+     "sum": 62
+    },
+    "sh_quantiles": {
+     "n": 19,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 1,
+     "p75": 4,
+     "p90": 7,
+     "p100": 35,
+     "mean": 4.5,
+     "sum": 85
+    }
+   },
+   "NY_Prison": {
+    "n": 55,
+    "sa_stated": 55,
+    "sh_stated": 55,
+    "sa_zero": {
+     "k": 1,
+     "n": 55,
+     "pct": 1.8
+    },
+    "sh_zero": {
+     "k": 15,
+     "n": 55,
+     "pct": 27.3
+    },
+    "both_zero": {
+     "k": 1,
+     "n": 55,
+     "pct": 1.8
+    },
+    "sa_quantiles": {
+     "n": 55,
+     "p0": 0,
+     "p10": 2,
+     "p25": 5,
+     "p50": 9,
+     "p75": 23,
+     "p90": 38,
+     "p100": 49,
+     "mean": 14.7,
+     "sum": 807
+    },
+    "sh_quantiles": {
+     "n": 55,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 2,
+     "p75": 4,
+     "p90": 6,
+     "p100": 14,
+     "mean": 2.5,
+     "sum": 135
+    }
+   },
+   "OH_JuvenileFacility": {
+    "n": 24,
+    "sa_stated": 24,
+    "sh_stated": 24,
+    "sa_zero": {
+     "k": 13,
+     "n": 24,
+     "pct": 54.2
+    },
+    "sh_zero": {
+     "k": 17,
+     "n": 24,
+     "pct": 70.8
+    },
+    "both_zero": {
+     "k": 9,
+     "n": 24,
+     "pct": 37.5
+    },
+    "sa_quantiles": {
+     "n": 24,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 1,
+     "p90": 4,
+     "p100": 8,
+     "mean": 1.2,
+     "sum": 29
+    },
+    "sh_quantiles": {
+     "n": 24,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 1,
+     "p90": 3,
+     "p100": 8,
+     "mean": 0.9,
+     "sum": 22
+    }
+   },
+   "OK_Prison": {
+    "n": 23,
+    "sa_stated": 23,
+    "sh_stated": 23,
+    "sa_zero": {
+     "k": 1,
+     "n": 23,
+     "pct": 4.3
+    },
+    "sh_zero": {
+     "k": 8,
+     "n": 23,
+     "pct": 34.8
+    },
+    "both_zero": {
+     "k": 0,
+     "n": 23,
+     "pct": 0.0
+    },
+    "sa_quantiles": {
+     "n": 23,
+     "p0": 0,
+     "p10": 1,
+     "p25": 3,
+     "p50": 6,
+     "p75": 19,
+     "p90": 28,
+     "p100": 62,
+     "mean": 12.4,
+     "sum": 286
+    },
+    "sh_quantiles": {
+     "n": 23,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 2,
+     "p75": 2,
+     "p90": 7,
+     "p100": 34,
+     "mean": 4.1,
+     "sum": 94
+    }
+   },
+   "TX_Jail": {
+    "n": 38,
+    "sa_stated": 38,
+    "sh_stated": 38,
+    "sa_zero": {
+     "k": 5,
+     "n": 38,
+     "pct": 13.2
+    },
+    "sh_zero": {
+     "k": 10,
+     "n": 38,
+     "pct": 26.3
+    },
+    "both_zero": {
+     "k": 3,
+     "n": 38,
+     "pct": 7.9
+    },
+    "sa_quantiles": {
+     "n": 38,
+     "p0": 0,
+     "p10": 0,
+     "p25": 1,
+     "p50": 3,
+     "p75": 12,
+     "p90": 22,
+     "p100": 141,
+     "mean": 10.3,
+     "sum": 390
+    },
+    "sh_quantiles": {
+     "n": 38,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 2,
+     "p75": 7,
+     "p90": 14,
+     "p100": 108,
+     "mean": 11.8,
+     "sum": 447
+    }
+   },
+   "WA_CommunityConfinement": {
+    "n": 18,
+    "sa_stated": 18,
+    "sh_stated": 18,
+    "sa_zero": {
+     "k": 9,
+     "n": 18,
+     "pct": 50.0
+    },
+    "sh_zero": {
+     "k": 11,
+     "n": 18,
+     "pct": 61.1
+    },
+    "both_zero": {
+     "k": 6,
+     "n": 18,
+     "pct": 33.3
+    },
+    "sa_quantiles": {
+     "n": 18,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 2,
+     "p90": 2,
+     "p100": 4,
+     "mean": 0.9,
+     "sum": 17
+    },
+    "sh_quantiles": {
+     "n": 18,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 1,
+     "p90": 1,
+     "p100": 2,
+     "mean": 0.4,
+     "sum": 8
+    }
+   }
+  },
+  "by_population_band": {
+   "0-0": {
+    "n": 3,
+    "sa_stated": 3,
+    "sh_stated": 3,
+    "sa_zero": {
+     "k": 3,
+     "n": 3,
+     "pct": 100.0
+    },
+    "sh_zero": {
+     "k": 3,
+     "n": 3,
+     "pct": 100.0
+    },
+    "both_zero": {
+     "k": 3,
+     "n": 3,
+     "pct": 100.0
+    },
+    "sa_quantiles": {
+     "n": 3,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 0,
+     "p90": 0,
+     "p100": 0,
+     "mean": 0.0,
+     "sum": 0
+    },
+    "sh_quantiles": {
+     "n": 3,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 0,
+     "p90": 0,
+     "p100": 0,
+     "mean": 0.0,
+     "sum": 0
+    }
+   },
+   "1-50": {
+    "n": 38,
+    "sa_stated": 37,
+    "sh_stated": 37,
+    "sa_zero": {
+     "k": 23,
+     "n": 37,
+     "pct": 62.2
+    },
+    "sh_zero": {
+     "k": 28,
+     "n": 37,
+     "pct": 75.7
+    },
+    "both_zero": {
+     "k": 19,
+     "n": 37,
+     "pct": 51.4
+    },
+    "sa_quantiles": {
+     "n": 37,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 1,
+     "p90": 2,
+     "p100": 4,
+     "mean": 0.6,
+     "sum": 23
+    },
+    "sh_quantiles": {
+     "n": 37,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 0,
+     "p75": 0,
+     "p90": 1,
+     "p100": 8,
+     "mean": 0.6,
+     "sum": 21
+    }
+   },
+   "51-250": {
+    "n": 35,
+    "sa_stated": 35,
+    "sh_stated": 35,
+    "sa_zero": {
+     "k": 11,
+     "n": 35,
+     "pct": 31.4
+    },
+    "sh_zero": {
+     "k": 17,
+     "n": 35,
+     "pct": 48.6
+    },
+    "both_zero": {
+     "k": 6,
+     "n": 35,
+     "pct": 17.1
+    },
+    "sa_quantiles": {
+     "n": 35,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 1,
+     "p75": 3,
+     "p90": 5,
+     "p100": 8,
+     "mean": 2.0,
+     "sum": 69
+    },
+    "sh_quantiles": {
+     "n": 35,
+     "p0": 0,
+     "p10": 0,
+     "p25": 0,
+     "p50": 1,
+     "p75": 1,
+     "p90": 3,
+     "p100": 13,
+     "mean": 1.3,
+     "sum": 47
+    }
+   },
+   "251-1000": {
+    "n": 81,
+    "sa_stated": 81,
+    "sh_stated": 81,
+    "sa_zero": {
+     "k": 5,
+     "n": 81,
+     "pct": 6.2
+    },
+    "sh_zero": {
+     "k": 19,
+     "n": 81,
+     "pct": 23.5
+    },
+    "both_zero": {
+     "k": 2,
+     "n": 81,
+     "pct": 2.5
+    },
+    "sa_quantiles": {
+     "n": 81,
+     "p0": 0,
+     "p10": 1,
+     "p25": 2,
+     "p50": 5,
+     "p75": 9,
+     "p90": 24,
+     "p100": 48,
+     "mean": 8.4,
+     "sum": 680
+    },
+    "sh_quantiles": {
+     "n": 81,
+     "p0": 0,
+     "p10": 0,
+     "p25": 1,
+     "p50": 2,
+     "p75": 5,
+     "p90": 7,
+     "p100": 108,
+     "mean": 6.3,
+     "sum": 512
+    }
+   },
+   "1001-up": {
+    "n": 75,
+    "sa_stated": 75,
+    "sh_stated": 75,
+    "sa_zero": {
+     "k": 1,
+     "n": 75,
+     "pct": 1.3
+    },
+    "sh_zero": {
+     "k": 11,
+     "n": 75,
+     "pct": 14.7
+    },
+    "both_zero": {
+     "k": 0,
+     "n": 75,
+     "pct": 0.0
+    },
+    "sa_quantiles": {
+     "n": 75,
+     "p0": 0,
+     "p10": 6,
+     "p25": 11,
+     "p50": 20,
+     "p75": 38,
+     "p90": 73,
+     "p100": 317,
+     "mean": 34.2,
+     "sum": 2567
+    },
+    "sh_quantiles": {
+     "n": 75,
+     "p0": 0,
+     "p10": 0,
+     "p25": 2,
+     "p50": 4,
+     "p75": 14,
+     "p90": 39,
+     "p100": 115,
+     "mean": 13.3,
+     "sum": 1001
+    }
+   }
+  },
+  "sa_inmate_on_inmate_sum": 1578,
+  "sa_staff_on_inmate_sum": 1761,
+  "sh_inmate_on_inmate_sum": 758,
+  "sh_staff_on_inmate_sum": 834
+ },
+ "investigations_sa": {
+  "allegations": 3339,
+  "criminal": 537,
+  "administrative": 1961,
+  "both": 1665
+ },
+ "investigations_sh": {
+  "allegations": 1581,
+  "criminal": 73,
+  "administrative": 1254,
+  "both": 337
+ },
+ "admin_outcomes_sa": {
+  "ongoing": {
+   "n": 1302,
+   "pct": 40.4
+  },
+  "unfounded": {
+   "n": 504,
+   "pct": 15.6
+  },
+  "unsubstantiated": {
+   "n": 1305,
+   "pct": 40.5
+  },
+  "substantiated": {
+   "n": 114,
+   "pct": 3.5
+  }
+ },
+ "admin_outcomes_sh": {
+  "ongoing": {
+   "n": 494,
+   "pct": 32.2
+  },
+  "unfounded": {
+   "n": 343,
+   "pct": 22.4
+  },
+  "unsubstantiated": {
+   "n": 595,
+   "pct": 38.8
+  },
+  "substantiated": {
+   "n": 101,
+   "pct": 6.6
+  }
+ },
+ "criminal_outcomes_sa": {
+  "ongoing": 891,
+  "referred_for_prosecution": 141,
+  "indicted_or_case_filed": 10,
+  "convicted_or_adjudicated": 4,
+  "acquitted": 2
+ },
+ "criminal_outcomes_sh": {
+  "ongoing": 180,
+  "referred_for_prosecution": 4,
+  "indicted_or_case_filed": 0,
+  "convicted_or_adjudicated": 0,
+  "acquitted": 0
+ },
+ "reports_with_any_substantiated_sa": {
+  "k": 58,
+  "n": 232,
+  "pct": 25.0
+ },
+ "table_consistency": {
+  "cells_status": {
+   "sa_admin_outcomes|ok": 220,
+   "sa_admin_outcomes|ok_total_differs_from_row_sum": 11,
+   "sa_admin_outcomes|ok_with_unstated_cells": 1,
+   "sa_criminal_outcomes|ok": 218,
+   "sa_criminal_outcomes|ok_total_differs_from_row_sum": 8,
+   "sa_criminal_outcomes|ok_with_unstated_cells": 6,
+   "sa_overview|ok": 222,
+   "sa_overview|ok_total_differs_from_row_sum": 8,
+   "sa_overview|ok_with_unstated_cells": 2,
+   "sh_admin_outcomes|ok": 227,
+   "sh_admin_outcomes|ok_total_differs_from_row_sum": 4,
+   "sh_admin_outcomes|ok_with_unstated_cells": 1,
+   "sh_criminal_outcomes|ok": 229,
+   "sh_criminal_outcomes|ok_total_differs_from_row_sum": 2,
+   "sh_criminal_outcomes|ok_with_unstated_cells": 1,
+   "sh_overview|ok": 226,
+   "sh_overview|ok_total_differs_from_row_sum": 5,
+   "sh_overview|ok_with_unstated_cells": 1
+  },
+  "reports_with_a_total_row_that_differs_from_its_row_sum": {
+   "k": 33,
+   "n": 232,
+   "pct": 14.2
+  },
+  "reports_with_X_or_non_numeric_cells": {
+   "k": 7,
+   "n": 232,
+   "pct": 3.0
+  },
+  "sa_allegations_exceed_criminal_plus_admin_plus_both": {
+   "k": 11,
+   "n": 230,
+   "pct": 4.8
+  },
+  "sa_allegations_exceed_max_single_reading": {
+   "k": 11,
+   "n": 232,
+   "pct": 4.7
+  },
+  "sa_allegations_vs_sum_of_all_outcomes": {
+   "comparable": 228,
+   "equal": 117,
+   "allegations_higher": 20,
+   "outcomes_higher": 91
+  }
+ },
+ "handbook_checks": {
+  "comparable": 226,
+  "below_overall_minimum": 9,
+  "below_minimum_and_below_population": 2,
+  "random_staff_below_12": 23,
+  "random_staff_comparable": 232,
+  "onsite_span_below_table6_estimate": 66,
+  "by_stratum": {
+   "CA_Lockup": {
+    "comparable": 5,
+    "below_minimum_and_below_population": 0,
+    "onsite_span_below_table6_estimate": 2
+   },
+   "CA_Prison": {
+    "comparable": 47,
+    "below_minimum_and_below_population": 0,
+    "onsite_span_below_table6_estimate": 7
+   },
+   "IL_Jail": {
+    "comparable": 19,
+    "below_minimum_and_below_population": 1,
+    "onsite_span_below_table6_estimate": 9
+   },
+   "NY_Prison": {
+    "comparable": 53,
+    "below_minimum_and_below_population": 0,
+    "onsite_span_below_table6_estimate": 10
+   },
+   "OH_JuvenileFacility": {
+    "comparable": 24,
+    "below_minimum_and_below_population": 0,
+    "onsite_span_below_table6_estimate": 20
+   },
+   "OK_Prison": {
+    "comparable": 22,
+    "below_minimum_and_below_population": 0,
+    "onsite_span_below_table6_estimate": 7
+   },
+   "TX_Jail": {
+    "comparable": 38,
+    "below_minimum_and_below_population": 1,
+    "onsite_span_below_table6_estimate": 4
+   },
+   "WA_CommunityConfinement": {
+    "comparable": 18,
+    "below_minimum_and_below_population": 0,
+    "onsite_span_below_table6_estimate": 7
+   }
+  }
+ },
+ "sample_auditor_concentration": {
+  "distinct": 55,
+  "top5_share_pct": 43.5
+ },
+ "third_party_contractor_listed_in_directory": {
+  "k": 149,
+  "n": 232,
+  "pct": 64.2
+ },
+ "bjs_comparison": {
+  "NY_state_prison_system": {
+   "audit_corpus_latest_per_facility": {
+    "facilities": 42,
+    "reports_in_stratum_for_agency": 51,
+    "sa_allegations_sum": 675,
+    "sh_allegations_sum": 86,
+    "sa_unstated": 0,
+    "day_one_population_sum": 33533,
+    "substantiated_sa_admin_sum": 8,
+    "onsite_end_range": [
+     "2023-04-27",
+     "2026-09-17"
+    ]
+   },
+   "bjs_ssv_2022": {
+    "prisoners_in_custody": 31172,
+    "abuse_type_allegations(nonconsensual+abusive contact+staff sexual misconduct)": 478,
+    "harassment_allegations": 134,
+    "substantiated_abuse_type": 2
+   }
+  },
+  "CA_state_prison_system": {
+   "audit_corpus_latest_per_facility": {
+    "facilities": 31,
+    "reports_in_stratum_for_agency": 34,
+    "sa_allegations_sum": 1380,
+    "sh_allegations_sum": 540,
+    "sa_unstated": 0,
+    "day_one_population_sum": 90396,
+    "substantiated_sa_admin_sum": 29,
+    "onsite_end_range": [
+     "2022-10-20",
+     "2026-01-15"
+    ]
+   },
+   "bjs_ssv_2022": {
+    "prisoners_in_custody": 95707,
+    "abuse_type_allegations(nonconsensual+abusive contact+staff sexual misconduct)": 744,
+    "harassment_allegations": 533,
+    "substantiated_abuse_type": 40
+   }
+  },
+  "OK_state_prison_system": {
+   "audit_corpus_latest_per_facility": {
+    "facilities": 17,
+    "reports_in_stratum_for_agency": 19,
+    "sa_allegations_sum": 174,
+    "sh_allegations_sum": 60,
+    "sa_unstated": 0,
+    "day_one_population_sum": 17933,
+    "substantiated_sa_admin_sum": 10,
+    "onsite_end_range": [
+     "2024-06-04",
+     "2026-06-20"
+    ]
+   },
+   "bjs_ssv_2022": {
+    "prisoners_in_custody": 17471,
+    "abuse_type_allegations(nonconsensual+abusive contact+staff sexual misconduct)": 102,
+    "harassment_allegations": 18,
+    "substantiated_abuse_type": 15
+   }
+  },
+  "prison_strata_rate_per_1000_adp": {
+   "reports": 128,
+   "allegations_sa_plus_sh": 3859,
+   "adp_sum": 186473,
+   "rate": 20.7,
+   "bjs_2022_all_prisons_rate_per_1000": 20.9,
+   "bjs_2022_state_prisons_rate_per_1000": 23.8
+  }
+ }
+}
