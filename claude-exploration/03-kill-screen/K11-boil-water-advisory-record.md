@@ -75,7 +75,7 @@ Covered in (c): one address-lookup project with two sources, dead city alert bot
 | Name | What it does | Opened? |
 |---|---|---|
 | Canada: CNPHI Drinking Water Advisories application and ECCC indicator https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/boil-water-advisories.html | Shared real-time application used by participating jurisdictions; annual indicator 2010 to 2023 (87 percent equipment and process in 2023). ECCC states the data "represent a subset (less than 50%) of the Canadian population" | [OPENED] |
-| Indigenous Services Canada long-term advisories | 159 lifted, 39 in effect as of 7 Dec 2026 | [OPENED] |
+| Indigenous Services Canada long-term advisories | 159 lifted as of 7 Dec 2026; the page's next figure is 39 (INFERENCE: still in effect) | [OPENED] |
 | Ireland, Uisce Eireann boil-water notice pages | Single national utility publishes notices | [OPENED] landing page |
 | Norway | Paper on advisories 2008 to 2019 (https://doi.org/10.2166/wh.2021.141) | [SEARCH-RESULT ONLY] |
 | French search (Canada) | Surfaced the federal real-time advisory application and Quebec water atlas; no new aggregator | Firecrawl results only |
@@ -139,7 +139,7 @@ Federally, yes: no EPA rule or collection found. Practically, it is being addres
 
 ## 8. Solo feasibility and cost
 
-As framed (national, with news): not realistic part-time; the hard part is a completeness problem two better-resourced teams have not solved. Wedge: ten collectors, daily snapshots, PWSID matching for three name-only states; about 3 months; under 20 dollars a month. Main risk is source breakage (two of fourteen EPIC sources lost in a year).
+As framed (national, with news): not realistic part-time; the hard part is a completeness problem two better-resourced teams have not solved. Wedge: ten collectors, daily snapshots, PWSID matching for three name-only states; about 3 months; under 20 dollars a month. Main risk is source breakage (of EPIC's fourteen sources, Ohio was retired and Arkansas and Massachusetts are flagged as blocked in its task file).
 
 ## 9. Recognition and the strongest substantiable headline
 
@@ -152,7 +152,7 @@ Strongest honest headline: "EPA's only national tally found about 4,000 boil-wat
 KILLED, on two rules together.
 
 1. **Existing maintained free tool does most of the achievable core job for the same users.** EPIC already does the collection, standardization, history-building and PWSID linkage for every state list it could reach, with open code and a national download aimed at researchers, technical-assistance providers and regulators. Its per-system count is the repeat-issuer view.
-2. **The data for a national record is not practically available.** About 37 states publish no list; five of the fifteen sources tried today refused, timed out or were retired; the news route undercounts roughly ten-fold by one team's own test, and a university lab is already working on it.
+2. **The data for a national record is not practically available.** About 37 states publish no list; of the fifteen sources tried today, five were refused, unreachable, retired or closed to automated access by robots.txt; the news route undercounts roughly ten-fold by one team's own test, and a university lab is already working on it.
 
 What remains is publishing rows EPIC already holds. That is a contribution to EPIC's MIT repository or a one-off analysis, not a six-month project. Confidence is medium because EPIC's advisory layer shows staleness and the Virginia Tech dataset is unreleased; if both stalled the gap would reopen.
 
