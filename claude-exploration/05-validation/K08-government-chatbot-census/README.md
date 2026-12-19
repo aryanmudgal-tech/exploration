@@ -106,7 +106,7 @@ domain.
 | **In-page web-chat vendor code (strong, a-priori plus discovered)** | **7** | **3.1%** | **1.5 to 6.2%** |
 | ...from vendors that market an AI chatbot as the product | 5 | 2.2% | 0.9 to 5.0% |
 | Text-message prompt widget (invites the visitor to text keywords; not an in-page chatbot) | 13 | 5.7% | 3.4 to 9.5% |
-| Weak signatures only (site-builder native chat app 6, help-desk widget 1) | 7 | 3.1% | |
+| Weak signatures (site-builder native chat app 6, help-desk widget 1): pages with a weak hit and no strong hit | 5 | 2.2% | 0.9 to 5.0% |
 | Platform chat configuration present in HTML but flagged disabled (2) or state unknown (3) | 5 | | |
 | Tag-manager container present | 61 | 26.6% | 21.3 to 32.7% |
 | Tag-manager container present and no vendor signature | 57 | 24.9% | 19.7 to 30.9% |
@@ -148,11 +148,11 @@ sample.
   clicked.
 - VERIFIED (computed): federal strong hits by vendor class: 15 base domains on contact-centre
   platforms that run bots and human agents through the same loader, 8 on bot-first vendors, 1 hybrid
-  (one domain has two classes). The loader does not reveal which is in use.
-- VERIFIED (Stanford article, section on the 25-state audit): generative AI use "was discernible
-  either by explicit disclaimer" (two states), "a lack of preset topics" (two states) or by how the
-  bot answered harder questions. Two of five generative bots were identifiable from a disclaimer; the
-  rest needed a conversation.
+  (two domains carry two classes each). The loader does not reveal which is in use.
+- VERIFIED (Stanford article, section on the 25-state audit): the authors say they recognised
+  generative AI from an explicit disclaimer in two states, from the absence of preset topics in two
+  more, and in all five from how the bot handled harder questions. So two of five generative bots were
+  identifiable from a disclaimer; the others needed interface inspection or a conversation.
 - VERIFIED (Codint): 8 of 37 Dutch municipal chatbots mention AI on the first screen; 32 further
   municipalities loaded chat software with no bot visible, mostly staff live chat that was closed at
   the Friday-evening measurement time.
@@ -181,17 +181,17 @@ sample.
 - Codint (Netherlands), VERIFIED: one-day national census, home and contact page, headless browser,
   chat opened without conversing, two runs (with and without cookie refusal), 31 municipalities hand
   checked. States it is a single observation; no plan to repeat is stated.
-- Stanford RegLab, VERIFIED: found unemployment-insurance chatbots in 25 states through "targeted
-  Google searches"; audited in August 2024 and July 2025 with three questions; 14 of 25 answered the
+- Stanford RegLab, VERIFIED: found unemployment-insurance chatbots in 25 states through targeted
+  web searches of state sites and benefit portals; audited in August 2024 and July 2025 with three questions; 14 of 25 answered the
   simplest one helpfully; five states appeared to use generative AI; notes one state's bot disappeared
   between audits. The November 2026 brief recommends independent third-party evaluation as a
   procurement condition and post-deployment monitoring; it does not announce a census.
 - UC Irvine, VERIFIED from an aggregator copy of the 2026-06-01 announcement (original returned 403):
-  funding from the Social Science Research Council; three "Policy Innovation Days" with city technology
+  funding from the Social Science Research Council; three convening days with city technology
   staff from Los Angeles and Orange counties starting June 2026; a public report and shared
-  "evaluation protocols and tools" are promised. Grant size and end date were seen in a search summary
+  evaluation protocols and tools are promised. Grant size and end date were seen in a search summary
   only. No census is described.
-- HTTP Archive, VERIFIED: its public technology list has a "Live chat" category (about 80 products)
+- HTTP Archive, VERIFIED: its public technology list has a "Live chat" category (94 products listed)
   detected in a monthly rendered crawl. INFERENCE: a free query against that dataset would give
   rendered detection for the higher-traffic `.gov` sites, but not for small sites or government-niche
   vendors, which is where most pilot hits were.
@@ -239,8 +239,8 @@ what it discloses or whether it is in an inventory.
 
 - Volumes are small: 1.5 MB registry, 42.5 MB GSA file, 3.1 MB inventory, about 2.3 GB for a full
   static pass.
-- Parsing the public files was reliable. GSA list fields are JSON strings. The 64-pattern regex pass
-  over the 42.5 MB file takes about a minute.
+- Parsing the public files was reliable. GSA list fields are JSON strings. The regex pass over the 42.5 MB
+  file takes under a minute.
 - What broke: a vendor-name pattern matched a company's unrelated asset host; a pattern matched news
   links until matching was restricted to executable embeds; JSON-escaped slashes hid a site-builder
   chat app; one platform ships chat configuration on every page with the feature switched off; one
