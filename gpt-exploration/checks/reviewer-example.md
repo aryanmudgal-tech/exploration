@@ -1,9 +1,10 @@
 # Historical document review · Event 99613
 
-**Question for the editor**  
+## Question for the editor
+
 Does the heading of the public communication identify the same component as its instructions and the linked device records?
 
-**Review status** · Open question. No publisher or manufacturer response has been sought. Source versions retrieved for research on December 18, 2026. A later version may differ. Use official current notices for any operational decision.
+**Open for editorial review.** No publisher or manufacturer response has been sought. Source versions retrieved for research on December 18, 2026. A later version may differ. Use official current notices for any operational decision.
 
 ## What a reviewer can verify
 
