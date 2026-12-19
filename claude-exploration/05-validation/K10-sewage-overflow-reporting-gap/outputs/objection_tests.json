@@ -1,0 +1,100 @@
+{
+ "echo_2025_concentration": {
+  "permits": 398,
+  "top10_permit_share": 0.2624,
+  "top3_jurisdiction_share": 0.7937
+ },
+ "echo_2025_events_by_year_report_received": {
+  "2025": 1716,
+  "2026": 102
+ },
+ "echo_2025_events_from_jurisdictions_onboarded_2025_or_later": 720,
+ "echo_first_report_received_by_jurisdiction": {
+  "AK": "2023-06-07",
+  "AZ": "2019-09-26",
+  "DC": "2023-04-03",
+  "GA": "2025-04-04",
+  "GU": "2024-04-29",
+  "ID": "2024-11-01",
+  "IL": "2024-10-04",
+  "IN": "2026-08-13",
+  "KY": "2025-12-08",
+  "MA": "2023-11-06",
+  "MN": "2024-06-25",
+  "MS": "2023-11-16",
+  "NC": "2026-03-08",
+  "NE": "2023-04-27",
+  "NH": "2022-02-25",
+  "NM": "2026-03-12",
+  "NN": "2024-02-27",
+  "PR": "2025-08-18",
+  "RI": "2024-02-05",
+  "SD": "2023-04-27",
+  "TX": "2023-10-27",
+  "UT": "2026-11-10",
+  "VI": "2024-11-25",
+  "WA": "2023-03-06"
+ },
+ "echo_jurisdictions_first_reporting_in_2025_or_later": [
+  "GA",
+  "IN",
+  "KY",
+  "NC",
+  "NM",
+  "PR",
+  "UT"
+ ],
+ "scope_volume_distribution": {
+  "ECHO_2025": {
+   "median_gal": 3765.0,
+   "n_with_volume": 1369,
+   "share_lt_1000_gal": 0.382,
+   "share_lt_100_gal": 0.1943
+  },
+  "MD_2025": {
+   "median_gal": 408.0,
+   "n_with_volume": 977,
+   "share_lt_1000_gal": 0.5926,
+   "share_lt_100_gal": 0.3337
+  },
+  "NC_2025": {
+   "median_gal": 1000,
+   "n_with_volume": 702,
+   "rows_volume_ge_1000_gal": 359,
+   "rows_waterbody_not_impacted": 96,
+   "share_lt_1000_gal": 0.4886,
+   "share_lt_100_gal": 0.0484
+  },
+  "TX_2025": {
+   "median_gal": 300.0,
+   "n_with_volume": 4048,
+   "share_lt_1000_gal": 0.6635,
+   "share_lt_100_gal": 0.3523
+  }
+ },
+ "state_2025_counts_at_1000_gal_threshold": {
+  "ECHO_rows_ge_1000": 846,
+  "MD_rows_ge_1000": 398,
+  "NC_rows_ge_1000": 359,
+  "TX_rows_ge_1000": 1362
+ },
+ "unit_of_count": {
+  "echo_current_2025_SSO_type": 1484,
+  "echo_current_2025_start": 1818,
+  "echo_current_2025_start_excl_anticipated_bypass": 1782,
+  "echo_current_anticipated_bypass_notices": 253,
+  "echo_current_events": 6066,
+  "echo_current_no_start_date": 135,
+  "echo_current_wet_weather_cso_not_noncompliance": 350,
+  "echo_rows_all_versions": 7080,
+  "echo_rows_superseded_versions": 1014
+ },
+ "window_2026_01_01_to_2026_08_29": {
+  "ECHO_current_events": 2497,
+  "MD_rows": 662,
+  "NC_features": 450,
+  "TX_rows": 3185,
+  "ratio_three_states_to_ECHO": 1.72,
+  "three_states_total": 4297
+ }
+}

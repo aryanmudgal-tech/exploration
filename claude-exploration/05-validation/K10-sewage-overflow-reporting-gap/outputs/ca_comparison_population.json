@@ -1,0 +1,107 @@
+{
+ "CA": {
+  "distinct_spill_event_ids": 3719,
+  "max_start": "2026-12-15",
+  "min_start": "0024-01-23",
+  "note": "File holds Category 1 to 3 spills only; Category 4 (smallest) spills are reported separately. Dates begin June 2023 (current general order).",
+  "rows": 3867,
+  "rows_by_start_year": {
+   "2022": 4,
+   "2023": 651,
+   "2024": 1212,
+   "2025": 1044,
+   "2026": 947,
+   "24": 1,
+   "none": 8
+  },
+  "rows_without_start_date": 8,
+  "y2025_by_spill_status": {
+   "Amended": 41,
+   "Certified": 957,
+   "Draft Submitted": 14,
+   "Ready to Certify": 14,
+   "Work In Progress": 18
+  },
+  "y2025_by_spill_type": {
+   "Category 1 Spill": 426,
+   "Category 2 Spill": 133,
+   "Monthly Category 3 Spill": 485
+  },
+  "y2025_distinct_spill_event_ids": 1003,
+  "y2025_distinct_systems": 312,
+  "y2025_median_volume_gal": 500.0,
+  "y2025_rows": 1044,
+  "y2025_rows_ge_1000_gal": 368,
+  "y2025_rows_volume_to_surface_water_gt0": 384,
+  "y2025_rows_with_volume": 1044,
+  "y2025_share_volume_lt_1000_gal": 0.6475
+ },
+ "headline": {
+  "echo_2025_events_in_those_seven_states": 4,
+  "echo_current_events_2025": 1818,
+  "ratio_seven_states_dedup_to_echo": 7.06,
+  "ratio_three_states_dedup_to_echo": 3.24,
+  "ratio_three_states_rows_to_echo": 3.28,
+  "ratio_threshold_1000_gal": 2.5,
+  "seven_states_dedup_2025": 12842,
+  "seven_states_rows_2025": 16175,
+  "three_states_TX_MD_NC_rows_2025": 5971,
+  "three_states_dedup_2025": 5894,
+  "threshold_1000_gal_echo_2025": 846,
+  "threshold_1000_gal_three_states_2025": 2119
+ },
+ "population": {
+  "candidate_states_not_verified_today": [
+   "WA",
+   "VT",
+   "FL",
+   "GA",
+   "TN",
+   "IN"
+  ],
+  "echo_states_with_100plus_events_and_20plus_permits": [
+   "AZ",
+   "GA",
+   "IL",
+   "MS",
+   "NE",
+   "NH",
+   "RI",
+   "SD"
+  ],
+  "events_2025_per_100k_residents": {
+   "AZ_echo_per_100k": 0.5,
+   "CA_state_dedup_per_100k": 2.5,
+   "CT_state_dedup_per_100k": 36.2,
+   "DC_echo_per_100k": 6.8,
+   "GA_echo_per_100k": 3.3,
+   "IL_echo_per_100k": 6.0,
+   "MA_state_dedup_per_100k": 26.5,
+   "MD_state_dedup_per_100k": 16.3,
+   "NC_state_dedup_per_100k": 6.8,
+   "NE_echo_per_100k": 2.9,
+   "NH_echo_per_100k": 2.5,
+   "NY_state_dedup_per_100k": 13.6,
+   "RI_echo_per_100k": 6.1,
+   "SD_echo_per_100k": 5.7,
+   "TX_state_dedup_per_100k": 13.0
+  },
+  "note": "Population living in a state is not population served by a sewer system that reports; shares are an upper bound on coverage. Puerto Rico and territories are outside the denominator.",
+  "share_if_unverified_candidates_WA_VT_FL_TN_added": 0.5819,
+  "share_us_pop_TX_MD_NC_only": 0.1439,
+  "share_us_pop_any_state_with_any_echo_event": 0.3648,
+  "share_us_pop_in_those_echo_states": 0.1173,
+  "share_us_pop_in_verified_state_portal_states": 0.3493,
+  "share_us_pop_union_verified_portals_and_broad_echo": 0.4665,
+  "us_population_2025_50_states_dc": 341784857,
+  "verified_state_portals_opened_today": [
+   "TX",
+   "MD",
+   "NC",
+   "NY",
+   "CT",
+   "MA",
+   "CA"
+  ]
+ }
+}

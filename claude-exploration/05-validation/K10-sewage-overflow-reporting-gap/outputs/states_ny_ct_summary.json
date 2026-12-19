@@ -1,0 +1,378 @@
+{
+ "CT": {
+  "2024-cso-event-report.xlsx": {
+   "by_start_year": {
+    "2023": 927
+   },
+   "event_rows": 927,
+   "incident_type": {},
+   "kind": "CSO",
+   "reach_waterbody": {},
+   "utility_sheets": 7
+  },
+  "2024-sso-event-report.xlsx": {
+   "by_start_year": {
+    "2023": 646
+   },
+   "event_rows": 646,
+   "incident_type": {
+    "NPDES Permitted Bypass of Secondary Treatment": 107,
+    "Sewage Bypass": 539
+   },
+   "kind": "SSO_bypass",
+   "reach_waterbody": {
+    "No": 325,
+    "Yes": 321
+   },
+   "utility_sheets": 59
+  },
+  "2025-cso-bypass.xlsx": {
+   "by_start_year": {
+    "2024": 985
+   },
+   "event_rows": 985,
+   "incident_type": {},
+   "kind": "CSO",
+   "reach_waterbody": {},
+   "utility_sheets": 7
+  },
+  "2025-sso-bypass.xlsx": {
+   "by_start_year": {
+    "2024": 454
+   },
+   "event_rows": 454,
+   "incident_type": {
+    "(blank)": 1,
+    "NPDES Permitted Bypass of Secondary Treatment": 100,
+    "Sewage Bypass": 353
+   },
+   "kind": "SSO_bypass",
+   "reach_waterbody": {
+    "No": 190,
+    "Yes": 264
+   },
+   "utility_sheets": 62
+  },
+  "2026-cso-bypass.xlsx": {
+   "by_start_year": {
+    "2025": 633
+   },
+   "event_rows": 633,
+   "incident_type": {},
+   "kind": "CSO",
+   "reach_waterbody": {},
+   "utility_sheets": 6
+  },
+  "2026-sso-bypass.xlsx": {
+   "by_start_year": {
+    "2025": 701,
+    "2026": 1
+   },
+   "event_rows": 702,
+   "incident_type": {
+    "NPDES PERMITTED BYPASS OF SECONDARY TREATMENT": 52,
+    "Sewage Bypass": 650
+   },
+   "kind": "SSO_bypass",
+   "reach_waterbody": {
+    "No": 333,
+    "Yes": 369
+   },
+   "utility_sheets": 62
+  }
+ },
+ "CT_by_calendar_year": {
+  "CSO": {
+   "2023": 927,
+   "2024": 985,
+   "2025": 633
+  },
+  "SSO_bypass": {
+   "2023": 646,
+   "2024": 454,
+   "2025": 701,
+   "2026": 1
+  }
+ },
+ "NY": {
+  "by_start_year": {
+   "2019": {
+    "distinct_incident_ids_where_present": 1,
+    "notification_rows": 1,
+    "pseudo_incidents": 1,
+    "pseudo_incidents_non_cso_component": 1,
+    "status": {
+     "New": 1
+    }
+   },
+   "2020": {
+    "distinct_incident_ids_where_present": 94,
+    "notification_rows": 130,
+    "pseudo_incidents": 95,
+    "pseudo_incidents_non_cso_component": 64,
+    "status": {
+     "Close": 4,
+     "New": 95,
+     "Update": 31
+    }
+   },
+   "2021": {
+    "distinct_incident_ids_where_present": 3639,
+    "notification_rows": 6330,
+    "pseudo_incidents": 3745,
+    "pseudo_incidents_non_cso_component": 2491,
+    "status": {
+     "Close": 1184,
+     "NEw": 1,
+     "New": 3830,
+     "Update": 1315
+    }
+   },
+   "2022": {
+    "distinct_incident_ids_where_present": 3704,
+    "notification_rows": 6390,
+    "pseudo_incidents": 3579,
+    "pseudo_incidents_non_cso_component": 2609,
+    "status": {
+     "Close": 1338,
+     "New": 3704,
+     "Update": 1348
+    }
+   },
+   "2023": {
+    "distinct_incident_ids_where_present": 3904,
+    "notification_rows": 6400,
+    "pseudo_incidents": 3782,
+    "pseudo_incidents_non_cso_component": 2412,
+    "status": {
+     "Close": 1357,
+     "New": 3894,
+     "Update": 1149
+    }
+   },
+   "2024": {
+    "distinct_incident_ids_where_present": 3498,
+    "notification_rows": 6287,
+    "pseudo_incidents": 3686,
+    "pseudo_incidents_non_cso_component": 2200,
+    "status": {
+     "Close": 1317,
+     "New": 3496,
+     "Update": 1474
+    }
+   },
+   "2025": {
+    "distinct_incident_ids_where_present": 519,
+    "notification_rows": 4416,
+    "pseudo_incidents": 2714,
+    "pseudo_incidents_non_cso_component": 1592,
+    "status": {
+     "Close": 925,
+     "New": 2530,
+     "Update": 961
+    }
+   },
+   "2026": {
+    "distinct_incident_ids_where_present": 0,
+    "notification_rows": 6267,
+    "pseudo_incidents": 3946,
+    "pseudo_incidents_non_cso_component": 2522,
+    "status": {
+     "Close": 1398,
+     "New": 3733,
+     "Update": 1136
+    }
+   }
+  },
+  "distinct_notification_ids": 36221,
+  "implausible_start_years": 0,
+  "max_start": "2026-12-30",
+  "min_start": "2019-10-11",
+  "notification_rows_raw": 45093,
+  "rows_start_date_unparsed": 0,
+  "sheet_profile": {
+   "Apr23-Mar24": {
+    "has_incident_id": true,
+    "rows": 6623,
+    "rows_start_date_unparsed": 0
+   },
+   "April 1 - August 31 2025": {
+    "has_incident_id": false,
+    "rows": 2371,
+    "rows_start_date_unparsed": 0
+   },
+   "April 1- July 31 2024": {
+    "has_incident_id": true,
+    "rows": 2442,
+    "rows_start_date_unparsed": 0
+   },
+   "April 2021": {
+    "has_incident_id": true,
+    "rows": 215,
+    "rows_start_date_unparsed": 0
+   },
+   "April-June23": {
+    "has_incident_id": true,
+    "rows": 1603,
+    "rows_start_date_unparsed": 0
+   },
+   "Aug 1- March 31 2025": {
+    "has_incident_id": true,
+    "rows": 2998,
+    "rows_start_date_unparsed": 0
+   },
+   "August 2021": {
+    "has_incident_id": true,
+    "rows": 604,
+    "rows_start_date_unparsed": 0
+   },
+   "December 2021": {
+    "has_incident_id": true,
+    "rows": 3864,
+    "rows_start_date_unparsed": 0
+   },
+   "December 2025": {
+    "has_incident_id": false,
+    "rows": 355,
+    "rows_start_date_unparsed": 0
+   },
+   "Feb-May 2022": {
+    "has_incident_id": true,
+    "rows": 2350,
+    "rows_start_date_unparsed": 0
+   },
+   "February 2021": {
+    "has_incident_id": true,
+    "rows": 131,
+    "rows_start_date_unparsed": 0
+   },
+   "Jan-March 23": {
+    "has_incident_id": true,
+    "rows": 1414,
+    "rows_start_date_unparsed": 0
+   },
+   "January 2021": {
+    "has_incident_id": true,
+    "rows": 274,
+    "rows_start_date_unparsed": 0
+   },
+   "January 2022": {
+    "has_incident_id": true,
+    "rows": 130,
+    "rows_start_date_unparsed": 0
+   },
+   "January 2026-August2026": {
+    "has_incident_id": false,
+    "rows": 5389,
+    "rows_start_date_unparsed": 0
+   },
+   "July-DEC 22": {
+    "has_incident_id": true,
+    "rows": 3410,
+    "rows_start_date_unparsed": 0
+   },
+   "July2021": {
+    "has_incident_id": true,
+    "rows": 1165,
+    "rows_start_date_unparsed": 0
+   },
+   "June 2021": {
+    "has_incident_id": true,
+    "rows": 431,
+    "rows_start_date_unparsed": 0
+   },
+   "June 2022": {
+    "has_incident_id": true,
+    "rows": 478,
+    "rows_start_date_unparsed": 0
+   },
+   "March 2021": {
+    "has_incident_id": true,
+    "rows": 351,
+    "rows_start_date_unparsed": 0
+   },
+   "May 2021": {
+    "has_incident_id": true,
+    "rows": 292,
+    "rows_start_date_unparsed": 0
+   },
+   "May _website": {
+    "has_incident_id": false,
+    "rows": 0,
+    "rows_start_date_unparsed": 0
+   },
+   "November 2021": {
+    "has_incident_id": true,
+    "rows": 4233,
+    "rows_start_date_unparsed": 0
+   },
+   "October 2021": {
+    "has_incident_id": true,
+    "rows": 1061,
+    "rows_start_date_unparsed": 0
+   },
+   "October 2025": {
+    "has_incident_id": false,
+    "rows": 504,
+    "rows_start_date_unparsed": 0
+   },
+   "September 2021": {
+    "has_incident_id": true,
+    "rows": 1146,
+    "rows_start_date_unparsed": 0
+   },
+   "September 2025": {
+    "has_incident_id": false,
+    "rows": 215,
+    "rows_start_date_unparsed": 0
+   },
+   "Sptmeber 2026-November 2026": {
+    "has_incident_id": false,
+    "rows": 1044,
+    "rows_start_date_unparsed": 0
+   }
+  },
+  "sheets": 28,
+  "sheets_without_recognised_header": [
+   "May _website"
+  ],
+  "validation_distinct_incident_ids": 15356,
+  "validation_distinct_pseudo_keys": 15326,
+  "validation_rows_with_incident_id": 26159,
+  "y2025_citywide_nyc_cso_notification_rows": 96,
+  "y2025_citywide_nyc_cso_pseudo_incidents": 95,
+  "y2025_distinct_facility_ids": 206,
+  "y2025_notification_rows": 4416,
+  "y2025_pseudo_incident_volume_form": {
+   "rate (gallons per minute/hour/day)": 1219,
+   "total gallons": 1495
+  },
+  "y2025_pseudo_incidents": 2714,
+  "y2025_pseudo_incidents_by_month": {
+   "2025-01": 86,
+   "2025-02": 160,
+   "2025-03": 307,
+   "2025-04": 344,
+   "2025-05": 377,
+   "2025-06": 343,
+   "2025-07": 247,
+   "2025-08": 194,
+   "2025-09": 137,
+   "2025-10": 312,
+   "2025-11": 199,
+   "2025-12": 8
+  },
+  "y2025_rows_by_sheet": {
+   "April 1 - August 31 2025": 2342,
+   "Aug 1- March 31 2025": 836,
+   "December 2025": 355,
+   "January 2026-August2026": 123,
+   "October 2025": 504,
+   "September 2025": 215,
+   "Sptmeber 2026-November 2026": 41
+  },
+  "y2025_rows_status_New": 2530,
+  "y2025_top1_facility_share_of_pseudo_incidents": 0.1835,
+  "y2025_top5_facility_share_of_pseudo_incidents": 0.4223
+ }
+}

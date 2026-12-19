@@ -10,6 +10,7 @@ res = {'device_event_total_records': meta['results']['total'], 'device_event_las
        'mfr_reports_2026_jan_nov': total(E, '%s AND %s' % (M, R)),
        'missing_awareness': total(E, '%s AND %s AND _missing_:date_manufacturer_received' % (M, R)),
        'fixed_cutoff_awareness_le_20250630': total(E, '%s AND %s AND date_manufacturer_received:[19000101 TO 20250630]' % (M, R)),
+       'fixed_cutoff_awareness_20000101_to_20250630': total(E, '%s AND %s AND date_manufacturer_received:[20000101 TO 20250630]' % (M, R)),
        'fixed_cutoff_september': total(E, '%s AND date_received:[20260901 TO 20260930] AND date_manufacturer_received:[19000101 TO 20250630]' % M),
        'fixed_cutoff_january': total(E, '%s AND date_received:[20260101 TO 20260131] AND date_manufacturer_received:[19000101 TO 20250630]' % M),
        'fixed_cutoff_august': total(E, '%s AND date_received:[20260801 TO 20260831] AND date_manufacturer_received:[19000101 TO 20250630]' % M),

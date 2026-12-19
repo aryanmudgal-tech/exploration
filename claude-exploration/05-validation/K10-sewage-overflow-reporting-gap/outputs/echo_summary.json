@@ -1,0 +1,111 @@
+{
+ "all_with_coordinates": 6779,
+ "all_with_volume": 5188,
+ "current_anticipated_bypass_notices": 253,
+ "current_with_coordinates": 5896,
+ "current_with_volume": 4291,
+ "electronic_submission_type_current_reports": {
+  "Authorized NPDES program electronic reporting system": 1638,
+  "EPA electronic reporting system": 3586
+ },
+ "event_rows_all_versions": 7080,
+ "event_rows_current_flag_N_superseded": 1014,
+ "event_rows_current_flag_Y": 6066,
+ "jurisdictions_all": 24,
+ "jurisdictions_current": 24,
+ "max_start_datetime_current": "2026-12-16 14:00:00",
+ "permits_all": 708,
+ "permits_current": 708,
+ "permits_per_jurisdiction_current": {
+  "AK": 4,
+  "AZ": 42,
+  "DC": 1,
+  "GA": 93,
+  "GU": 1,
+  "ID": 1,
+  "IL": 272,
+  "IN": 1,
+  "KY": 37,
+  "MA": 3,
+  "MN": 1,
+  "MS": 48,
+  "NC": 1,
+  "NE": 22,
+  "NH": 26,
+  "NM": 1,
+  "NN": 6,
+  "PR": 45,
+  "RI": 36,
+  "SD": 56,
+  "TX": 5,
+  "UT": 1,
+  "VI": 3,
+  "WA": 2
+ },
+ "report_rows_all_versions": 5964,
+ "report_rows_current_flag_Y": 5224,
+ "reporting_requirement_code_vs_desc_all_rows": {
+  "1|5-day reporting for noncompliance that may endanger health or the environment": 4990,
+  "2|Other noncompliance reporting": 1373,
+  "3|Wet-weather CSO reporting requirement not related to noncompliance reporting": 443,
+  "4|Anticipated bypass notice": 274
+ },
+ "reporting_requirement_current": {
+  "5-day reporting for noncompliance that may endanger health or the environment": 4256,
+  "Anticipated bypass notice": 253,
+  "Other noncompliance reporting": 1207,
+  "Wet-weather CSO reporting requirement not related to noncompliance reporting": 350
+ },
+ "start_year_all_versions": {
+  "2019": 6,
+  "2020": 15,
+  "2021": 43,
+  "2022": 64,
+  "2023": 219,
+  "2024": 586,
+  "2025": 2220,
+  "2026": 3769,
+  "none": 158
+ },
+ "start_year_current": {
+  "2019": 6,
+  "2020": 15,
+  "2021": 43,
+  "2022": 62,
+  "2023": 201,
+  "2024": 453,
+  "2025": 1818,
+  "2026": 3333,
+  "none": 135
+ },
+ "top10_permits_share_current": 0.2413,
+ "top5_jurisdictions_current": {
+  "AZ": 303,
+  "GA": 1339,
+  "IL": 1788,
+  "MS": 406,
+  "PR": 992
+ },
+ "top5_share_current": 0.7959,
+ "transaction_type_all": {
+  "N": 5558,
+  "R": 1522
+ },
+ "type_current": {
+  "BYP": 419,
+  "CSO": 487,
+  "SSO": 5160
+ },
+ "unique_event_keys": 7080,
+ "y2025_all_versions": 2220,
+ "y2025_current": 1818,
+ "y2025_current_SSO_only_or_incl": 1484,
+ "y2025_current_by_type": {
+  "BYP": 153,
+  "CSO": 181,
+  "SSO": 1484
+ },
+ "y2025_current_excl_anticipated": 1782,
+ "y2025_current_jurisdictions": 16,
+ "y2025_current_permits": 398
+}

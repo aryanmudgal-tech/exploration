@@ -1,0 +1,119 @@
+{
+ "MA": {
+  "max_date": "2026-12-07",
+  "min_date": "2022-06-30",
+  "permittee_class": {
+   "(blank)": 12,
+   "CSO": 18465,
+   "Non-CSO": 658
+  },
+  "reporter_class": {
+   "No Events for the month": 12,
+   "Public Notification Report": 9617,
+   "Verified Data Report": 9506
+  },
+  "rows": 19135,
+  "rows_by_year": {
+   "2022": 2489,
+   "2023": 6470,
+   "2024": 4821,
+   "2025": 3410,
+   "2026": 1933,
+   "none": 12
+  },
+  "y2025_by_reporter_class": {
+   "Public Notification Report": 1571,
+   "Verified Data Report": 1839
+  },
+  "y2025_distinct_permit_day_union": 524,
+  "y2025_distinct_permit_outfall_day_public": 1455,
+  "y2025_distinct_permit_outfall_day_union": 1897,
+  "y2025_distinct_permit_outfall_day_verified": 1722,
+  "y2025_distinct_permittees": 25,
+  "y2025_public_by_event_type": {
+   "CSO \u2013 Treated": 139,
+   "CSO \u2013 UnTreated": 1293,
+   "Partially Treated \u2013 Blended": 116,
+   "SSO \u2013 Discharge Through Wastewater Outfall": 3,
+   "SSO \u2013 Failure of Pump Station or Associated Force Main": 9,
+   "SSO \u2013 System Surcharging Under High Flow Conditions": 11
+  },
+  "y2025_public_notification_by_reporting_type": {
+   "Ceased": 6,
+   "Initial-Ceased": 1431,
+   "Initial-Ongoing": 133,
+   "Ongoing": 1
+  },
+  "y2025_public_notification_initial_only": 1564,
+  "y2025_rows_all_classes": 3410,
+  "y2025_sso_rows_all_classes": 40,
+  "y2025_top5_permittee_share_rows": 0.7367,
+  "y2025_verified_by_event_type": {
+   "CSO \u2013 Treated": 155,
+   "CSO \u2013 UnTreated": 1518,
+   "Partially Treated \u2013 Blended": 148,
+   "Partially Treated \u2013 Other": 1,
+   "SSO \u2013 Discharge Through Wastewater Outfall": 3,
+   "SSO \u2013 Failure of Pump Station or Associated Force Main": 5,
+   "SSO \u2013 System Surcharging Under High Flow Conditions": 9
+  },
+  "y2025_verified_rows": 1839
+ },
+ "overlap": {
+  "MA": {
+   "echo_events": 21,
+   "echo_events_at_permits_in_state_file": 21,
+   "echo_events_before_state_file_start": 0,
+   "echo_permits": 3,
+   "echo_permits_also_in_state_file": 3,
+   "matched_same_day": 8,
+   "matched_within_1_day": 13,
+   "state_permit_days_all_permits": 2815,
+   "state_permit_days_at_echo_permits": 195,
+   "state_permit_days_at_echo_permits_found_in_echo_same_day": 6
+  },
+  "NC": {
+   "echo_events": 6,
+   "echo_permit_prefix_note": "ECHO NC rows carry an NPDES id (NC00...); the state layer carries only state collection-system ids (WQCS...)",
+   "echo_permits": 1,
+   "matched_within_1km_and_1_day": 0,
+   "matched_within_5km_and_3_days": 0,
+   "state_permit_prefixes": {
+    "WQCS": 3431
+   },
+   "state_rows_same_county_name_as_echo_system": 0
+  },
+  "TX": {
+   "echo_events": 8,
+   "echo_events_after_portal_last_date": 0,
+   "echo_events_in_portal_window": 8,
+   "echo_permits": 5,
+   "matched_permit_string_pm3_days_same_volume": 2,
+   "matched_pm1_day_same_volume": 5,
+   "matched_same_day_permit_string": 1,
+   "matched_same_day_same_volume": 4,
+   "portal_last_start_date": "2026-08-29",
+   "portal_permit_string_examples_format": {
+    "STORMWATER-E": 13,
+    "STORMWATER-P": 31398,
+    "WASTEWATER A": 5,
+    "WASTEWATER-E": 6854,
+    "WASTEWATER-P": 8313
+   },
+   "portal_rows_with_any_TX00_permit_string": 15435
+  },
+  "jurisdictions_in_echo_with_no_rows": {
+   "CA": 0,
+   "CT": 0,
+   "FL": 0,
+   "MD": 0,
+   "MI": 0,
+   "NJ": 0,
+   "NY": 0,
+   "OH": 0,
+   "PA": 0,
+   "TN": 0,
+   "VT": 0
+  }
+ }
+}

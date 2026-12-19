@@ -1,0 +1,9 @@
+state,state_source,state_unit,state_rows_2025,state_deduplicated_2025,epa_echo_current_events_2025_same_state,notes
+TX,Texas TCEQ SSO dataset (Socrata 8kc5-95uk),incident rows,4184,4110,4,SSO only; no CSO or bypass; data end 2026-08-29
+MD,Maryland MDE reported sewer overflows (Socrata stgj-u72u),overflow rows,1026,1024,0,"SSO, CSO, bypass and 'unauthorized discharge' together"
+NC,North Carolina DWR SSO layer (ArcGIS),incident features,761,760,0,SSO only; layer rebuilt November 2026
+NY,New York DEC SPRTK workbook,notification rows,4416,2714,0,New/Update/Close notices; incidents reconstructed; December 2025 almost absent; includes permitted CSO discharges
+CT,Connecticut DEEP Right-to-Know annual workbooks,event rows,1334,1334,0,701 sewage bypass/SSO rows + 633 CSO outfall-group rows
+MA,Massachusetts EEA portal sewage notifications (AMEND archive),report rows,3410,1897,0,public notification and verified report for the same discharge; de-duplicated = permit-outfall-days; about 97 percent of rows in the file come from CSO permittees
+CA,California Water Boards Cat 1-3 spill flat file,spill report rows,1044,1003,0,"sanitary sewer spills, Category 1 to 3"
+ALL,"EPA ECHO current-version file, all 24 jurisdictions",events,1818,1818,1818,includes 253 anticipated-bypass notices in all years; 16 jurisdictions have 2025 events

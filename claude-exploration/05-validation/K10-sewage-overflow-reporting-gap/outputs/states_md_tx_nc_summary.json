@@ -1,0 +1,194 @@
+{
+ "MD": {
+  "by_type_all": {
+   "Bypass": 157,
+   "CSO": 556,
+   "SSO": 2861,
+   "Unauthorized Discharge": 120
+  },
+  "by_year": {
+   "2023": 723,
+   "2024": 1003,
+   "2025": 1026,
+   "2026": 942
+  },
+  "max_start": "2026-12-16",
+  "min_start": "2023-01-04",
+  "rows": 3694,
+  "with_coordinates_all": 1504,
+  "y2025_by_type": {
+   "Bypass": 38,
+   "CSO": 130,
+   "SSO": 818,
+   "Unauthorized Discharge": 40
+  },
+  "y2025_distinct_npdes": 146,
+  "y2025_distinct_owners": 69,
+  "y2025_distinct_permit_day": 839,
+  "y2025_exact_dup_rows_beyond_first": 2,
+  "y2025_median_volume_gal": 408.0,
+  "y2025_npdes_prefix": {
+   "(bl": 7,
+   "MD0": 248,
+   "MD1": 2,
+   "MD2": 7,
+   "MD3": 8,
+   "MDC": 750,
+   "N/A": 1,
+   "unk": 1
+  },
+  "y2025_rows": 1026,
+  "y2025_share_volume_lt_1000_gal": 0.5926,
+  "y2025_top1_owner_share": 0.4035,
+  "y2025_top5_owner_share": 0.6901,
+  "y2025_total_volume_gal": 1248789835.05,
+  "y2025_volume_gt0": 977,
+  "y2025_with_volume": 987
+ },
+ "NC": {
+  "blank_incident_number": 0,
+  "blank_start_date": 0,
+  "by_year_incident_number_prefix": {
+   "2023": 746,
+   "2024": 1278,
+   "2025": 787,
+   "2026": 620
+  },
+  "by_year_start_utc": {
+   "2023": 756,
+   "2024": 1294,
+   "2025": 761,
+   "2026": 620
+  },
+  "by_year_start_utc_minus5": {
+   "2023": 756,
+   "2024": 1294,
+   "2025": 761,
+   "2026": 620
+  },
+  "creation_by_year": {
+   "2026": 3431
+  },
+  "distinct_incident_number": 3427,
+  "distinct_objectid": 3431,
+  "features": 3431,
+  "max_creation": "2026-12-18",
+  "max_start": "2026-12-18",
+  "min_creation": "2026-11-01",
+  "min_start": "2023-01-01",
+  "permit_prefix_all": {
+   "WQCS": 3431
+  },
+  "y2025_blank_incident_number": 0,
+  "y2025_by_month": {
+   "2025-01": 59,
+   "2025-02": 89,
+   "2025-03": 95,
+   "2025-04": 68,
+   "2025-05": 47,
+   "2025-06": 51,
+   "2025-07": 89,
+   "2025-08": 80,
+   "2025-09": 42,
+   "2025-10": 44,
+   "2025-11": 44,
+   "2025-12": 53
+  },
+  "y2025_distinct_incident_number": 760,
+  "y2025_distinct_permits": 158,
+  "y2025_features": 761,
+  "y2025_median_volume_gal": 1000,
+  "y2025_rows_beyond_first_per_incident_number": 1,
+  "y2025_rows_volume_gt0": 702,
+  "y2025_share_volume_lt_1000_gal": 0.4886,
+  "y2025_storm_named": {
+   "(none)": 761
+  },
+  "y2025_total_volume_gal": 12191514,
+  "y2025_waterbody_type": {
+   "Named Waterbody": 580,
+   "Not Impacted": 96,
+   "Unnamed Waterbody": 85
+  }
+ },
+ "TX": {
+  "by_year": {
+   "2010": 142,
+   "2011": 521,
+   "2012": 794,
+   "2013": 700,
+   "2014": 737,
+   "2015": 2055,
+   "2016": 5259,
+   "2017": 5645,
+   "2018": 5964,
+   "2019": 4776,
+   "2020": 4790,
+   "2021": 4985,
+   "2022": 3805,
+   "2023": 3990,
+   "2024": 5013,
+   "2025": 4184,
+   "2026": 3185
+  },
+  "distinct_incident_numbers": 56456,
+  "max_received": "2026-08-31",
+  "max_start": "2026-08-29",
+  "min_start": "2010-09-02",
+  "rows": 56545,
+  "y2025_amount_unit": {
+   "(blank)": 10,
+   "GALLONS": 4174
+  },
+  "y2025_by_month": {
+   "2025-01": 494,
+   "2025-02": 439,
+   "2025-03": 461,
+   "2025-04": 367,
+   "2025-05": 371,
+   "2025-06": 378,
+   "2025-07": 273,
+   "2025-08": 266,
+   "2025-09": 234,
+   "2025-10": 233,
+   "2025-11": 214,
+   "2025-12": 454
+  },
+  "y2025_distinct_entities": 657,
+  "y2025_distinct_entity_day": 3348,
+  "y2025_distinct_incidents": 4110,
+  "y2025_material_type": {
+   "(blank)": 7,
+   "Sewage": 4167,
+   "Wastewater discharge, municipal": 4,
+   "treated wastewater": 1,
+   "wastewater and stormwater": 5
+  },
+  "y2025_median_volume_gal": 300.0,
+  "y2025_received_lag_days_median": 3,
+  "y2025_received_lag_days_p90": 22,
+  "y2025_rows": 4184,
+  "y2025_rows_volume_gt0_gallons": 4048,
+  "y2025_rows_with_permit_listed": 3605,
+  "y2025_share_volume_lt_1000_gal": 0.6635,
+  "y2025_status": {
+   "CLOSED": 4182,
+   "REFERRED": 2
+  },
+  "y2025_top1_entity_share": 0.0994,
+  "y2025_top5_entity_share": 0.2165,
+  "y2025_total_volume_gal": 38827470.64963,
+  "y2025_water_body_not_provided": 84,
+  "y2026_by_month": {
+   "2026-01": 429,
+   "2026-02": 451,
+   "2026-03": 453,
+   "2026-04": 378,
+   "2026-05": 547,
+   "2026-06": 424,
+   "2026-07": 334,
+   "2026-08": 169
+  }
+ },
+ "sum_2025_MD_TX_NC": 5971
+}

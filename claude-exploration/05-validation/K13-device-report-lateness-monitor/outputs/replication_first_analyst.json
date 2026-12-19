@@ -4,6 +4,7 @@
  "mfr_reports_2026_jan_nov": 3287803,
  "missing_awareness": 431929,
  "fixed_cutoff_awareness_le_20250630": 366183,
+ "fixed_cutoff_awareness_20000101_to_20250630": 366174,
  "fixed_cutoff_september": 73568,
  "fixed_cutoff_january": 62057,
  "fixed_cutoff_august": 56355,

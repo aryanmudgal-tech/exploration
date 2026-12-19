@@ -101,7 +101,7 @@ Calibration against the BMJ study, receipt 2019-09-01 to 2022-12-31 (`outputs/bm
 | This work, records with no follow-up, not summary | 4,302,464 | 70.5% | 4.4% | 9.2% | 15.9% |
 | This work, all manufacturer reports | 6,779,618 | 77.5% | 4.0% | 6.6% | 11.9% |
 
-INFERENCE: the paper's "initial reports" sample corresponds to records that had no follow-up at download time (the paper reports 4,528,153 before exclusions; today 4,364,587 records in that window have no follow-up, and 2,415,031 have one; event-type counts match within 3%). The match validates the lag method. It also means the paper's percentages describe about two thirds of manufacturer reports, the two thirds with more lateness. A monitor should use all manufacturer records and say so.
+INFERENCE: the paper's "initial reports" sample corresponds to records that had no follow-up at download time (the paper reports 4,528,153 before exclusions; today 4,364,587 records in that window have no follow-up, and 2,415,031 have one; event-type counts match within about 3%). The match validates the lag method. It also means the paper's percentages describe about two thirds of manufacturer reports, the two thirds with more lateness. A monitor should use all manufacturer records and say so.
 
 ## 7. Stress tests on 2026 (tasks 2b, 2d)
 
