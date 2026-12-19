@@ -1,6 +1,7 @@
 # Five public-interest software projects worth testing
 
-**Decision memo · December 18, 2026**  
+**Decision memo · December 18, 2026**
+
 29 problems screened · 24 eliminated · 5 candidates for validation · 0 verified customers
 
 **Spend the next 48 hours testing whether device recall reviewers need help checking public notices.** The first deliverable is a one-page comparison. Building a search engine, a notification service or a hospital integration would put the work in a crowded market before anyone has asked for it.
@@ -13,7 +14,7 @@ One [FDA epidural kit bulletin](https://www.fda.gov/medical-devices/medical-devi
 
 The harder engineering problem appears one step later. The bulletin contains 16 distinct model, device ID and lot combinations. The database contains all 16 plus 3 whose listed expiration predates the recall. A naive comparison would raise alarms over a difference with a plausible explanation. A good tool has to preserve timing, context and uncertainty. [Reproduce the comparison](checks/README.md).
 
-I also traced 30 other bulletin pages to distinct device events and at least one public recall number each. That supports feasibility. It says little about how often the comparisons would change someone's work. [FDA already tracks changes](https://www.fda.gov/safety/enforcement-reports/enforcement-report-history-feature) and [Oracle offers human curation](https://docs.oracle.com/en/cloud/saas/readiness/scm/25a/inv25a/25A-inventory-wn-f35140.htm). The critical assumption is that a public, evidence-linked check adds something for a professional using these systems.
+I also traced 30 other bulletin pages to distinct device events and at least one public recall number each. Some pages needed a second lookup. That supports feasibility for a manual test. It says little about how often the comparisons would change someone's work. [FDA already tracks changes](https://www.fda.gov/safety/enforcement-reports/enforcement-report-history-feature) and [Oracle offers human curation](https://docs.oracle.com/en/cloud/saas/readiness/scm/25a/inv25a/25A-inventory-wn-f35140.htm). The critical assumption is that a public, evidence-linked check adds something for a professional using these systems.
 
 ## Ranking under the requested weights
 
@@ -43,7 +44,7 @@ Estimates assume 8–10 hours a week, a laptop, a narrow historical dataset and 
 
 ## Findings that changed the recommendation
 
-- **School water is the strongest local alternative.** In [five New York tables](pilot/README.md), 540 initial rows and 7 retests yielded zero unique literal label matches, three after removing whitespace and four needing review. The [district](https://cvalleycsd.org/309230_2) reports that its retested drinking outlets were below the threshold. These are documentation questions. A Western New York regional reviewer is an accessible first audience.
+- **School water is the strongest local alternative.** In [five New York tables](pilot/README.md), 540 initial rows and 7 retests yielded zero unique literal label matches, three after removing whitespace and four needing review. The [district](https://cvalleycsd.org/309230_2) reports that its retested drinking outlets were below the threshold. These are documentation questions. Western New York regional safety specialists are practical first contacts.
 - **Weather is a high-visibility bet with weak evidence of unmet need.** Five values matched in each of [eight English/Spanish advisory pairs](checks/weather.csv). A possible terminology issue is insufficient to claim that emergency guidance changed. Focus on geographic scope and cancellations if an expert will review them.
 - **Grant oversight is a good independent replication project.** [Four Illinois reports](ideas/audits.md) explicitly carry the prior references. An ordinary timeline would duplicate them. Measure the number of actually broken recent references first.
 - **Retractions are technically compelling and hard to sustain.** Published researchers have already repeated thousands of analyses. A tool must demonstrate useful verification on openly reusable cases and refuse unsupported ones.
