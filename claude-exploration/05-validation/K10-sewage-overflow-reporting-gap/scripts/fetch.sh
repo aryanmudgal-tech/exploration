@@ -1,6 +1,6 @@
 #!/bin/sh
 # Fetch the public source files used by scripts 01 to 06.
-# Usage: sh fetch.sh <download dir>      (about 65 MB in total; run scripts with: python3 -I)
+# Usage: sh fetch.sh <download dir>      (under 100 MB in total; run scripts with: python3 -I)
 # All URLs are public bulk files or documented public APIs (Socrata, ArcGIS REST).
 # Plain curl, no custom headers; one request per file, short pauses between hosts.
 set -e
