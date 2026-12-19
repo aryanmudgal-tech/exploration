@@ -1,0 +1,19 @@
+{
+ "rows": 17277,
+ "distinct_domains": 17277,
+ "by_domain_type": {
+  "City": 9805,
+  "County": 3069,
+  "State or territory": 1500,
+  "Special district": 1179,
+  "Federal - Executive": 1169,
+  "Tribal": 297,
+  "Federal - Legislative": 122,
+  "School district": 80,
+  "Interstate": 29,
+  "Federal - Judicial": 25,
+  "Federal": 2
+ },
+ "state_county_city": 14374,
+ "federal_all_branches": 1318
+}

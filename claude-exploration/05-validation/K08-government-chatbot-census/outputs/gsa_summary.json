@@ -1,0 +1,47 @@
+{
+ "rows": 29760,
+ "scan_dates": {
+  "2026-12-16": 6735,
+  "2026-12-18": 23025
+ },
+ "primary_scan_completed": 17665,
+ "live_true": 12021,
+ "rows_with_nonempty_third_party_service_domains": 11154,
+ "distinct_final_base_domains_all": 894,
+ "distinct_final_base_domains_live": 746,
+ "distinct_initial_base_domains_all": 1399,
+ "distinct_agencies_all": 146,
+ "n_vendor_signatures": 68,
+ "any_signature": {
+  "scanned_rows_with_match": 151,
+  "distinct_final_base_domains": 26,
+  "distinct_initial_base_domains": 36,
+  "distinct_agencies": 17
+ },
+ "strong_signature_only": {
+  "scanned_rows_with_match": 147,
+  "distinct_final_base_domains": 22,
+  "distinct_initial_base_domains": 32,
+  "distinct_agencies": 15
+ },
+ "strong_and_matched_in_domain_field": {
+  "scanned_rows_with_match": 142,
+  "distinct_final_base_domains": 19,
+  "distinct_initial_base_domains": 29,
+  "distinct_agencies": 14
+ },
+ "ai_bot_class_only": {
+  "scanned_rows_with_match": 110,
+  "distinct_final_base_domains": 8,
+  "distinct_initial_base_domains": 9,
+  "distinct_agencies": 7
+ },
+ "weak_signature_only_rows": {
+  "scanned_rows_with_match": 4,
+  "distinct_final_base_domains": 4,
+  "distinct_initial_base_domains": 4,
+  "distinct_agencies": 4
+ },
+ "strong_final_base_domains_ending_gov": 21,
+ "strong_final_base_domains_in_cisa_federal_registry": 21
+}

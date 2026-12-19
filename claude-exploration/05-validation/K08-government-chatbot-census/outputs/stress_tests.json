@@ -1,0 +1,93 @@
+{
+ "federal_count_by_definition": {
+  "strict_strong_vendor_signature": {
+   "base_domains": 22,
+   "agencies": 15
+  },
+  "plus_weak_vendor_signature": {
+   "base_domains": 26,
+   "agencies": 17
+  },
+  "strong_plus_self_hosted_or_generic_chat_hostnames": {
+   "base_domains": 33,
+   "agencies": 19
+  },
+  "all_three": {
+   "base_domains": 37,
+   "agencies": 20
+  }
+ },
+ "federal_live_sites": 12021,
+ "federal_live_sites_loading_gtm_container_in_rendered_scan": 2507,
+ "federal_strong_hit_base_domains": 22,
+ "federal_hit_on_apex_or_www_home_page": 9,
+ "federal_hit_only_on_a_subdomain_site": 13,
+ "federal_strong_hit_base_domains_by_vendor_class": {
+  "contact_center": 15,
+  "ai_bot": 8,
+  "hybrid": 1
+ },
+ "inventory_crosscheck": {
+  "agencies_with_strong_vendor_hit_in_gsa_scan": 15,
+  "of_which_present_in_omb_2025_inventory": 11,
+  "of_which_with_at_least_one_chatbot_related_row": 11,
+  "omb_inventory_agencies": 41,
+  "note": "Agency-level co-occurrence only: the inventory has no website/URL field (only pia_url, code_url, link_to_data), so an observed widget cannot be matched mechanically to an inventory row."
+ },
+ "registry_State_or_territory": {
+  "domains": 1500,
+  "distinct_organization_name_x_state": 800,
+  "orgs_with_2plus_domains": 210,
+  "max_domains_one_org": 54
+ },
+ "registry_City": {
+  "domains": 9805,
+  "distinct_organization_name_x_state": 9394,
+  "orgs_with_2plus_domains": 340,
+  "max_domains_one_org": 7
+ },
+ "registry_County": {
+  "domains": 3069,
+  "distinct_organization_name_x_state": 2891,
+  "orgs_with_2plus_domains": 135,
+  "max_domains_one_org": 8
+ },
+ "registry_state_domains_distinct_state_codes": 56,
+ "extrapolation_frame_domains": 14374,
+ "extrapolation_static_lower_bound": {
+  "web_chat_strong_signature": {
+   "k_of_300_sampled_domains": 7,
+   "point": 335,
+   "low": 163,
+   "high": 681
+  },
+  "ai_bot_class_vendor": {
+   "k_of_300_sampled_domains": 5,
+   "point": 240,
+   "low": 103,
+   "high": 552
+  },
+  "sms_text_prompt_widget": {
+   "k_of_300_sampled_domains": 13,
+   "point": 623,
+   "low": 366,
+   "high": 1045
+  },
+  "home_page_html_obtained": {
+   "k_of_300_sampled_domains": 229,
+   "point": 10972,
+   "low": 10236,
+   "high": 11613
+  }
+ },
+ "pilot_crawl": {
+  "domains": 300,
+  "megabytes_html": 39.9,
+  "median_secs_per_domain": 1.2,
+  "max_secs_per_domain": 120.0,
+  "full_registry_static_estimate": {
+   "domains": 17277,
+   "gigabytes": 2.3
+  }
+ }
+}

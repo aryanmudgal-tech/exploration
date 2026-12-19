@@ -1,0 +1,17 @@
+report_year,court_type,judges_in_office,with_disclosure_row,share_with_disclosure,with_extracted_disclosure,share_extracted
+2015,district,1114,1003,0.9,1001,0.899
+2015,appellate_and_other_federal,273,247,0.905,246,0.901
+2016,district,1115,968,0.868,964,0.865
+2016,appellate_and_other_federal,271,237,0.875,236,0.871
+2017,district,1119,935,0.836,933,0.834
+2017,appellate_and_other_federal,277,235,0.848,234,0.845
+2018,district,1163,944,0.812,936,0.805
+2018,appellate_and_other_federal,294,248,0.844,246,0.837
+2019,district,1218,936,0.768,913,0.75
+2019,appellate_and_other_federal,308,251,0.815,241,0.782
+2020,district,1236,743,0.601,737,0.596
+2020,appellate_and_other_federal,310,181,0.584,180,0.581
+2021,district,1236,3,0.002,2,0.002
+2021,appellate_and_other_federal,310,6,0.019,3,0.01
+2022,district,1236,1,0.001,1,0.001
+2022,appellate_and_other_federal,311,6,0.019,4,0.013

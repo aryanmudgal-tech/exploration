@@ -1,0 +1,132 @@
+{
+ "links_on_page": 66,
+ "links_by_report_year": {
+  "2021": 11,
+  "2022": 13,
+  "2023": 14,
+  "2024": 14,
+  "2025": 14
+ },
+ "files": [
+  {
+   "report_year": "2021",
+   "http": "200",
+   "bytes": 38529,
+   "pages": 6,
+   "text_chars": 13997,
+   "chars_per_page": 2333,
+   "numbered_rows_old_layout_regex": 25,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2021",
+   "http": "200",
+   "bytes": 80156,
+   "pages": 9,
+   "text_chars": 40427,
+   "chars_per_page": 4492,
+   "numbered_rows_old_layout_regex": 74,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2022",
+   "http": "200",
+   "bytes": 54043,
+   "pages": 8,
+   "text_chars": 20553,
+   "chars_per_page": 2569,
+   "numbered_rows_old_layout_regex": 42,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2022",
+   "http": "200",
+   "bytes": 42767,
+   "pages": 7,
+   "text_chars": 17262,
+   "chars_per_page": 2466,
+   "numbered_rows_old_layout_regex": 25,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2023",
+   "http": "200",
+   "bytes": 39299,
+   "pages": 6,
+   "text_chars": 12296,
+   "chars_per_page": 2049,
+   "numbered_rows_old_layout_regex": 25,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2023",
+   "http": "200",
+   "bytes": 37986,
+   "pages": 6,
+   "text_chars": 13028,
+   "chars_per_page": 2171,
+   "numbered_rows_old_layout_regex": 27,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2024",
+   "http": "200",
+   "bytes": 52008,
+   "pages": 7,
+   "text_chars": 19616,
+   "chars_per_page": 2802,
+   "numbered_rows_old_layout_regex": 45,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2024",
+   "http": "200",
+   "bytes": 151683,
+   "pages": 14,
+   "text_chars": 65560,
+   "chars_per_page": 4683,
+   "numbered_rows_old_layout_regex": 170,
+   "has_part_vii_heading": true,
+   "layout": "2021-2024 form (letter codes)",
+   "pdf_producer": null
+  },
+  {
+   "report_year": "2025",
+   "http": "200",
+   "bytes": 54962,
+   "pages": 9,
+   "text_chars": 31386,
+   "chars_per_page": 3487,
+   "numbered_rows_old_layout_regex": 84,
+   "has_part_vii_heading": true,
+   "layout": "2025 form (dollar ranges, per-asset transaction sub-tables)",
+   "pdf_producer": "mPDF 8.2.7"
+  },
+  {
+   "report_year": "2025",
+   "http": "200",
+   "bytes": 63601,
+   "pages": 13,
+   "text_chars": 50380,
+   "chars_per_page": 3875,
+   "numbered_rows_old_layout_regex": 12,
+   "has_part_vii_heading": true,
+   "layout": "2025 form (dollar ranges, per-asset transaction sub-tables)",
+   "pdf_producer": "mPDF 8.2.7"
+  }
+ ]
+}

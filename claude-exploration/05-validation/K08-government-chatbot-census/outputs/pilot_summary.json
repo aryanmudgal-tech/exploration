@@ -1,0 +1,240 @@
+{
+ "sampled": 300,
+ "outcomes": {
+  "ok_html": 229,
+  "robots_disallow": 6,
+  "no_response": 41,
+  "http_error": 4,
+  "http_refused": 5,
+  "robots_refused": 15
+ },
+ "DEFINITIONS": "k = home pages whose static HTML embeds (script/iframe/inline script) a listed signature; n = home pages returned as HTML",
+ "T1_apriori_list_any_class_incl_sms_prompt": {
+  "k": 16,
+  "n": 229,
+  "share": 0.0699,
+  "wilson95": [
+   0.0435,
+   0.1105
+  ]
+ },
+ "T1_apriori_list_web_chat_only_excl_sms_prompt": {
+  "k": 3,
+  "n": 229,
+  "share": 0.0131,
+  "wilson95": [
+   0.0045,
+   0.0378
+  ]
+ },
+ "T2_with_pilot_discovered_signatures_any_class": {
+  "k": 20,
+  "n": 229,
+  "share": 0.0873,
+  "wilson95": [
+   0.0572,
+   0.131
+  ]
+ },
+ "T2_web_chat_only_excl_sms_prompt": {
+  "k": 7,
+  "n": 229,
+  "share": 0.0306,
+  "wilson95": [
+   0.0149,
+   0.0617
+  ]
+ },
+ "T2_web_chat_only_share_of_all_sampled_domains": {
+  "k": 7,
+  "n": 300,
+  "share": 0.0233,
+  "wilson95": [
+   0.0113,
+   0.0474
+  ]
+ },
+ "T2_ai_bot_class_vendor": {
+  "k": 5,
+  "n": 229,
+  "share": 0.0218,
+  "wilson95": [
+   0.0094,
+   0.0501
+  ]
+ },
+ "sms_text_prompt_widget": {
+  "k": 13,
+  "n": 229,
+  "share": 0.0568,
+  "wilson95": [
+   0.0335,
+   0.0947
+  ]
+ },
+ "content_pages_400plus_visible_chars": 206,
+ "T2_web_chat_only_over_content_pages": {
+  "k": 7,
+  "n": 206,
+  "share": 0.034,
+  "wilson95": [
+   0.0166,
+   0.0685
+  ]
+ },
+ "weak_signature_counts": {
+  "Wix Chat (site-builder native app; display state not visible in HTML)": 6,
+  "Zendesk Web Widget / Zopim": 1
+ },
+ "web_chat_strong_or_weak_excl_sms": {
+  "k": 13,
+  "n": 229,
+  "share": 0.0568,
+  "wilson95": [
+   0.0335,
+   0.0947
+  ]
+ },
+ "platform_chat_config_present_state": {
+  "unknown": 3,
+  "disabled": 2
+ },
+ "platform_chat_config_present_no_vendor_signature": 5,
+ "home_page_html_obtained": 229,
+ "final_host_left_sampled_domain": 18,
+ "by_domain_type_html_obtained": {
+  "City": 168,
+  "County": 45,
+  "State or territory": 16
+ },
+ "strong_vendor_signature_in_static_html": {
+  "k": 20,
+  "n": 229,
+  "share": 0.0873,
+  "wilson95": [
+   0.0572,
+   0.131
+  ]
+ },
+ "strong_or_weak_vendor_signature": {
+  "k": 25,
+  "n": 229,
+  "share": 0.1092,
+  "wilson95": [
+   0.075,
+   0.1562
+  ]
+ },
+ "weak_signature_only": {
+  "k": 5,
+  "n": 229,
+  "share": 0.0218,
+  "wilson95": [
+   0.0094,
+   0.0501
+  ]
+ },
+ "strong_signature_share_of_all_sampled_domains": {
+  "k": 20,
+  "n": 300,
+  "share": 0.0667,
+  "wilson95": [
+   0.0436,
+   0.1007
+  ]
+ },
+ "by_domain_type_strong": {
+  "City": {
+   "k": 14,
+   "n": 168,
+   "share": 0.0833,
+   "wilson95": [
+    0.0503,
+    0.135
+   ]
+  },
+  "County": {
+   "k": 5,
+   "n": 45,
+   "share": 0.1111,
+   "wilson95": [
+    0.0484,
+    0.235
+   ]
+  },
+  "State or territory": {
+   "k": 1,
+   "n": 16,
+   "share": 0.0625,
+   "wilson95": [
+    0.0111,
+    0.2833
+   ]
+  }
+ },
+ "vendor_counts": {
+  "TextMyGov": 13,
+  "Wix Chat (site-builder native app; display state not visible in HTML)": 6,
+  "Polimorphic": 2,
+  "GovWell AI chat": 2,
+  "onWebChat": 1,
+  "Zendesk Web Widget / Zopim": 1,
+  "Limb Chatbot (WordPress plugin)": 1,
+  "LiveChat": 1
+ },
+ "strong_hits_by_vendor_class": {
+  "ai_bot": 5,
+  "sms_text_service": 13,
+  "live_chat": 2
+ },
+ "strong_hits_with_ai_words_in_static_visible_text": 0,
+ "strong_hits_with_human_chat_words_in_static_visible_text": 0,
+ "vendor_name_in_text_or_link_only_not_counted": 0,
+ "tag_manager_present": {
+  "k": 61,
+  "n": 229,
+  "share": 0.2664,
+  "wilson95": [
+   0.2133,
+   0.3271
+  ]
+ },
+ "tag_manager_counts": {
+  "Google Tag Manager container": 61
+ },
+ "tag_manager_present_and_no_vendor_signature": {
+  "k": 57,
+  "n": 229,
+  "share": 0.2489,
+  "wilson95": [
+   0.1974,
+   0.3087
+  ]
+ },
+ "strong_hits_that_also_have_tag_manager": 3,
+ "generic_chat_marker_but_no_vendor_signature": {
+  "k": 6,
+  "n": 229,
+  "share": 0.0262,
+  "wilson95": [
+   0.0121,
+   0.056
+  ]
+ },
+ "generic_marker_counts_among_no_vendor": {
+  "chatbot": 5,
+  "chatwidget": 2,
+  "chat with us": 1,
+  "virtual assistant": 1
+ },
+ "near_empty_js_shell_pages_under_400_visible_chars": {
+  "k": 23,
+  "n": 229,
+  "share": 0.1004,
+  "wilson95": [
+   0.0679,
+   0.1462
+  ]
+ },
+ "median_html_bytes": 108225
+}

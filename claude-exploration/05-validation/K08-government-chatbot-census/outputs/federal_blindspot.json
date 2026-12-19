@@ -1,0 +1,29 @@
+{
+ "candidate_federal_base_domains": 30,
+ "fetch_outcomes": {
+  "ok_html": 27,
+  "robots_refused": 2,
+  "robots_disallow": 1
+ },
+ "pages_fetched_as_html": 27,
+ "signature_visible_in_static_html": 20,
+ "signature_invisible_in_static_html": 7,
+ "static_recall_vs_rendered_scan": 0.741,
+ "static_recall_wilson95": [
+  0.553,
+  0.868
+ ],
+ "implied_multiplier_static_to_rendered": 1.35,
+ "implied_multiplier_range_from_ci": [
+  1.15,
+  1.81
+ ],
+ "invisible_cases_with_tag_manager_in_html": 4,
+ "breakdown": {
+  "self_hosted_or_generic_chat_host_visible": 8,
+  "vendor_signature_visible": 12,
+  "vendor_signature_invisible": 6,
+  "self_hosted_or_generic_chat_host_invisible": 1
+ },
+ "caveat": "Federal sites only, n is small, selection is on sites where the RENDERED scan found a widget; it bounds recall of a plain fetch, it says nothing about widgets that GSA itself misses (click-to-load, geo/time gated, consent gated)."
+}

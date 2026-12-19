@@ -1,0 +1,9 @@
+{
+ "what": "Analyst's reading of the caption text of all 155 strict caption-level overlaps (2011-2019 sample), done on screen on 2026-12-18. Counts only; the captions were not saved.",
+ "reviewed": 155,
+ "caption_names_the_issuer_or_a_same_brand_affiliate": 145,
+ "caption_names_a_different_company_that_shares_a_brand_name": 3,
+ "caption_names_the_matched_bank_or_plan_in_a_nominal_capacity_trustee_or_benefit_plan": 7,
+ "not_checked_for_any_item": ["whether the judge recused or was replaced", "whether the judge took any action in the case", "whether the holding was owned on the dates the case was pending", "whose asset it was (filer, spouse, dependent, trust)", "corporate control of affiliates"],
+ "label": "INFERENCE from caption text and general knowledge of corporate brands; not a verification of any case"
+}

@@ -1,0 +1,14 @@
+vendor,class,signature_strength,scanned_urls,distinct_base_domains,distinct_agencies
+Botpress,ai_bot,strong,2,2,2
+Voiceflow,ai_bot,strong,1,1,1
+Google Dialogflow,ai_bot,strong,2,2,2
+Microsoft Bot Framework / Copilot Studio,ai_bot,strong,3,2,2
+Amazon Lex / Connect chat,contact_center,strong,2,2,2
+ChatBot.com,ai_bot,strong,102,1,1
+Freshchat / Freshdesk Messaging,hybrid,strong,1,1,1
+Salesforce Embedded Service / Live Agent,contact_center,strong,25,7,4
+Genesys Cloud / PureCloud,contact_center,strong,3,1,1
+NICE CXone / inContact,contact_center,strong,2,2,2
+Microsoft Dynamics 365 Omnichannel,contact_center,strong,1,1,1
+Oracle Digital Assistant / RightNow chat,contact_center,strong,3,2,2
+Zendesk Web Widget / Zopim,hybrid,weak,4,4,4

@@ -1,0 +1,118 @@
+{
+ "sample": {
+  "bytes_decoded_blocks": 374395554,
+  "blocks_ok": 2409,
+  "blocks_bad": 0,
+  "rows_all": 5206875,
+  "rows_fd": 1842949,
+  "bytes_fetched": 380000000,
+  "total_bytes": 5144011100,
+  "byte_fraction_fetched": 0.07387231337817292,
+  "byte_fraction_decoded": 0.07278280445390174,
+  "n_chunks": 38,
+  "chunk_bytes": 10000000
+ },
+ "cluster_jackknife_strict_rate": {
+  "clusters": 38,
+  "strict_per_10000_cases": 10.62,
+  "jackknife_se": 1.37,
+  "approx_95pct_interval": [
+   7.93,
+   13.3
+  ]
+ },
+ "concentration_strict": {
+  "distinct_judges_with_strict_overlap": 91,
+  "share_of_strict_overlaps_from_top5_judges": 0.219,
+  "judges_with_one_strict_overlap": 62,
+  "distinct_courts": 47,
+  "share_from_single_largest_court": 0.129
+ },
+ "sampling_fraction_used": 0.07278280445390174,
+ "issuer_universe": {
+  "sp500_rows_parsed": 503,
+  "hand_added_former": 24,
+  "phrases": 534,
+  "ambiguous_single_token_phrases": 89,
+  "financial_sector_issuers": 79
+ },
+ "docket_sample_counts": {
+  "civil_2011_2019_with_assigned_id": 149192,
+  "civil_assigned_judge_has_disclosure_that_year": 145983,
+  "civil_assigned_judge_no_disclosure_that_year": 3209,
+  "civil_cases_assigned_filer_not_in_district_judge_denominator": 9665,
+  "fd_civil_filed_2016": 10988,
+  "fd_civil_filed_2016_assigned_str_only": 274,
+  "fd_civil_filed_2016_with_assigned_id": 10280,
+  "fd_civil_filed_2017": 13863,
+  "fd_civil_filed_2017_assigned_str_only": 408,
+  "fd_civil_filed_2017_with_assigned_id": 12263,
+  "fd_civil_filed_2018": 14661,
+  "fd_civil_filed_2018_assigned_str_only": 551,
+  "fd_civil_filed_2018_with_assigned_id": 12842,
+  "fd_civil_filed_2019": 17175,
+  "fd_civil_filed_2019_assigned_str_only": 768,
+  "fd_civil_filed_2019_with_assigned_id": 14418,
+  "fd_filed_2016": 45521,
+  "fd_filed_2017": 41994,
+  "fd_filed_2018": 49228,
+  "fd_filed_2019": 52422,
+  "fd_no_date_filed": 36172,
+  "fd_rows": 1842949
+ },
+ "funnel_2011_2019": {
+  "1_raw_name_overlap": 720,
+  "1x_dropped_holding_class_account": 323,
+  "1x_dropped_holding_class_bare_financial": 152,
+  "1x_dropped_holding_class_bond": 18,
+  "1x_dropped_holding_class_fund": 55,
+  "1x_dropped_holding_class_insurance": 10,
+  "2_after_holding_type_check": 165,
+  "2x_dropped_name_collision": 10,
+  "3_after_name_collision_check": 155,
+  "3x_strict_assigned_filer_not_in_district_judge_denominator": 5,
+  "4a_parent_named_in_caption": 43,
+  "4b_affiliate_or_subsidiary_named_only": 112,
+  "5_holding_has_year_end_value": 92,
+  "6_parent_named_and_year_end_value": 22
+ },
+ "strict_overlap_time_to_termination": {
+  "terminated_31_180_days": 60,
+  "terminated_after_180_days": 72,
+  "terminated_within_30_days": 23
+ },
+ "strict_overlap_nature_of_suit_top": {
+  "220": 17,
+  "360": 17,
+  "830": 16,
+  "442": 12,
+  "190": 8,
+  "290": 8,
+  "365": 7,
+  "440": 6
+ },
+ "strict_overlaps_distinct_issuers": 41,
+ "strict_overlaps_share_top5_issuers": 0.548,
+ "pooled_2011_2019": {
+  "district_judge_years": 8687,
+  "raw_in_sample": 720,
+  "strict_in_sample": 155,
+  "strictest_in_sample": 22,
+  "est_raw_per_100_judge_years": 113.9,
+  "est_strict_per_100_judge_years": 24.5,
+  "est_strictest_per_100_judge_years": 3.5,
+  "share_raw_surviving_to_strict": 0.215,
+  "share_raw_surviving_to_strictest": 0.031,
+  "strict_per_10000_cases_with_disclosing_judge": 10.62
+ },
+ "holding_row_classes_2018": {
+  "account": 3560,
+  "bare": 8486,
+  "bond": 839,
+  "equity_explicit": 26342,
+  "fund": 2854,
+  "insurance": 153,
+  "redacted_row": 1107
+ },
+ "investment_rows_2018": 159570
+}

@@ -1,0 +1,13 @@
+{
+ "bytes_decoded_blocks": 374395554,
+ "blocks_ok": 2409,
+ "blocks_bad": 0,
+ "rows_all": 5206875,
+ "rows_fd": 1842949,
+ "bytes_fetched": 380000000,
+ "total_bytes": 5144011100,
+ "byte_fraction_fetched": 0.07387231337817292,
+ "byte_fraction_decoded": 0.07278280445390174,
+ "n_chunks": 38,
+ "chunk_bytes": 10000000
+}

@@ -1,0 +1,145 @@
+{
+ "rows": 3611,
+ "agencies": 41,
+ "development_stage": {
+  "Pre-deployment": 1479,
+  "Deployed": 1040,
+  "Pilot": 440,
+  "": 338,
+  "Retired": 314
+ },
+ "A_chatbot_only__name_and_description_fields": {
+  "rows": 184,
+  "agencies": 26
+ },
+ "A_chatbot_only__all_fields": {
+  "rows": 189,
+  "agencies": 26
+ },
+ "A_chatbot_only__use_case_name_only": {
+  "rows": 124,
+  "agencies": 22
+ },
+ "B_chatbot_or_virtual_assistant_or_agent_or_conversational__name_and_description_fields": {
+  "rows": 223,
+  "agencies": 29
+ },
+ "B_chatbot_or_virtual_assistant_or_agent_or_conversational__all_fields": {
+  "rows": 229,
+  "agencies": 29
+ },
+ "B_chatbot_or_virtual_assistant_or_agent_or_conversational__use_case_name_only": {
+  "rows": 140,
+  "agencies": 23
+ },
+ "C_B_plus_any_chat_word__name_and_description_fields": {
+  "rows": 285,
+  "agencies": 30
+ },
+ "C_B_plus_any_chat_word__all_fields": {
+  "rows": 300,
+  "agencies": 31
+ },
+ "C_B_plus_any_chat_word__use_case_name_only": {
+  "rows": 170,
+  "agencies": 26
+ },
+ "B_public_vs_internal_keyword_heuristic": {
+  "public_words_only": 31,
+  "neither": 62,
+  "internal_words_only": 86,
+  "both": 44
+ },
+ "B_development_stage": {
+  "Pre-deployment": 95,
+  "Deployed": 64,
+  "Pilot": 39,
+  "Retired": 16,
+  "": 9
+ },
+ "B_is_withheld": {
+  "No": 156,
+  "": 67
+ },
+ "B_rows_per_agency_top10": [
+  [
+   "HHS",
+   52
+  ],
+  [
+   "TREAS",
+   19
+  ],
+  [
+   "DOE",
+   18
+  ],
+  [
+   "DOJ",
+   18
+  ],
+  [
+   "VA",
+   17
+  ],
+  [
+   "DHS",
+   15
+  ],
+  [
+   "GSA",
+   12
+  ],
+  [
+   "USDA",
+   12
+  ],
+  [
+   "DOC",
+   7
+  ],
+  [
+   "DOT",
+   6
+  ]
+ ],
+ "fields_available": [
+  "agency",
+  "agency_name",
+  "id",
+  "use_case_name",
+  "agency_bureau",
+  "contact_email",
+  "is_withheld",
+  "development_stage",
+  "is_high_impact",
+  "HI_justification",
+  "topic_area",
+  "classification",
+  "problem_solved",
+  "benefits",
+  "system_outputs",
+  "operational_date",
+  "contracting_usage",
+  "vendor_name",
+  "have_ato",
+  "system_name_ato",
+  "data_description",
+  "link_to_data",
+  "has_pii",
+  "pia_url",
+  "demographic_features",
+  "has_custom_code",
+  "code_url",
+  "hi_testing_conducted",
+  "hi_assessment_completed",
+  "hi_potential_impacts",
+  "hi_independent_review",
+  "hi_ongoing_monitoring",
+  "hi_training_established",
+  "hi_failsafe_presence",
+  "hi_appeal_process",
+  "hi_public_consultation"
+ ],
+ "has_url_or_domain_field_for_matching_to_a_website": false
+}

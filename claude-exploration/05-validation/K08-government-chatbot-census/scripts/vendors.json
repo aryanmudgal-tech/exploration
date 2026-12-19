@@ -1,0 +1,813 @@
+{
+ "_comment": "Chat-widget vendor signatures. 'cls' is the vendor's primary product class as publicly marketed: ai_bot (bot-first / LLM or NLU chatbot builder), live_chat (human live-chat-first), hybrid (platform that ships both bot and human chat; cannot be told apart from the loader), contact_center (enterprise contact-centre web messaging, bot or human). 'strength': strong = the signature is specific to a chat/messaging widget; weak = the signature also loads for non-chat products of the same vendor (help-centre widget, CRM tracking), so presence does not prove a chat widget. Patterns are case-insensitive regexes applied to hostnames/URLs (GSA third-party fields) and to raw HTML. Class sms_text_service = an on-page prompt that invites the visitor to text keywords to a phone number (automated SMS replies); it is not an in-page chat. Entries with discovered_in_pilot=true were NOT in the a-priori list; they were added after reading generic 'chat' markers on the pilot pages, so prevalence is reported with and without them.",
+ "vendors": [
+  {
+   "name": "Citibot",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "citibot\\.(io|net|com)"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Polimorphic",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "app\\.polimorphic\\.com",
+    "polimorphic\\.com/organizations"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "CivicPlus Chatbot / Frase",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "app\\.frase\\.io",
+    "frase\\.io/js",
+    "chatbot\\.civicplus"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Botpress",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "botpress\\.cloud",
+    "cdn\\.botpress",
+    "mediafiles\\.botpress"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Voiceflow",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "cdn\\.voiceflow\\.com",
+    "general-runtime\\.voiceflow\\.com",
+    "voiceflow\\.com/widget"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Chatbase",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "chatbase\\.co"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Google Dialogflow",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "dialogflow\\.cloud\\.google\\.com",
+    "dialogflow-console",
+    "<df-messenger",
+    "dialogflow\\.googleapis\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "IBM watsonx / Watson Assistant",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "assistant\\.watson\\.(appdomain\\.)?cloud",
+    "watsonAssistantChatOptions",
+    "watson\\.appdomain\\.cloud"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Microsoft Bot Framework / Copilot Studio",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "botframework\\.com",
+    "powerva\\.microsoft\\.com",
+    "copilotstudio\\.(preview\\.)?microsoft\\.com",
+    "botframework-webchat",
+    "webchat\\.botframework"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Amazon Lex / Connect chat",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "amazon-connect-chat-interface",
+    "[a-z0-9-]+\\.my\\.connect\\.aws",
+    "lex-web-ui",
+    "connect\\.[a-z0-9-]+\\.amazonaws\\.com/chat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Ada",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "static\\.ada\\.support",
+    "\\.ada\\.support"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Kore.ai",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "kore\\.ai",
+    "korebots\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Cognigy",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "cognigy\\.(ai|cloud)"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Ivy.ai",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "bot\\.ivy\\.ai",
+    "\\.ivy\\.ai"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Ocelot",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "ocelotbot\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Capacity",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "capacity\\.com/(concierge|chat)",
+    "concierge\\.capacity"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Zammo",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "zammo\\.ai"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Yellow.ai",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "yellow\\.ai",
+    "yellowmessenger\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Landbot",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "landbot\\.io"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "DocsBot / SiteGPT / Wonderchat / CustomGPT / Chatling / Botsonic / Dante (LLM site bots)",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "docsbot\\.ai",
+    "sitegpt\\.ai",
+    "wonderchat\\.io",
+    "customgpt\\.ai",
+    "chatling\\.ai",
+    "botsonic\\.com",
+    "writesonic\\.com/botsonic",
+    "dante-ai\\.com",
+    "chatsimple\\.ai",
+    "elfsight\\.com/.{0,40}chatbot",
+    "interfaces\\.zapier\\.com",
+    "cdn\\.jotfor\\.ms/agent",
+    "typebot\\.io",
+    "flowiseai"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Kommunicate",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "kommunicate\\.io"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "ChatBot.com",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "cdn\\.chatbot\\.com",
+    "openwidget\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Hello Lamp Post",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "hellolamppost\\.co"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "TextMyGov",
+   "cls": "sms_text_service",
+   "strength": "strong",
+   "pat": [
+    "textmygov\\.com/(widget|wp-content/widget)",
+    "textMyGovWidget"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Intercom",
+   "cls": "hybrid",
+   "strength": "strong",
+   "pat": [
+    "widget\\.intercom\\.io",
+    "intercomcdn\\.com",
+    "api-iam\\.intercom\\.io",
+    "intercomSettings"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Drift",
+   "cls": "hybrid",
+   "strength": "strong",
+   "pat": [
+    "js\\.driftt\\.com",
+    "drift\\.com/core",
+    "driftt\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Tidio",
+   "cls": "hybrid",
+   "strength": "strong",
+   "pat": [
+    "code\\.tidio\\.co",
+    "tidiochat",
+    "tidio\\.co"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Crisp",
+   "cls": "hybrid",
+   "strength": "strong",
+   "pat": [
+    "client\\.crisp\\.chat",
+    "CRISP_WEBSITE_ID"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Freshchat / Freshdesk Messaging",
+   "cls": "hybrid",
+   "strength": "strong",
+   "pat": [
+    "wchat\\.freshchat\\.com",
+    "freshchat\\.com",
+    "\\.freshbots\\.ai",
+    "fw-cdn\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Salesforce Embedded Service / Live Agent",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "salesforceliveagent\\.com",
+    "salesforce-scrt\\.com",
+    "embeddedservice",
+    "embedded_svc",
+    "/ESW[A-Za-z0-9_]+/assets/js/bootstrap"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Genesys Cloud / PureCloud",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "mypurecloud\\.com",
+    "\\.pure\\.cloud",
+    "us-gov-pure\\.cloud",
+    "genesys\\.cloud",
+    "genesyscloud",
+    "genesys-bootstrap",
+    "cxbus",
+    "\\.genesys\\.com/widgets"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "LivePerson",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "lpsnmedia\\.net",
+    "liveperson\\.net",
+    "lptag\\.liveperson"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Nuance / TouchCommerce",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "touchcommerce\\.com",
+    "nuance-va",
+    "nuancechat",
+    "\\.digital\\.nuance\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "[24]7.ai",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "247-inc\\.(net|com)",
+    "\\.247\\.ai",
+    "px\\.247"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "NICE CXone / inContact",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "nice-incontact\\.com",
+    "niceincontact\\.com",
+    "brandembassy\\.com",
+    "nicecxone\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Five9",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "app\\.five9\\.com",
+    "five9\\.com/consoles",
+    "cdn\\.prod\\.us\\.five9\\.net",
+    "five9-social-widget",
+    "five9\\.(com|net)"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Talkdesk",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "talkdeskapp\\.com",
+    "talkdesk-chat",
+    "talkdeskchatsdk"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Twilio Flex WebChat",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "flex\\.twilio\\.com",
+    "twiliocdn\\.com/sdk/js/webchat",
+    "flex-webchat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Glia / SaleMove",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "api\\.glia\\.com",
+    "salemove\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "eGain",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "egain\\.cloud",
+    "\\.egain\\.com",
+    "egainchat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Verint / KANA",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "verintcloudservices",
+    "\\.kana\\.com",
+    "verint-?live-?chat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Sprinklr Live Chat",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "live-chat[a-z0-9.-]*\\.sprinklr\\.com",
+    "sprinklr\\.com/api/livechat",
+    "sprChat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Microsoft Dynamics 365 Omnichannel",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "omnichannelengagementhub\\.(com|us)",
+    "oc-cdn-[a-z0-9-]+\\.azureedge\\.net",
+    "LiveChatBootstrapper"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "ServiceNow Virtual Agent",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "sn_va_web_client",
+    "service-now\\.com/.{0,60}va_web"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Oracle Digital Assistant / RightNow chat",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "rnengage",
+    "oracle\\.com/.{0,40}oda",
+    "\\.digitalassistant\\.oci\\.oraclecloud\\.com",
+    "inlay-oracle-chat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Quiq",
+   "cls": "contact_center",
+   "strength": "strong",
+   "pat": [
+    "quiq-cdn\\.com",
+    "goquiq\\.com",
+    "quiq\\.com/app/webchat",
+    "quiqchat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Comm100",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "comm100\\.(com|io)",
+    "comm100cdn"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "tawk.to",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "embed\\.tawk\\.to",
+    "tawk\\.to",
+    "Tawk_API"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "LiveChat",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "cdn\\.livechatinc\\.com",
+    "livechatinc\\.com",
+    "__lc\\.license"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Olark",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "static\\.olark\\.com",
+    "olark\\.identify",
+    "\\.olark\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Zoho SalesIQ",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "salesiq\\.zoho(public)?\\.com",
+    "zsiqscript",
+    "\\$zoho\\.salesiq"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "SnapEngage",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "snapengage\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Pure Chat",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "purechat\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "BoldChat / Bold360 / Genesys DX",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "boldchat\\.com",
+    "bold360\\.com",
+    "nanorep\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "JivoChat",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "jivosite\\.com",
+    "jivochat\\.com",
+    "code\\.jivo"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Smartsupp",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "smartsuppchat\\.com",
+    "smartsupp\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Userlike",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "userlike-cdn",
+    "userlike\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Social Intents",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "socialintents\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Velaro",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "velaro\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "LiveAgent / LiveHelpNow / ProProfs / Chaport / Formilla / Chatwoot / Tiledesk (small live-chat tools)",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "ladesk\\.com",
+    "livehelpnow\\.net",
+    "proprofs\\.com/chat",
+    "live2support",
+    "chaport\\.com",
+    "formilla\\.com",
+    "chatwoot",
+    "tiledesk\\.com",
+    "clickdesk\\.com",
+    "mylivechat\\.com",
+    "livezilla",
+    "whoson\\.com",
+    "chatra\\.io",
+    "gorgias\\.chat",
+    "re-?amaze\\.com",
+    "kustomerapp\\.com",
+    "kayako\\.com/.{0,30}messenger",
+    "happyfoxchat\\.com",
+    "acquire\\.io",
+    "engati\\.com",
+    "manychat\\.com",
+    "chatfuel\\.com",
+    "hellotars\\.com",
+    "collect\\.chat"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Podium / Birdeye webchat",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "connect\\.podium\\.com",
+    "birdeye\\.com/.{0,40}(webchat|chat)"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Help Scout Beacon",
+   "cls": "live_chat",
+   "strength": "weak",
+   "pat": [
+    "beacon-v2\\.helpscout\\.net"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "Zendesk Web Widget / Zopim",
+   "cls": "hybrid",
+   "strength": "weak",
+   "pat": [
+    "static\\.zdassets\\.com",
+    "ekr\\.zdassets\\.com",
+    "zopim\\.com",
+    "zdassets\\.com/ekr/snippet"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "HubSpot Conversations",
+   "cls": "hybrid",
+   "strength": "weak",
+   "pat": [
+    "js\\.usemessages\\.com",
+    "usemessages\\.com"
+   ],
+   "discovered_in_pilot": false
+  },
+  {
+   "name": "GovWell AI chat",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "app\\.govwell\\.com/api/ai-chat-bot"
+   ],
+   "discovered_in_pilot": true
+  },
+  {
+   "name": "Wix Chat (site-builder native app; display state not visible in HTML)",
+   "cls": "live_chat",
+   "strength": "weak",
+   "pat": [
+    "engage\\.wixapps\\.net/chat-widget-server"
+   ],
+   "discovered_in_pilot": true
+  },
+  {
+   "name": "onWebChat",
+   "cls": "live_chat",
+   "strength": "strong",
+   "pat": [
+    "onwebchat\\.com",
+    "onWebChat\\s*="
+   ],
+   "discovered_in_pilot": true
+  },
+  {
+   "name": "Limb Chatbot (WordPress plugin)",
+   "cls": "ai_bot",
+   "strength": "strong",
+   "pat": [
+    "plugins/limb-chatbot"
+   ],
+   "discovered_in_pilot": true
+  }
+ ],
+ "tag_managers": [
+  {
+   "name": "Google Tag Manager container",
+   "pat": [
+    "googletagmanager\\.com/gtm\\.js",
+    "googletagmanager\\.com/ns\\.html\\?id=GTM-",
+    "['\"]GTM-[A-Z0-9]{4,}['\"]"
+   ]
+  },
+  {
+   "name": "Adobe Launch / DTM",
+   "pat": [
+    "assets\\.adobedtm\\.com"
+   ]
+  },
+  {
+   "name": "Tealium",
+   "pat": [
+    "tags\\.tiqcdn\\.com"
+   ]
+  },
+  {
+   "name": "Segment",
+   "pat": [
+    "cdn\\.segment\\.com/analytics"
+   ]
+  },
+  {
+   "name": "Ensighten / Piwik PRO / Matomo TM",
+   "pat": [
+    "nexus\\.ensighten\\.com",
+    "piwik\\.pro/.{0,40}containers",
+    "/js/container_[A-Za-z0-9]+\\.js"
+   ]
+  }
+ ],
+ "generic_chat_markers": [
+  "chat-?bot",
+  "virtual[ -]assistant",
+  "live[ -]?chat",
+  "chat[ -]with[ -]us",
+  "webchat",
+  "chat-?widget",
+  "ask[ -]a[ -]question"
+ ],
+ "platform_config_markers": [
+  {
+   "name": "Apptegy CMS AI-chat config (flag tells enabled/disabled)",
+   "pat": "cms_ai_chat_enabled",
+   "enabled_pat": "cms_(display_)?ai_chat(_enabled)?\\\\?\"\\s*:\\s*true"
+  },
+  {
+   "name": "CMS-embedded 'ChatBot' prompt template (state unknown from HTML)",
+   "pat": "\"ruleType\"\\s*:\\s*\"ChatBot\"",
+   "enabled_pat": null
+  }
+ ]
+}
