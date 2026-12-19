@@ -41,13 +41,13 @@ Small real-data test (run today; scripts in the working folder, one robots.txt r
 
 ## 3. Demand, for and against
 
-**(a) Done by hand in 2025 or 2026.** VERIFIED: Stanford RegLab found bots by "targeted Google searches" (August 2024, July 2025; published November 2025). VERIFIED: the Route Fifty commentator tested three city bots in March 2026 and could not reach three others. VERIFIED: Codint checked 342 Dutch municipalities on 2026-12-04. SEARCH-RESULT ONLY: UC Irvine team (2026 to 2027), Krüger (2025).
+**(a) Done by hand in 2025 or 2026.** VERIFIED: Stanford RegLab located bots through web searches of state sites (August 2024, July 2025; published November 2025). VERIFIED: the Route Fifty commentator tested three city bots in March 2026 and could not reach three others. VERIFIED: Codint checked 342 Dutch municipalities on 2026-12-04. SEARCH-RESULT ONLY: UC Irvine team (2026 to 2027), Krüger (2025).
 
-**(b) Explicit requests.** None found for a census or list. The Route Fifty piece asks cities to "Make systems testable" for journalists, researchers and oversight bodies (VERIFIED, https://www.route-fifty.com/artificial-intelligence/2026/03/i-tested-3-city-ai-chatbots-heres-what-they-actually-do/412202/). That is a request for access, not for a directory. Two targeted searches and the GSA issue trackers returned no request.
+**(b) Explicit requests.** None found for a census or list. The Route Fifty piece asks cities to keep their bots reachable on the open web so journalists, researchers and oversight bodies can test them (VERIFIED, https://www.route-fifty.com/artificial-intelligence/2026/03/i-tested-3-city-ai-chatbots-heres-what-they-actually-do/412202/). That is a request for access, not for a directory. Two targeted searches and the GSA issue trackers returned no request.
 
 **(c) Signs users have enough.** INFERENCE: each research team builds a scoped list in hours and needs it once. Associations and vendors rely on surveys. Trade reporters work from press releases. Texas enforcement runs on consumer complaints. None of these groups depends on a recurring feed.
 
-**(d) Precedents.** VERIFIED: WebAIM Million, an annual homepage scan, has run since 2019 and is widely cited (https://webaim.org/projects/million/); it is institution-backed. VERIFIED: one individual's analyses of federal .gov domains (2011 to 2015, https://ben.balter.com/2015/05/11/third-analysis-of-federal-executive-dotgovs/) were not continued. First analyst, VERIFIED: Algorithm Tips stopped in 2022. INFERENCE: recurring web surveys that last have an institution behind them; solo ones end as one-offs.
+**(d) Precedents.** VERIFIED: WebAIM Million, an annual scan of one million homepages, is live (https://webaim.org/projects/million/) and Hacker News lists editions from 2020 to 2026; INFERENCE: it is institution-backed. VERIFIED: one individual published repeated analyses of federal .gov domains (2014 and 2015 editions seen, https://ben.balter.com/2015/05/11/third-analysis-of-federal-executive-dotgovs/); INFERENCE: the series was not continued. First analyst, VERIFIED: Algorithm Tips stopped in 2022. INFERENCE: recurring web surveys that last have an institution behind them; solo ones end as one-offs.
 
 **First five users (INFERENCE).**
 1. StateScoop, state and local AI reporter: context figures for launch stories. Needs a methods page, dated screenshots, a hand-checked error rate.
@@ -67,7 +67,7 @@ Small real-data test (run today; scripts in the working folder, one robots.txt r
 
 - **Implied accusation.** In Texas, "no AI disclosure seen" reads as an alleged violation with penalties from $10,000. Whether a widget is an "AI system" cannot be determined from outside, and the law allows disclosure by hyperlink. Reduce: publish observations only, state "not a legal determination", classify each widget as scripted, live chat, generative or unknown, send each government its record before release, keep a public correction log.
 - **Access and terms.** Honour robots.txt and refusals; identify the client; one visit per site per run. SPECULATION: opening a widget may start a vendor session that the agency pays for or counts; check vendor documentation and read the page without opening the widget where possible.
-- **Political sensitivity.** VERIFIED: the federal america.gov chatbot drew partisan coverage in September 2026 (Hacker News listings). Keep federal rows factual.
+- **Political sensitivity.** VERIFIED: the federal america.gov chatbot drew politically charged coverage in September 2026 (Hacker News listings). Keep federal rows factual.
 - **Misuse.** Publish page addresses, not chat endpoints.
 - **Misreading.** .gov covers only part of local government; say so on every chart.
 
@@ -102,6 +102,6 @@ Final statute text of California SB 896 (leginfo, public.law and LegiScan return
 - WebSearch (9 of 9; one extended): crawl-based chatbot prevalence studies; UC Irvine project; BuiltWith/Wappalyzer/HTTP Archive .gov chat data; laws requiring government chatbot disclosure; SB 896 text; TRAIGA 552.051 compliance reviews; "state of" local-government chatbot reports; database/census/map of public-facing government chatbots (extended); "no comprehensive list" statements.
 - Firecrawl (5 of 5): German (Krüger dataset, --country DE); French (recensement chatbots collectivités, --country FR); Spanish (chatbots ayuntamientos, --country ES); "we scanned government websites for chatbots"; association and nonprofit trackers.
 - GitHub (14): repository searches for gov chatbot detectors, scans, fingerprints, trackers, disclosure audits, Dutch and German terms, municipal datasets; issue searches in GSA and CISA repositories.
-- Other APIs: Hacker News (12 queries), Crossref (6), arXiv (4, no results returned), NSF awards (3, noisy), Federal Register (2), Zenodo, Hugging Face, Harvard Dataverse, Wikipedia, HTTP Archive, Internet Archive availability.
+- Other APIs: Hacker News (about 12 queries), Crossref (6), arXiv (4, no results returned), NSF awards (3, noisy), Federal Register (2), Zenodo, Hugging Face, Harvard Dataverse, Wikipedia, HTTP Archive, Internet Archive availability.
 - Pages and files opened: about 20, including two Texas bills, the Texas AG page, the SB 896 analysis, the Stanford article, the Codint study, the CISA registry and the executive order.
 - Data test: 219 Texas .gov homepages, static HTML only (results and scripts in the working folder, not in the repository).
