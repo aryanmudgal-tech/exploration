@@ -1,0 +1,494 @@
+{
+ "concentration_by_year": [
+  {
+   "year": 2019,
+   "lag_181_plus_reports": 19724,
+   "top5_codes": [
+    "MNT",
+    "QBJ",
+    "DSQ",
+    "PQF",
+    "FPA"
+   ],
+   "top5_counts": [
+    3444,
+    2280,
+    1878,
+    1294,
+    1132
+   ],
+   "top5_share_pct": 50.8,
+   "top1_share_pct": 17.5
+  },
+  {
+   "year": 2020,
+   "lag_181_plus_reports": 15002,
+   "top5_codes": [
+    "LZG",
+    "DZE",
+    "OLO",
+    "HHS",
+    "OYC"
+   ],
+   "top5_counts": [
+    1917,
+    1599,
+    982,
+    858,
+    731
+   ],
+   "top5_share_pct": 40.6,
+   "top1_share_pct": 12.8
+  },
+  {
+   "year": 2021,
+   "lag_181_plus_reports": 136724,
+   "top5_codes": [
+    "DZE",
+    "PZE",
+    "FRN",
+    "QLG",
+    "MVK"
+   ],
+   "top5_counts": [
+    53761,
+    48065,
+    15148,
+    7934,
+    1134
+   ],
+   "top5_share_pct": 92.2,
+   "top1_share_pct": 39.3
+  },
+  {
+   "year": 2022,
+   "lag_181_plus_reports": 284843,
+   "top5_codes": [
+    "FRN",
+    "OZP",
+    "OYC",
+    "BZD",
+    "OZO"
+   ],
+   "top5_counts": [
+    131904,
+    41813,
+    37303,
+    23144,
+    19067
+   ],
+   "top5_share_pct": 88.9,
+   "top1_share_pct": 46.3
+  },
+  {
+   "year": 2023,
+   "lag_181_plus_reports": 88643,
+   "top5_codes": [
+    "OZP",
+    "MDS",
+    "CBK",
+    "BZD",
+    "LGW"
+   ],
+   "top5_counts": [
+    23193,
+    9264,
+    7558,
+    7510,
+    5854
+   ],
+   "top5_share_pct": 60.2,
+   "top1_share_pct": 26.2
+  },
+  {
+   "year": 2024,
+   "lag_181_plus_reports": 142712,
+   "top5_codes": [
+    "DZE",
+    "BZD",
+    "OZD",
+    "NXC",
+    "LGW"
+   ],
+   "top5_counts": [
+    48362,
+    47904,
+    10914,
+    5622,
+    3062
+   ],
+   "top5_share_pct": 81.2,
+   "top1_share_pct": 33.9
+  },
+  {
+   "year": 2025,
+   "lag_181_plus_reports": 114216,
+   "top5_codes": [
+    "BZD",
+    "BRY",
+    "OZP",
+    "OWB",
+    "QFG"
+   ],
+   "top5_counts": [
+    54218,
+    13006,
+    7189,
+    6716,
+    4882
+   ],
+   "top5_share_pct": 75.3,
+   "top1_share_pct": 47.5
+  },
+  {
+   "year": 2026,
+   "lag_181_plus_reports": 458568,
+   "top5_codes": [
+    "QBJ",
+    "OSR",
+    "QLG",
+    "PZE",
+    "QFG"
+   ],
+   "top5_counts": [
+    214262,
+    58103,
+    55191,
+    15247,
+    13493
+   ],
+   "top5_share_pct": 77.7,
+   "top1_share_pct": 46.7
+  }
+ ],
+ "2026_top_codes_181_plus": [
+  {
+   "product_code": "QBJ",
+   "lag_181_plus": 214262,
+   "share_of_all_181_plus_pct": 46.7,
+   "all_mfr_reports_2026": 614625,
+   "missing_awareness_2026": 40281
+  },
+  {
+   "product_code": "OSR",
+   "lag_181_plus": 58103,
+   "share_of_all_181_plus_pct": 12.7,
+   "all_mfr_reports_2026": 59911,
+   "missing_awareness_2026": 388
+  },
+  {
+   "product_code": "QLG",
+   "lag_181_plus": 55191,
+   "share_of_all_181_plus_pct": 12.0,
+   "all_mfr_reports_2026": 122571,
+   "missing_awareness_2026": 37791
+  },
+  {
+   "product_code": "PZE",
+   "lag_181_plus": 15247,
+   "share_of_all_181_plus_pct": 3.3,
+   "all_mfr_reports_2026": 29015,
+   "missing_awareness_2026": 10400
+  },
+  {
+   "product_code": "QFG",
+   "lag_181_plus": 13493,
+   "share_of_all_181_plus_pct": 2.9,
+   "all_mfr_reports_2026": 381603,
+   "missing_awareness_2026": 10574
+  },
+  {
+   "product_code": "BZD",
+   "lag_181_plus": 11471,
+   "share_of_all_181_plus_pct": 2.5,
+   "all_mfr_reports_2026": 49854,
+   "missing_awareness_2026": 614
+  },
+  {
+   "product_code": "ITJ",
+   "lag_181_plus": 10090,
+   "share_of_all_181_plus_pct": 2.2,
+   "all_mfr_reports_2026": 12997,
+   "missing_awareness_2026": 1525
+  },
+  {
+   "product_code": "NAY",
+   "lag_181_plus": 9425,
+   "share_of_all_181_plus_pct": 2.1,
+   "all_mfr_reports_2026": 45006,
+   "missing_awareness_2026": 819
+  },
+  {
+   "product_code": "IOR",
+   "lag_181_plus": 5060,
+   "share_of_all_181_plus_pct": 1.1,
+   "all_mfr_reports_2026": 6508,
+   "missing_awareness_2026": 729
+  },
+  {
+   "product_code": "DXN",
+   "lag_181_plus": 4355,
+   "share_of_all_181_plus_pct": 0.9,
+   "all_mfr_reports_2026": 5628,
+   "missing_awareness_2026": 193
+  },
+  {
+   "product_code": "OZP",
+   "lag_181_plus": 4251,
+   "share_of_all_181_plus_pct": 0.9,
+   "all_mfr_reports_2026": 110470,
+   "missing_awareness_2026": 3003
+  },
+  {
+   "product_code": "LLI",
+   "lag_181_plus": 3156,
+   "share_of_all_181_plus_pct": 0.7,
+   "all_mfr_reports_2026": 4527,
+   "missing_awareness_2026": 189
+  },
+  {
+   "product_code": "INM",
+   "lag_181_plus": 2838,
+   "share_of_all_181_plus_pct": 0.6,
+   "all_mfr_reports_2026": 3405,
+   "missing_awareness_2026": 181
+  },
+  {
+   "product_code": "FMI",
+   "lag_181_plus": 2811,
+   "share_of_all_181_plus_pct": 0.6,
+   "all_mfr_reports_2026": 4439,
+   "missing_awareness_2026": 106
+  },
+  {
+   "product_code": "FMF",
+   "lag_181_plus": 2800,
+   "share_of_all_181_plus_pct": 0.6,
+   "all_mfr_reports_2026": 6614,
+   "missing_awareness_2026": 212
+  }
+ ],
+ "2026_top_codes_missing_awareness": [
+  [
+   "DZE",
+   269681
+  ],
+  [
+   "QBJ",
+   40281
+  ],
+  [
+   "QLG",
+   37791
+  ],
+  [
+   "FPA",
+   13653
+  ],
+  [
+   "QFG",
+   10574
+  ],
+  [
+   "PZE",
+   10400
+  ],
+  [
+   "OZP",
+   3003
+  ],
+  [
+   "NAD",
+   2688
+  ],
+  [
+   "ITJ",
+   1525
+  ],
+  [
+   "BRY",
+   1282
+  ]
+ ],
+ "2026_missing_total": 431929,
+ "2026_181_plus_by_event_type": [
+  [
+   "Malfunction",
+   445569
+  ],
+  [
+   "Injury",
+   12276
+  ],
+  [
+   "Death",
+   479
+  ],
+  [
+   "Other",
+   244
+  ]
+ ],
+ "2026_181_plus_by_remedial_action": [
+  [
+   "",
+   294491
+  ],
+  [
+   "Recall",
+   153714
+  ],
+  [
+   "Notification",
+   58782
+  ],
+  [
+   "Other",
+   9622
+  ],
+  [
+   "Replace",
+   452
+  ],
+  [
+   "Repair",
+   276
+  ],
+  [
+   "Inspection",
+   106
+  ],
+  [
+   "Modification/Adjustment",
+   32
+  ],
+  [
+   "Patient Monitoring",
+   23
+  ],
+  [
+   "Relabeling",
+   4
+  ]
+ ],
+ "2026_181_plus_by_reporter_occupation_code": [
+  [
+   "003",
+   302243
+  ],
+  [
+   "OTHER",
+   71677
+  ],
+  [
+   "",
+   53585
+  ],
+  [
+   "OTHER HEALTH CARE PROFESSIONAL",
+   14148
+  ],
+  [
+   "505",
+   9753
+  ],
+  [
+   "PHYSICIAN",
+   4100
+  ],
+  [
+   "NURSE",
+   1637
+  ],
+  [
+   "DENTIST",
+   997
+  ],
+  [
+   "BIOMEDICAL ENGINEER",
+   171
+  ],
+  [
+   "501",
+   165
+  ],
+  [
+   "PHARMACIST",
+   47
+  ],
+  [
+   "117",
+   20
+  ]
+ ],
+ "2026_181_plus_by_source_type": [
+  [
+   "Consumer",
+   308208
+  ],
+  [
+   "Company representation",
+   132466
+  ],
+  [
+   "Foreign",
+   83771
+  ],
+  [
+   "Health Professional",
+   20943
+  ],
+  [
+   "Other",
+   17658
+  ],
+  [
+   "Distributor",
+   4318
+  ],
+  [
+   "User facility",
+   3029
+  ],
+  [
+   "",
+   780
+  ],
+  [
+   "Study",
+   224
+  ],
+  [
+   "Literature",
+   70
+  ],
+  [
+   "COMPANY REPRESENTATIVE",
+   1
+  ]
+ ],
+ "2026_flag_counts_all_mfr": {
+  "summary_report_flag_Y": 4739,
+  "exemption_number_nonblank": 10234,
+  "narrative_report_summarizes": 1803,
+  "any_flag": 11579
+ },
+ "2026_lag_buckets_any_flag": {
+  "gt30": 1781,
+  "gt180": 787
+ },
+ "2026_threshold_sensitivity": {
+  "gt30": 515975,
+  "gt33": 497920,
+  "gt122": 470355,
+  "gt180": 458568,
+  "gt365": 303846,
+  "gt730": 135146
+ },
+ "2026_deaths": {
+  "n": 11837,
+  "gt30": 1343,
+  "gt180": 479,
+  "missing": 326
+ }
+}

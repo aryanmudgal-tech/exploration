@@ -1,0 +1,30 @@
+{
+ "device_event_total_records": 27115485,
+ "device_event_last_updated": "2026-12-09",
+ "mfr_reports_2026_jan_nov": 3287803,
+ "missing_awareness": 431929,
+ "fixed_cutoff_awareness_le_20250630": 366183,
+ "fixed_cutoff_september": 73568,
+ "fixed_cutoff_january": 62057,
+ "fixed_cutoff_august": 56355,
+ "received_december_2026": 0,
+ "per_record_lag_181_plus_2026": 458568,
+ "per_record_lag_181_plus_by_month": {
+  "202601": 62486,
+  "202602": 22273,
+  "202603": 23483,
+  "202604": 36164,
+  "202605": 35247,
+  "202606": 45068,
+  "202607": 29460,
+  "202608": 83790,
+  "202609": 93673,
+  "202610": 19980,
+  "202611": 6944
+ },
+ "pct": {
+  "missing_awareness": 13.14,
+  "fixed_cutoff_awareness_le_20250630": 11.14,
+  "per_record_lag_181_plus_2026": 13.95
+ }
+}

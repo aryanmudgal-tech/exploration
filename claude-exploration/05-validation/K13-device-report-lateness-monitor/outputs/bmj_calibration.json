@@ -1,0 +1,43 @@
+{
+ "window": [
+  "20190901",
+  "20221231"
+ ],
+ "base": "report_source_code:\"Manufacturer report\" AND NOT type_of_report:\"Followup\" AND summary_report_flag:N",
+ "n": 4302464,
+ "missing": 683397,
+ "negative": 542,
+ "lag_0_30": 3031829,
+ "lag_31_180": 190149,
+ "lag_181_plus": 396547,
+ "pct_missing": 15.88,
+ "pct_negative": 0.01,
+ "pct_lag_0_30": 70.47,
+ "pct_lag_31_180": 4.42,
+ "pct_lag_181_plus": 9.22,
+ "bmj_published": {
+  "n": 4432548,
+  "pct_lag_0_30": 71.0,
+  "pct_lag_31_180": 4.5,
+  "pct_lag_181_plus": 9.1,
+  "pct_missing_or_invalid": 15.5,
+  "n_initial_before_exclusions": 4528153,
+  "n_summary_excluded": 57779
+ },
+ "all_mfr_same_window": {
+  "n_reports": 6779618,
+  "missing_awareness": 800567,
+  "negative_lag": 5775,
+  "lag_0_30": 5253973,
+  "lag_31_180": 274183,
+  "lag_181_plus": 445120,
+  "pct_missing_awareness": 11.81,
+  "pct_negative_lag": 0.09,
+  "pct_lag_0_30": 77.5,
+  "pct_lag_31_180": 4.04,
+  "pct_lag_181_plus": 6.57
+ },
+ "records_with_followup_same_window": 2415031,
+ "records_without_followup_same_window_incl_summary": 4364587,
+ "note": "n in the no-follow-up base is counted on 2026-12-18; records gain follow-ups over time, so it is expected to sit slightly below the number the paper downloaded."
+}

@@ -1,0 +1,228 @@
+{
+ "2021q1": {
+  "manufacturer_records": 20885,
+  "type_of_report_has_initial": 20885,
+  "type_of_report_has_followup": 8079,
+  "records_with_supplement_dates": 8079,
+  "date_added_equals_date_received": 20393,
+  "followup_records_base_awareness_equals_last_supplement_mfr_date": 429,
+  "followup_records_base_awareness_after_fda_receipt": 31,
+  "followup_records_date_report_after_fda_receipt": 6168,
+  "buckets_with_followup": {
+   "lag_0_30": 7546,
+   "lag_181_plus": 20,
+   "lag_31_180": 159,
+   "missing": 323,
+   "negative": 31
+  },
+  "buckets_without_followup": {
+   "missing": 3230,
+   "lag_0_30": 6316,
+   "lag_181_plus": 2749,
+   "lag_31_180": 509,
+   "negative": 2
+  },
+  "summary_report_flag_Y": 1233,
+  "exemption_number_nonblank": 5,
+  "exemption_number_values_top": [
+   [
+    "5645646",
+    5
+   ]
+  ],
+  "noe_summarized_gt1": 24,
+  "mdr_report_key_min": 11103534,
+  "mdr_report_key_max": 11600617,
+  "lag_181_plus_report_number_year": [
+   [
+    "2021",
+    2722
+   ],
+   [
+    "2020",
+    36
+   ],
+   [
+    "2018",
+    7
+   ],
+   [
+    "2019",
+    3
+   ]
+  ]
+ },
+ "2026q1": {
+  "manufacturer_records": 48363,
+  "type_of_report_has_initial": 48363,
+  "type_of_report_has_followup": 14296,
+  "records_with_supplement_dates": 14296,
+  "date_added_equals_date_received": 42556,
+  "followup_records_base_awareness_equals_last_supplement_mfr_date": 225,
+  "followup_records_base_awareness_after_fda_receipt": 4,
+  "followup_records_date_report_after_fda_receipt": 12637,
+  "buckets_with_followup": {
+   "lag_0_30": 12938,
+   "missing": 859,
+   "lag_31_180": 321,
+   "lag_181_plus": 174,
+   "negative": 4
+  },
+  "buckets_without_followup": {
+   "missing": 6441,
+   "lag_181_plus": 6336,
+   "lag_0_30": 20791,
+   "lag_31_180": 496,
+   "negative": 3
+  },
+  "summary_report_flag_Y": 65,
+  "exemption_number_nonblank": 181,
+  "exemption_number_values_top": [
+   [
+    "5645646",
+    116
+   ],
+   [
+    "E2017028",
+    21
+   ],
+   [
+    "VMSR",
+    18
+   ],
+   [
+    "E2016006",
+    12
+   ],
+   [
+    "E2014038",
+    6
+   ],
+   [
+    "XXXX",
+    4
+   ]
+  ],
+  "noe_summarized_gt1": 43,
+  "mdr_report_key_min": 23938805,
+  "mdr_report_key_max": 24750668,
+  "lag_181_plus_report_number_year": [
+   [
+    "2026",
+    6506
+   ],
+   [
+    "2025",
+    3
+   ],
+   [
+    "2020",
+    1
+   ]
+  ]
+ },
+ "2026q3": {
+  "manufacturer_records": 47898,
+  "type_of_report_has_initial": 47898,
+  "type_of_report_has_followup": 12046,
+  "records_with_supplement_dates": 12046,
+  "date_added_equals_date_received": 42764,
+  "followup_records_base_awareness_equals_last_supplement_mfr_date": 111,
+  "followup_records_base_awareness_after_fda_receipt": 1,
+  "followup_records_date_report_after_fda_receipt": 9568,
+  "buckets_with_followup": {
+   "lag_0_30": 10393,
+   "missing": 1167,
+   "lag_31_180": 299,
+   "lag_181_plus": 186,
+   "negative": 1
+  },
+  "buckets_without_followup": {
+   "lag_0_30": 20253,
+   "lag_181_plus": 8100,
+   "missing": 6833,
+   "lag_31_180": 662,
+   "negative": 4
+  },
+  "summary_report_flag_Y": 42,
+  "exemption_number_nonblank": 115,
+  "exemption_number_values_top": [
+   [
+    "5645646",
+    75
+   ],
+   [
+    "VMSR",
+    33
+   ],
+   [
+    "RWD2300584",
+    2
+   ],
+   [
+    "E2014038",
+    2
+   ],
+   [
+    "RWD2400413",
+    1
+   ],
+   [
+    "RWD2001468",
+    1
+   ]
+  ],
+  "noe_summarized_gt1": 32,
+  "mdr_report_key_min": 25674244,
+  "mdr_report_key_max": 50955187,
+  "lag_181_plus_report_number_year": [
+   [
+    "2026",
+    8277
+   ],
+   [
+    "2024",
+    3
+   ],
+   [
+    "2025",
+    3
+   ],
+   [
+    "2009",
+    1
+   ]
+  ],
+  "key_regime": {
+   "first_receipt_day_with_key_ge_50M": "20260726",
+   "min_new_key": 50000018,
+   "last_receipt_day_with_old_key": "20260722",
+   "max_old_key": 25909777
+  },
+  "day_20260820": {
+   "records": 819,
+   "buckets": {
+    "missing": 817,
+    "lag_181_plus": 1,
+    "lag_0_30": 1
+   },
+   "distinct_product_code_sets": 102
+  },
+  "day_20260904": {
+   "records": 1024,
+   "buckets": {
+    "missing": 1024
+   },
+   "distinct_product_code_sets": 126
+  },
+  "day_20260908": {
+   "records": 791,
+   "buckets": {
+    "lag_181_plus": 410,
+    "lag_0_30": 373,
+    "lag_31_180": 8
+   },
+   "distinct_product_code_sets": 116
+  }
+ }
+}

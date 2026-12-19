@@ -1,0 +1,205 @@
+{
+ "artifact_days": [
+  {
+   "receipt_day": "20240419",
+   "n_reports": 7828,
+   "missing_awareness": 7828
+  },
+  {
+   "receipt_day": "20260819",
+   "n_reports": 21755,
+   "missing_awareness": 21185
+  },
+  {
+   "receipt_day": "20260820",
+   "n_reports": 24657,
+   "missing_awareness": 24604
+  },
+  {
+   "receipt_day": "20260821",
+   "n_reports": 23031,
+   "missing_awareness": 22979
+  },
+  {
+   "receipt_day": "20260822",
+   "n_reports": 8647,
+   "missing_awareness": 8607
+  },
+  {
+   "receipt_day": "20260823",
+   "n_reports": 5077,
+   "missing_awareness": 5070
+  },
+  {
+   "receipt_day": "20260824",
+   "n_reports": 23309,
+   "missing_awareness": 22669
+  },
+  {
+   "receipt_day": "20260903",
+   "n_reports": 22558,
+   "missing_awareness": 22117
+  },
+  {
+   "receipt_day": "20260904",
+   "n_reports": 23307,
+   "missing_awareness": 23307
+  },
+  {
+   "receipt_day": "20260905",
+   "n_reports": 11890,
+   "missing_awareness": 11890
+  },
+  {
+   "receipt_day": "20260906",
+   "n_reports": 5039,
+   "missing_awareness": 4663
+  }
+ ],
+ "artifact_days_total_reports": 177098,
+ "artifact_days_total_missing": 174919,
+ "burst_months": [
+  {
+   "receipt_month": "202103",
+   "lag_181_plus": 56819,
+   "trailing_12m_median": 908.0,
+   "ratio_to_median": 62.6,
+   "pct_of_month_reports": 28.31
+  },
+  {
+   "receipt_month": "202105",
+   "lag_181_plus": 6974,
+   "trailing_12m_median": 908.0,
+   "ratio_to_median": 7.7,
+   "pct_of_month_reports": 4.91
+  },
+  {
+   "receipt_month": "202106",
+   "lag_181_plus": 28437,
+   "trailing_12m_median": 1178.0,
+   "ratio_to_median": 24.1,
+   "pct_of_month_reports": 16.26
+  },
+  {
+   "receipt_month": "202107",
+   "lag_181_plus": 8614,
+   "trailing_12m_median": 1178.0,
+   "ratio_to_median": 7.3,
+   "pct_of_month_reports": 5.8
+  },
+  {
+   "receipt_month": "202201",
+   "lag_181_plus": 33131,
+   "trailing_12m_median": 6179.0,
+   "ratio_to_median": 5.4,
+   "pct_of_month_reports": 12.62
+  },
+  {
+   "receipt_month": "202202",
+   "lag_181_plus": 40958,
+   "trailing_12m_median": 7097.5,
+   "ratio_to_median": 5.8,
+   "pct_of_month_reports": 19.52
+  },
+  {
+   "receipt_month": "202203",
+   "lag_181_plus": 59737,
+   "trailing_12m_median": 7917.5,
+   "ratio_to_median": 7.5,
+   "pct_of_month_reports": 17.95
+  },
+  {
+   "receipt_month": "202408",
+   "lag_181_plus": 19384,
+   "trailing_12m_median": 6235.0,
+   "ratio_to_median": 3.1,
+   "pct_of_month_reports": 8.72
+  },
+  {
+   "receipt_month": "202410",
+   "lag_181_plus": 18403,
+   "trailing_12m_median": 6597.0,
+   "ratio_to_median": 2.8,
+   "pct_of_month_reports": 8.04
+  },
+  {
+   "receipt_month": "202411",
+   "lag_181_plus": 21570,
+   "trailing_12m_median": 7701.0,
+   "ratio_to_median": 2.8,
+   "pct_of_month_reports": 10.11
+  },
+  {
+   "receipt_month": "202601",
+   "lag_181_plus": 62486,
+   "trailing_12m_median": 7530.0,
+   "ratio_to_median": 8.3,
+   "pct_of_month_reports": 22.82
+  },
+  {
+   "receipt_month": "202603",
+   "lag_181_plus": 23483,
+   "trailing_12m_median": 7530.0,
+   "ratio_to_median": 3.1,
+   "pct_of_month_reports": 9.21
+  },
+  {
+   "receipt_month": "202604",
+   "lag_181_plus": 36164,
+   "trailing_12m_median": 7530.0,
+   "ratio_to_median": 4.8,
+   "pct_of_month_reports": 12.67
+  },
+  {
+   "receipt_month": "202605",
+   "lag_181_plus": 35247,
+   "trailing_12m_median": 9156.5,
+   "ratio_to_median": 3.8,
+   "pct_of_month_reports": 12.87
+  },
+  {
+   "receipt_month": "202608",
+   "lag_181_plus": 83790,
+   "trailing_12m_median": 22878.0,
+   "ratio_to_median": 3.7,
+   "pct_of_month_reports": 20.47
+  },
+  {
+   "receipt_month": "202609",
+   "lag_181_plus": 93673,
+   "trailing_12m_median": 26471.5,
+   "ratio_to_median": 3.5,
+   "pct_of_month_reports": 23.23
+  }
+ ],
+ "2026_all_days": {
+  "n_reports": 3287803,
+  "missing_awareness": 431929,
+  "lag_31_plus": 515975,
+  "lag_181_plus": 458568,
+  "pct_missing": 13.14,
+  "pct_181_plus": 13.95,
+  "pct_181_plus_of_dated": 16.06
+ },
+ "2026_excl_artifact_days": {
+  "n_reports": 3118533,
+  "missing_awareness": 264838,
+  "lag_31_plus": 514632,
+  "lag_181_plus": 457234,
+  "pct_missing": 8.49,
+  "pct_181_plus": 14.66,
+  "pct_181_plus_of_dated": 16.02
+ },
+ "2026_181_plus_share_in_top10_days_pct": 21.6,
+ "2026_181_plus_share_in_top30_days_pct": 42.2,
+ "missing_2026_jan_jul": {
+  "n_reports": 1954475,
+  "missing_awareness": 260573,
+  "pct": 13.33
+ },
+ "missing_2026_oct_nov": {
+  "n_reports": 520676,
+  "missing_awareness": 2179,
+  "pct": 0.42
+ }
+}
