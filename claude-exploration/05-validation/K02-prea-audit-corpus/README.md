@@ -87,7 +87,7 @@ Composition: 55 NY prison, 50 CA prison, 38 TX jail, 24 OH juvenile, 23 OK priso
 
 Parser accuracy (`outputs/manual_check.json`). Ten reports read by eye: 144 of 150 scalar fields confirmed correct, 0 wrong, 2 not extracted (older-format report), 4 not checked; 60 of 60 tables correct in every cell.
 
-Layout stability. Four layouts in 232 reports: three numbering versions of the Online Audit System template (the sexual abuse table is question 92 in 2022-2024 reports, 72 in 2024-2025, 79 in 2025-2026) and the older Word form (6 reports, 2.6%). Five reports add an agency-level section with a second findings block. Selected answers to multiple-choice questions are drawings, not text. In the two earlier template versions yes/no answers carry hidden "Selected:" labels; in the 2025-2026 version they do not. INFERENCE: wording-anchored parsing of numeric fields is reliable for this template family; choice fields need position data and will break when the template changes.
+Layout stability. Four layouts in 232 reports: three numbering versions of the Online Audit System template (the sexual abuse table is question 92 in 2022-2024 reports, 72 in 2024-2025, 79 in 2025-2026) and the older Word form (6 reports, 2.6%). Five reports add an agency-level section with a second findings block. Selected answers to multiple-choice questions are drawings, not text. Yes/no answers carry hidden "Selected:" / "Unelected:" labels in the text layer of 188 of the 226 Online Audit System reports and no such labels in the other 38 (all in the two newer numbering versions). INFERENCE: wording-anchored parsing of numeric fields is reliable for this template family; choice fields need position data and will break when the template changes.
 
 Payer field (`outputs/who_paid_heuristic.json`, experimental). Using text positions from `pdftohtml -xml`, exactly one option was identified in all 226 Online Audit System reports: third-party entity 102, audited facility or parent agency 87, government employer or consortium 36, other 1. 101 of the 102 "third-party" reports also list a contractor in the directory. Three pages rendered to images agreed with the heuristic (3 of 3).
 
@@ -125,12 +125,12 @@ Caveat: the strata are whole groups chosen by state and facility type, not a ran
 
 ## 9. Feasibility notes
 
-- Volume: 316 PDFs = about 213 MB (0.67 MB each); INFERENCE about 2.3 GB for roughly 3,400 reports. Text extraction took about 0.2 s per report.
+- Volume: 316 PDFs = 216 MB (0.68 MB each); INFERENCE about 2.3 GB for roughly 3,400 reports. Text extraction took about 0.2 s per report.
 - Rate limits: none stated; 62 CSV requests and 13 ZIP requests all returned 200. The largest ZIP (55 reports, 40 MB) took 15 s.
-- What broke: unfiltered CSV export (HTTP 500); date filters are lower bounds only; the per-report links sit on a host that disallows crawlers; question numbers changed twice; older Word-form reports; reports with a second agency-level block; "X" cells; radio buttons as drawings; hidden labels dropped in the newest template.
+- What broke: unfiltered CSV export (HTTP 500); date filters are lower bounds only; the per-report links sit on a host that disallows crawlers; question numbers changed twice; older Word-form reports; reports with a second agency-level block; "X" cells; radio buttons as drawings; hidden answer labels missing from 38 of 226 reports.
 - Hardest step: not parsing. It is deciding what the hand-typed tables mean (which column holds "both", why totals differ, what "ongoing" covers) and linking facilities across audit cycles.
 - Risks to keeping it running: the site is run under a federal cooperative agreement whose funding was reported as cut and partly restored (first analyst's note, not re-checked today); there is no documented API or licence; a new template version can silently change choice fields.
-- Adjacent existing work found today: one public repository for an advocacy site parses the same three summary counts for one state's youth-facility reports (GitHub code search for the template string). No corpus-wide dataset was found in 4 GitHub searches, 1 OpenAlex query, 1 Hacker News query and 1 web search.
+- Adjacent existing work found today: one public repository for an advocacy site parses the same three summary counts for one state's youth-facility reports (GitHub code search for the template string). No corpus-wide dataset was found in 5 GitHub searches, 1 OpenAlex query, 1 Hacker News query and 1 web search.
 
 ## 10. How to re-run
 
