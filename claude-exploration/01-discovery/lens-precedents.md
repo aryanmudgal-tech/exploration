@@ -352,5 +352,8 @@ Base rates are rough counts over the roughly 45 projects above. This is a conven
 - https://tea.texas.gov/ (special education due process hearing decisions page)
 - GitHub API: repository metadata for PublicI/us-polling-places and repository searches on eleven topic phrases
 - https://raw.githubusercontent.com/lobojoel2003/Ratecall/main/README.md
+- https://www.tapwaterdata.com/boil-water-advisory
+- https://cep.asu.edu/resources/the-data-and-policy-landscape-of-education-vouchers
+- https://www.sanders.senate.gov/wp-content/uploads/01.26.26-Federal-Privatization-of-K12-Education-Report_final.pdf
 
 Pages that refused my fetch (not read): poweroutage.us/about, 46brooklyn.com/about, projects.propublica.org/private-school-demographics, injuryfacts.nsc.org, wonder.cdc.gov, cms.gov rural health page, huduser.gov AHAR page, azed.gov/esa, ldh.la.gov boil advisories.
