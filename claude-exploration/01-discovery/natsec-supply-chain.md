@@ -162,7 +162,7 @@ Label key: VERIFIED = I opened a source that states it. INFERENCE = my reasoning
 - **Gap hypothesis:** INFERENCE, weak: a clean, geocoded, open version of the sightings record probably exists only in scattered academic work. Value to newly authorized agencies is modest.
 - **Possible product angle:** Structured, geocoded sightings database with per-airport and per-facility trend baselines for agencies writing counter-drone plans.
 - **Who would use it:** Police aviation and emergency-management units preparing for the new authority, airport operations staff, reporters.
-- **News hook:** New police counter-drone powers and the 2026 mass-gathering security season.
+- **News hook:** Police counter-drone powers are new in 2026 and the first uses will draw scrutiny.
 - **Biggest kill risk:** Thin problem (the hard part is sensors, not analysis); sightings are unverified pilot reports; prior academic datasets.
 - **Scores (1-5):** impact 3 / gap 3 / recognition 3 / adoption 3 / sophistication 2 / feasibility 5.
 
