@@ -29,6 +29,22 @@ class Checks(unittest.TestCase):
         output = lots(rows, date(2026, 7, 23))
         self.assertEqual((output["shared"], output["bulletin only"]), (15, 1))
 
+    def test_validation_sample_links(self):
+        cases = read("validation-set.csv")
+        self.assertEqual([row["case"] for row in cases], [str(i) for i in range(1, 31)])
+        for key in ["event_id", "bulletin_url", "one_recall_number"]:
+            self.assertEqual(len({r[key] for r in cases}), 30)
+        for row in cases:
+            self.assertRegex(row["event_id"], r"^\d{5,6}$")
+            self.assertRegex(row["one_recall_number"], r"^Z-\d{4}-\d{4}$")
+            self.assertTrue(row["bulletin_url"].startswith("https://www.fda.gov/"))
+            self.assertTrue(row["corroborating_fda_url"].startswith("https://www.accessdata.fda.gov/"))
+            if "event_id=" in row["first_cdrh_link"]:
+                self.assertIn("event_id=" + row["event_id"] + "&", row["first_cdrh_link"])
+            else:
+                self.assertIn("?id=223856", row["first_cdrh_link"])
+                self.assertEqual(row["event_id"], "100262")
+
     def test_weather_fields(self):
         rows = read("weather.csv")
         self.assertEqual(weather(rows), (8, {"equal": 40}))
