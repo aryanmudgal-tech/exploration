@@ -1,10 +1,10 @@
 # K02 deep dive: open structured dataset of prison-rape (PREA) audit reports
 
-Date: 2026-12-18. Labels: **[V-me]** opened or computed by this analyst today; **[V-1]**, **[V-2]**, **[V-R]** opened or computed today by the first analyst, the second reviewer or the replication analyst; **[INF]** inference; **[SPEC]** speculation; **[SRO]** search result only. "Summary" after V-me means the page was read through a summarising fetch tool, so wording and figures are less certain. S-numbers resolve to URLs in the source key at the end. Nothing here says that any audit, auditor, agency or facility did anything wrong: the numbers describe what public documents state.
+Date: 2026-12-18. Labels: **[V-me]** opened or computed by this analyst today; **[V-1]**, **[V-2]**, **[V-R]** opened or computed today by the first analyst, the second reviewer or the replication analyst; **[INF]** inference; **[SPEC]** speculation; **[SRO]** search result only. "Summary" after V-me means the page was read through a summarising fetch tool, so its figures are less certain. S-numbers resolve to URLs in the source key at the end. Nothing here says that any audit, auditor, agency or facility did anything wrong: the numbers describe what public documents state.
 
 > **Summary**
 >
-> **What it is.** An open, versioned dataset built from the roughly 3,400 final PREA audit reports that a DOJ-funded directory lets anyone download, with a private archive and file hashes, a facility lookup and a method note. It records what each report states: standards exceeded, met and not met, whether a corrective-action period came first, population, interview counts, and the 12-month allegation tables with data-quality flags. It ranks nobody.
+> **What it is.** An open, versioned dataset built from the roughly 3,400 final PREA audit reports that a DOJ-funded directory lets anyone download, with a private archive, a facility lookup and a method note. It records what each report states: standards exceeded, met and not met, whether corrective action came first, population, interview counts, and the 12-month allegation tables with data-quality flags. It ranks nobody.
 >
 > **Verdict.** Worth a 48-hour test first, not a six-month commitment: the data and parser are proven, but the main findings are already public, the engineering is modest, and three sweeps found no professional asking for it.
 >
@@ -40,7 +40,7 @@ GAO made the national version of the point in May 2026: the 2022 final audit of 
 
 1. A reporter, advocate or oversight analyst picks one facility and finds its audit in the directory (audits initiated since 2022-06-30) or on the agency's website [S1, V-me].
 2. They download the PDF and read it for the summary counts and the allegation table.
-3. To compare facilities they repeat step 2 by hand: 500 audits at Prison Policy Initiative in 2017 [S19], 230 by the ICE preprint team [S20, V-2], four facilities at GAO [S2, V-me].
+3. To compare facilities they repeat this by hand: 500 audits at Prison Policy Initiative in 2017 [S19], 230 by the ICE preprint team [S20], four facilities at GAO [S2].
 4. DOJ's PREA Management Office analyses the structured data internally and does not publish it [S2, V-me; S23, V-2].
 5. Each agency publishes its own yearly aggregates under 28 CFR 115.89, in its own format [S17, V-R]. BJS publishes national and system-level tables, latest 2021-2022 [S16, V-R]; its public file drops facility names [S14, V-me].
 
@@ -62,7 +62,7 @@ The slow step is turning PDFs into comparable numbers. Reasons, all observed:
 - Downloads: CSV and Parquet, codebook, validation report with per-field error rates, manifest of file hashes, corrections log.
 - A method note that leads with what the data cannot show.
 
-**Fields.** Audit number, facility key, agency, state, type, onsite dates, final and interim report dates, template version, standards counts per findings block, population, random and targeted interview counts, the auditor's own answers on interview minimums, allegation totals and outcome cells as typed, flags (total differs from row sum, non-numeric cell, allegations differ from outcomes), payer category (experimental), lead-auditor name string as in the directory.
+**Fields.** Audit number, facility key, agency, state, type, onsite and report dates, template version, standards counts, population, interview counts and the auditor's own answers on interview minimums, allegation and outcome cells as typed, three table flags, payer category (experimental), lead-auditor name as in the directory.
 
 **After six months.** Quarterly refresh with a DOI per release; a first-against-second-audit comparison for the 797 facility keys that already have two completed audits [S1, V-me computation]; pre-2022 state reports through the BJA list for three states; a pilot setting audit-stated counts beside three agencies' own annual reports.
 
@@ -72,7 +72,7 @@ The slow step is turning PDFs into comparable numbers. Reasons, all observed:
 
 | User | What they would do |
 |---|---|
-| Investigative reporters on corrections (ProPublica, The Marshall Project, The Intercept, state outlets) | Pull every audit of one facility or operator in seconds, see how unusual a report is, then verify against the PDF |
+| Investigative reporters on corrections (ProPublica, The Marshall Project, The Intercept, state outlets) | Pull every audit of one facility or operator in seconds, then verify against the PDF |
 | State oversight bodies (California Office of the Inspector General; corrections ombuds offices, not checked today) | Answer "full compliance" claims with the share of reports that followed corrective action |
 | Advocates (Just Detention International policy staff) | State summaries for comment letters and training |
 | Researchers (ICE-audit preprint authors; UCLA Law Behind Bars Data Project, whose custodial-mortality repository was updated 2026-01-05 [S27, V-me]; University of Washington Center for Human Rights [S28, SRO]) | Analysis-ready file with codebook and DOI |
@@ -83,13 +83,12 @@ The slow step is turning PDFs into comparable numbers. Reasons, all observed:
 | Dataset | Size, format, freshness | Terms and limits | Verified |
 |---|---|---|---|
 | Directory of PREA Audits [S1] | Page shows 4,085 audits; 62 state CSV exports (under 1 MB) give 4,051 rows: 3,536 completed, 441 in progress, 63 cancelled, 11 completed without report; latest completed onsite end 2026-11-20 | No licence; footer reserves all rights; robots.txt does not disallow /audit/ [S31]; the page offers "Download Results" and "Download Final Audit Reports"; unfiltered export fails | V-me: all 62 exports pulled and recounted. Every exported row is a facility audit, so the 34 missing rows are probably agency audits [INF] |
-| Final report ZIP export [S1] | About 0.68 MB a report, about 2.3 GB in all [INF]; 95.1 percent of completed rows had a report | Filter by state and type; per-report links sit on a host that disallows crawlers and were not used | V-R: 13 ZIPs, 316 PDFs. V-2: 129 PDFs in 29 seconds |
+| Final report ZIP export [S1] | About 0.68 MB a report, about 2.3 GB in all [INF]; 95.1 percent of sampled completed rows had a report | Filter by state and type; per-report links sit on a host that disallows crawlers and were not used | V-R: 13 ZIPs, 316 PDFs |
 | BJA State PREA Submissions [S5] | XLSX dated 2026-10-07; 1,835 rows, 51 jurisdictions, 104 agencies, 1,480 facility names, audit years August 2020 to August 2024, 1,411 distinct report links | Federal file; links go to agency sites and decay | V-me: downloaded and parsed |
-| Auditor Handbook v2.1 [S15] | PDF, November 2022 | Federal document | V-R |
 | BJS adult tables 2021-2022 [S16]; ICPSR study 39545 [S14] | System-level counts; sample of jails | Facility names removed; download terms not checked (ICPSR refused automated requests [V-R]) | V-R tables; V-me metadata |
 | Agency annual reports under 115.89 | Scattered PDFs | Varies | Not collected |
 
-Coverage caveats. The corpus holds audits that happened, not all facilities: 502 completed jail audits in four years [S18, V-R]. DOJ's paperwork estimate assumes 13,000 facility respondents on a three-year cycle [S7, V-me], while the directory shows 2,736 facility keys with a completed audit [V-me computation]; the difference is unexplained. The December 2025 memo may break comparability of some per-standard fields [S11].
+Coverage caveats. The corpus holds audits that happened, not all facilities: 502 completed jail audits in four years [S18, V-R]. DOJ's paperwork estimate assumes 13,000 facility respondents every three years [S7, V-me]; the directory shows 2,736 facility keys with a completed audit [V-me computation]. The difference is unexplained. The December 2025 memo may break comparability of some per-standard fields [S11].
 
 ## 8. Competitive analysis
 
@@ -105,19 +104,18 @@ Coverage caveats. The corpus holds audits that happened, not all facilities: 502
 | GAO [S2]; California Inspector General [S9] | Diagnosis; case-file review | No corpus |
 | **Commercial.** Audit contractors, policy-management vendors | Sell audits and compliance | No public analytics found [V-1, V-2; thin] |
 | **Open source.** Kids Over Profits repository [S22, V-me] | Parses the three summary counts from Florida youth-facility PREA reports inside a wider inspection record; last push 2026-12-10 | One state, three fields |
-| Other open repositories | Nothing else in 9 GitHub searches plus Zenodo, Dataverse and Hugging Face today, after 24 GitHub searches earlier [V-me, V-1, V-2] | |
+| Other open repositories | Nothing else in 9 GitHub searches today and 24 earlier, plus Zenodo, Dataverse and Hugging Face [V-me, V-1, V-2] | |
 | **Academic.** ICE-audit preprint [S20]; a 2019 student paper on nine audits; an Urban Institute survey-based award ending this month [V-1] | Method; separate DHS regime | DOJ-regime corpus untouched; no dataset released |
 | **Nonprofits and newsrooms.** Prison Policy Initiative 2017 [S19]; ProPublica and The Marshall Project [S10]; The Intercept [S21]; UCLA Behind Bars (deaths in custody) [S27] | One-off counts; case work; adjacent field | No audit dataset |
 | **Non-U.S.** HM Inspectorate of Prisons survey analysis [S32, V-2 title only] | Academics analysing an inspectorate's own data | No outsider-built corpus found in French, German or Spanish searches [V-1, V-2] |
 
-Access refused, so not checked: DocumentCloud (403 today), The Marshall Project archive, MuckRock, GovInfo and Regulations.gov APIs (rate limits today), OpenAlex (daily budget).
+Not checked because access was refused or rate-limited: DocumentCloud, The Marshall Project archive, MuckRock, GovInfo, Regulations.gov, OpenAlex.
 
 ## 9. Differentiation
 
-- **Against the directory:** findings and tables as data, with provenance per value and a published error rate.
-- **Against DOJ's internal analytics:** open, reproducible, and covering 2022 to 2026 where the one published internal result covers one year.
+- **Against the directory and DOJ's internal analytics:** findings and tables as open data with provenance per value and a published error rate, covering 2022 to 2026 where the one published internal result covers one year.
 - **Why others have not done it.** The directory became central only in late 2022 [V-1]; the pass/fail result looks uninformative, so people stop there; DOJ has no duty to publish analysis; the users are lawyers and reporters [INF].
-- **What would stop them next month.** Nothing. A funded newsroom could build this in weeks, and DOJ could publish its export at any time. The durable assets are the archive, the validation and being careful first. That is a thin moat.
+- **What would stop them next month.** Nothing. A funded newsroom could build this in weeks, and DOJ could publish its export at any time. The archive and the validation are the only durable assets.
 
 ## 10. Technical feasibility
 
@@ -127,7 +125,7 @@ Access refused, so not checked: DocumentCloud (403 today), The Marshall Project 
 1. *Template drift.* Three numbering versions, a Word form, a second agency block in some reports, and a paper process announced in April 2025 that is still posted [S4, V-me]. Anchor on question wording, keep fixtures per version, return "not extracted" rather than guess.
 2. *Choice fields drawn as graphics.* Use text coordinates. The payer heuristic agreed with 3 of 3 rendered pages [V-R]; it needs at least 100 before release.
 3. *Hand-typed tables.* Store cells as typed, add flags, never repair.
-4. *Facility identity.* 2,736 name-city-state keys, complexes audited as one, drifting names, and a join to the BJA list. Conservative matching with a manual review queue.
+4. *Facility identity.* 2,736 name-city-state keys, complexes audited as one, drifting names, a join to the BJA list. Match conservatively and review by hand.
 5. *Privacy.* Strip e-mail addresses and phone numbers; no narrative text.
 
 **Validation.** A stratified random sample of 150 reports (template by facility type), every scalar field and table cell read by eye; per-field error rates with intervals; regression tests on fixtures; a public corrections log. Starting point: 144 of 150 scalar fields confirmed, none wrong, 60 of 60 tables correct in ten reports [S18, V-R].
@@ -146,7 +144,7 @@ Access refused, so not checked: DocumentCloud (403 today), The Marshall Project 
 
 **Monthly cost** [INF, typical list prices not checked today]: domain about $1.50; static hosting $0; 5 GB object storage under $1; DOI deposit $0; CI $0. Budget $10, ceiling $20.
 
-**Sophistication, honestly:** careful template parsing, record linkage and a validation protocol. Solid, not hard.
+**Honest level:** careful parsing, record linkage and validation. Solid, not hard.
 
 ## 11. Adoption strategy
 
@@ -158,7 +156,7 @@ Plan only; nobody has been contacted.
 4. **Reporters: ProPublica and The Marshall Project, then The Intercept.** Why: active series. Artifact: audit histories for the 123 completed BOP audits in the directory [V-me computation], with page links, timed to NICAR on 11 to 14 March 2027 [S29, V-2].
 5. **Trade press and state outlets** after one of the above has used it.
 
-A cheap route to impact that needs nobody's permission: a public comment on the audit-system notice, with evidence on table arithmetic and the missing interim-stage field.
+A cheap route needing nobody's permission: a public comment on the audit-system notice, with evidence on table arithmetic and the missing interim-stage field.
 
 ## 12. Public demonstration
 
@@ -168,7 +166,7 @@ A cheap route to impact that needs nobody's permission: a public comment on the 
 
 **Visual.** Share of reports stating zero abuse allegations, by population band: 62 percent of facilities holding 1 to 50 people, 1.3 percent of those above 1,000 [S18, V-R].
 
-**Caveats that must sit beside it.** Compliance is not safety. Allegation counts are reports, not incidents or rates. Zero mostly reflects size. A final report describes the position after up to 180 days of corrective action. Lead-auditor counts say nothing about quality. Today's numbers come from eight chosen strata, not a random national sample.
+**Caveats that must sit beside it.** Compliance is not safety. Allegation counts are reports, not incidents or rates. Zero mostly reflects size. A final report describes the position after up to 180 days of corrective action. Today's numbers come from eight chosen strata, not a random national sample.
 
 ## 13. Impact measurement
 
@@ -176,14 +174,14 @@ A cheap route to impact that needs nobody's permission: a public comment on the 
 |---|---|---|
 | 3 months | Archive holds at least 95 percent of available reports; validation error at or below 2 percent; at least 2 of 8 approached professionals ask a specific question | One public comment filed with evidence |
 | 6 months | At least 3 professionals have requested or reused data; corrections log in use; two refreshes | At least 1 published use (article, oversight report, comment letter or paper) |
-| 12 months | At least 1 newsroom or oversight body uses it unprompted | At least 3 published uses, 1 academic reuse by DOI; any official response such as a form change or a DOJ data release |
+| 12 months | At least 1 newsroom or oversight body uses it unprompted | At least 3 published uses, 1 academic reuse by DOI; any official response such as a form change |
 
 Page views and stars are not counted.
 
 ## 14. Failure conditions
 
-- **By 2027-01-10:** the 48-hour test misses a technical threshold in section 17. Stop.
-- **21 days after the sample is sent:** one or no substantive reply from eight contacts. Stop; keep the private archive.
+- **By 2027-01-10:** the 48-hour test misses a technical threshold in section 17.
+- **21 days after the sample is sent:** one or no substantive reply from eight contacts. Keep the private archive and stop.
 - **Validation:** numeric-field error above 2 percent after two rounds of fixes, or any wrong standards count in the 150-report sample. No facility pages.
 - **By 2027-03-31:** archive below 90 percent of completed audits with reports. Drop the "every report" claim.
 - **Pre-emption:** DOJ, a newsroom or a university releases a structured audit dataset. Stop duplicating; offer the validation.
@@ -196,13 +194,13 @@ Page views and stars are not counted.
 - Directory live today with 4,085 results; 4,051 exported rows; 3,536 completed; 167 lead-auditor names; ten names on 1,281 completed audits (36.2 percent) [S1, V-me and V-R].
 - Completed audits by month show no dip after April 2025: 106, 108 and 103 in April to June 2025 against 96, 99 and 98 a year earlier; 185 in-progress audits have onsite dates in January to May 2027 [S1, V-me].
 - In 231 parsed reports from eight strata, 226 (97.8 percent) list zero standards not met; 44 of 232 had an interim report; all 5 with a failed standard were among those [S18, V-R].
-- The interview-minimum check is nearly empty: 2 of 226 below the minimum once population is considered [S18, V-R].
+- Interview-minimum check: 2 of 226 reports below the minimum once population is considered [S18, V-R].
 - The BJA paper-audit notice first appeared between 25 and 29 April 2025 and is on the live page today [S4, S26, V-me].
 - The resource-center agreement runs 2023-10-01 to 2027-03-31, $8.85 million obligated [S12, V-me].
 
 **Inferences.**
 - The paper-audit notice is stale, or paper audits were entered later, since volumes did not fall.
-- Publication of state prison reports is statutory, so reports should stay public after March 2027; the exports are a convenience that can vanish.
+- Publication of state prison reports is statutory, so reports should stay public after March 2027; the exports can vanish.
 - Reports are written by auditors, not the federal government, so rehosting PDFs is riskier than publishing extracted facts.
 - An official public structured dataset within 24 months is unlikely (second reviewer: 10 to 15 percent).
 
@@ -213,7 +211,7 @@ Page views and stars are not counted.
 
 ## 16. Scores
 
-- **Impact 3.** Context for reporters, oversight staff and researchers on a life-and-safety subject; the path to a decision is indirect.
+- **Impact 3.** Context for reporters, oversight staff and researchers on a safety subject; the path to a decision is indirect.
 - **Gap 4.** Three sweeps found no public structured dataset; DOJ holds one privately and publishes two lists without findings.
 - **Recognition 3.** Specialist and local press plausible; national coverage needs a newsroom partner because the main findings are known.
 - **Adoption 3.** Usable without permission; nobody has asked; needs a champion.
@@ -238,7 +236,7 @@ Page views and stars are not counted.
 
 **Pass.** Summary counts parsed in at least 95 percent of reports and tables in at least 90 percent; no wrong standards count and numeric error at or below 2 percent in the 40; at least one national number that is not already published and survives the size and corrective-action caveats; within 21 days at least 2 of 8 reply with a concrete question or request, one of them from a newsroom, oversight body or advocacy group.
 
-**Fail.** Any refusal or template break leaving more than 10 percent unparsed; error above 2 percent after one fix; or one or no substantive reply. On failure the archive still exists and cost one weekend.
+**Fail.** Any refusal or template break leaving more than 10 percent unparsed; error above 2 percent after one fix; or one or no substantive reply. The archive still exists and cost one weekend.
 
 ## 18. Candidate launch headlines
 
@@ -256,7 +254,7 @@ None of these may say or imply that an audit was wrong.
 
 1. Is modest engineering acceptable if the public-record value is real? If technical credibility matters most, choose another candidate.
 2. Will you approach reporters and advocates yourself? Without a champion this stops at the 48-hour test.
-3. Are you comfortable working on sexual abuse in custody and on standards that are politically contested this month?
+3. Are you comfortable with the subject and with standards that are politically contested this month?
 4. Should the lead-auditor name stay as a neutral field or be dropped?
 5. Facts and links only, or rehosted PDFs? The first is the cautious reading of the site's footer.
 6. Would you file a FOIA request for the Online Audit System export and the February 2024 memo? It could replace or validate the parsing, slowly.
