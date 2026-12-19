@@ -167,7 +167,7 @@ The D11-02 coverage audit does not rescue it: the FBI's public NCIC statistics f
 - **Firecrawl (5 calls, one over the budget of 4; no scraping):** English matching-tool query; Spanish (MX) automated cross-matching; German (DE) Vermisste/unbekannte Tote; NamUs AI matching 2026; Spanish (MX) civil-society cross-matching.
 - **GitHub (10 searches):** repositories: namus; missing persons unidentified matching; unidentified remains; doe network scraper; missing persons unidentified bodies match; Reveal lost and found (2); gratefuldoe/namus match. Code: "ffvt-bfb5" (0 hits); "CaseSets/NamUs" (70 hits). Plus repository and README reads.
 - **Hacker News (5):** NamUs; missing persons unidentified remains; unidentified bodies match; Doe Network; genetic genealogy unidentified. Nothing relevant.
-- **Scholarly:** OpenAlex (about 10 queries and DOI lookups), Crossref (1), arXiv (1, no results), Semantic Scholar (1, no results), NSF awards (1, no results).
+- **Scholarly:** OpenAlex (about 10 queries and DOI lookups), Crossref (1), arXiv (1, no results), Semantic Scholar (1, empty response, possibly rate-limited), NSF awards (1, no results).
 - **Other APIs:** USAspending (2), Federal Register (2), data.gov catalog (2, "Not Found"), Internet Archive availability/CDX (4, one "temporarily offline").
 - **Refusals recorded:** gao.gov PDF 403; interpol.int 403; UK Missing Persons Unit no response; FBI 2025 statistics 503; data.ojp.usdoj.gov does not resolve; api.ojp.gov and www.namus.gov disallow AI agents in robots.txt (respected).
 - **Pages opened:** about 45.
