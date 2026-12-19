@@ -112,7 +112,7 @@ Manual effort (INFERENCE unless marked):
   2,235 to 2,366 filers a year for 2011-2019 and a mean of 10.0 pages per report in 2018 (VERIFIED by
   computation). Five report years is roughly 11,000 annual reports and 110,000 pages, plus amendments and
   transaction reports (count unknown).
-- Steps seen on the public page: accept terms, fill 9 required fields, pass the invisible reCAPTCHA, enter.
+- Steps seen on the public page: accept terms, fill about ten required fields, pass the invisible reCAPTCHA, enter.
   Search and download steps: NOT TESTED.
 - Free Law Project wrote in April 2024 that "The website restricts downloads to 100 disclosures at a time"
   (source 3). If hand selection in batches of 100 works: about 110 batches, 10 to 20 hours for the backlog and
@@ -133,8 +133,10 @@ Manual effort (INFERENCE unless marked):
 - VERIFIED (source 3): issue #3961, open since 2024-04-11, no comments: "the AO will no longer be providing
   financial disclosure deliveries".
 - INFERENCE: Free Law Project already holds some post-2020 reports that are not in the bulk data.
-- VERIFIED: the posts under Free Law Project's "financial-disclosures" tag are dated 2021 except recent
-  general items (source 4b). One web search found no funding announcement. Absence of evidence only.
+- VERIFIED: the disclosure-specific posts under Free Law Project's "financial-disclosures" tag are all dated
+  2021 (source 4b), and its director's letter of 2026-12-09 (https://free.law/2026/12/09/directors-letter/)
+  mentions disclosures only in the site footer. One web search found no funding announcement. Absence of
+  evidence only.
 - VERIFIED (source 8): Fix the Court published a 2021-2025 database for circuit judges on 2026-11-16 and
   "has not yet decided whether to create a disclosure database comprising district, magistrate and/or
   bankruptcy judges". It is the most likely organisation to close this gap first.
