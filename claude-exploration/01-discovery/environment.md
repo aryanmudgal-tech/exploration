@@ -2,14 +2,14 @@
 
 Scout territory: environmental monitoring and enforcement (air, water, waste, chemicals, oil and gas, mining, remote sensing, environmental data availability, climate hazards). Date: 2026-12-18.
 
-**What I found and how I searched.** I started from acknowledgment sources (EPA Inspector General top management challenges for FY2026 and FY2027, recent OIG audits, GAO recommendation-status pages, the Interior orphaned-wells report to Congress, Federal Register dockets) and then loaded the public datasets behind each candidate problem. Nine problems are written up: five from my own source-driven discovery and four from the seed list. The strongest finding is that the United States has no national record of sewage overflows: EPA's own dataset holds about 7,000 events from a handful of states, and GAO's status page says full reporting is now expected in December 2028. Two other own-discovery problems have fresh 2026 acknowledgment (hazardous-waste manifest data errors, OIG August 2026; unrecorded Superfund remedy concerns, OIG December 2026). The seed leads mostly turned out to be real problems with crowded incumbent fields (enforcement decline, methane, removed EPA tools).
+**What I found and how I searched.** I started from acknowledgment sources (EPA Inspector General top management challenges for FY2026 and FY2027, recent OIG audits, GAO recommendation-status pages, the Interior orphaned-wells report to Congress, Federal Register dockets) and then loaded the public datasets behind each candidate problem. Eight problems are written up: four from my own source-driven discovery (D08-02, D08-03, D08-07, D08-08) and four from the seed list (D08-01, D08-04, D08-05, D08-06). A ninth, methane super-emitters, was researched in full and then moved to dropped leads as saturated. The strongest finding is that the United States has no national record of sewage overflows: EPA's own dataset holds about 7,000 events from a handful of states, and GAO's status page says full reporting is now expected in December 2028. Two other own-discovery problems have fresh 2026 acknowledgment (hazardous-waste manifest data errors, OIG August 2026; unrecorded Superfund remedy concerns, OIG December 2026). Several seed leads turned out to be real problems with crowded incumbent fields (enforcement decline, methane, removed EPA tools).
 
 **Important limitation.** The shared web-search budget was exhausted for most of this session; only about 12 searches ran. I compensated with direct fetches of primary sources, the Federal Register API, OpenAlex, the GitHub repository search API and direct dataset downloads. Incumbent checks are therefore thinner than intended, and every "no incumbent found" statement below should be read as "none found in a limited first pass". Labels: VERIFIED = I opened a source that states it; INFERENCE = my reasoning from verified facts; SPECULATION = plausible, untested; BACKGROUND = from my prior knowledge, not re-verified this session.
 
 ## Problems
 
 ### D08-01. No national record of sewage overflows (CSO, SSO and bypass events)
-- **Origin:** own discovery (the seed list mentions sewage-overflow data only as a trailing item; the problem definition and evidence here come from GAO, ECHO and AP).
+- **Origin:** seed lead (the seed list names "sewage-overflow data" without detail; the problem definition and evidence here come from GAO, ECHO and AP).
 - **Problem in plain terms:** Nobody can say how many times U.S. sewer systems spilled raw or partly treated sewage last year, where, how much, or whether the trend is improving. Event reports sit in separate state systems in different formats, and many states publish nothing.
 - **Concrete example:** In January 2026 a collapsed pipe sent about 244 million gallons of sewage into the Potomac River; AP's follow-up found about half of states do not publicly report overflows and gave no national count (VERIFIED, AP via WTOP, 2026-03-10).
 - **Who has acknowledged it:**
@@ -107,7 +107,7 @@ Scout territory: environmental monitoring and enforcement (air, water, waste, ch
   - EDGI, "Making America Polluted Again: The Trump EPA's 2025 Enforcement Record", https://envirodatagov.org/?p=13067 [SEARCH-RESULT ONLY; site returned 403]: inspection declines of roughly 5 to 15 percent by program in 2025, from ECHO data.
   - EPA OIG FY2027 TMC (27-N-0009) [OPENED]: workforce cut from 16,155 to 12,448; states hold more than 96 percent of delegable authorities; of 38 states with a standard inspection plan, eight inspected fewer than 85 percent of large quantity generators over FY2020 to FY2024; staffing limits impede state Safe Drinking Water Act and Clean Water Act implementation.
   - EPA OIG, RCRA state-level enforcement trends evaluation, Report 26-E-0025 (2026-04-28), https://www.oversight.gov/sites/default/files/documents/reports/2026-04/_epaoig_20260428-26-e-0025_cert.pdf [SEARCH-RESULT ONLY for the 8 percent of inspections / 23 percent of formal actions figure].
-  - GAO-21-290 (see D08-07) [OPENED]: state-entered compliance data unreliable for trend analysis.
+  - GAO-21-290 (see D08-06) [OPENED]: state-entered compliance data unreliable for trend analysis.
 - **Still unresolved as of late 2026?** Yes; OIG's December 2026 report restates the state-oversight challenge.
 - **How professionals handle it today:** EIP reads federal court dockets; EDGI and its Environmental Enforcement Watch notebooks analyze ECHO downloads; reporters query ECHO by facility.
 - **Why it remains unresolved:** Policy choice and capacity, not tooling. Measurement is weakened by incomplete state data entry.
@@ -158,32 +158,7 @@ Scout territory: environmental monitoring and enforcement (air, water, waste, ch
 - **Biggest kill risk:** National labs may already be scaling this with federal funding and state buy-in; unverified candidates from an outsider may be ignored or disputed (as IOGCC did with the 2025 article).
 - **Scores (1-5):** impact 4 / gap 3 / recognition 4 / adoption 2 / sophistication 5 / feasibility 3.
 
-### D08-06. Methane super-emitters: the federal response channel is suspended while satellite detections keep arriving
-- **Origin:** seed lead.
-- **Problem in plain terms:** Satellites and aircraft keep detecting large methane plumes at U.S. oil and gas sites, but the federal program that obliged operators to investigate third-party detections is on hold and proposed for elimination, and one flagship satellite is gone.
-- **Concrete example:** EPA's program page says implementation is extended until 2027-01-22 under the July 2025 interim final rule; the Carbon Mapper catalog meanwhile lists 41,094 methane plumes, the newest from Tanager-1 over the Permian on 2026-11-18 (both VERIFIED).
-- **Who has acknowledged it:**
-  - EPA, Methane Super Emitter Program page, https://www.epa.gov/compliance/methane-super-emitter-program (updated 2026-09-16) [OPENED].
-  - Federal Register, oil and gas sector "Additional Reconsideration" proposed rule, https://www.federalregister.gov/documents/2026/10/29/2026-22082/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and (2026-10-29) [title CHECKED via API; matched the term "super emitter"]. CNN and the California governor's office describe the proposal as eliminating the program [SEARCH-RESULT ONLY].
-  - MethaneSAT statement, https://www.methanesat.org/project-updates/methanesat-loses-contact-satellite (2025-07-01) [OPENED]: contact lost 2025-06-20; satellite likely not recoverable.
-  - RMI [SEARCH-RESULT ONLY]: since 2025 Carbon Mapper delivered or supported more than 460 U.S. notifications, with 68 confirmed mitigations.
-- **Still unresolved as of late 2026?** Yes: program suspended, elimination proposed, not final.
-- **How professionals handle it today:** Carbon Mapper and partners send voluntary notifications to operators and states; California runs its own satellite-based leak program; EDF, RMI and others publish basin analyses.
-- **Why it remains unresolved:** Federal policy reversal; attribution of a plume to a responsible operator is labor-intensive; no obligation to respond.
-- **Can software from an outsider help?** Partly; detection is done by funded teams. Remaining work is attribution, persistence tracking and public follow-up.
-- **Public data and access:**
-  - Carbon Mapper API, https://api.carbonmapper.org/api/v1/catalog/plumes/annotated [CHECKED: open JSON, no key needed for the query I ran; emission rate, uncertainty, coordinates, plume image links]. Terms of use not read.
-  - EPA Super Emitter Data Explorer, https://echo.epa.gov/trends/methane-super-emitter-program/data-explorer [NOT CHECKED]: notifications received before the interim rule.
-  - State well and facility registries for attribution [NOT CHECKED].
-- **Existing solutions found (first pass):** Carbon Mapper (detections, notifications); RMI; EDF; UNEP's MARS; California's program; commercial providers such as GHGSat and Kayrros [last two BACKGROUND]. A 2026 ES&T review of AI for methane mitigation exists, https://doi.org/10.1021/acs.est.6c02182 [title only].
-- **Gap hypothesis:** INFERENCE. Detection is saturated. A possible wedge is an independent public ledger of repeat emitters by operator with documented response or non-response, replacing the transparency the federal program would have provided. RMI and Carbon Mapper may already cover this.
-- **Possible product angle:** Plume-to-operator attribution and persistence scoring across state facility registries, with a public "unanswered detections" ledger.
-- **Who would use it:** State oil and gas and air regulators (New Mexico, Colorado, California), EDF and Clean Air Task Force analysts, energy reporters, investors screening operators.
-- **News hook:** Federal retreat from methane rules while satellites keep seeing leaks.
-- **Biggest kill risk:** Crowded field of well-funded organizations; naming operators requires high attribution accuracy.
-- **Scores (1-5):** impact 4 / gap 2 / recognition 4 / adoption 3 / sophistication 4 / feasibility 3.
-
-### D08-07. Clean Water Act discharge data: thousands of permit exceedances, unreliable data, and few people left to act on them
+### D08-06. Clean Water Act discharge data: thousands of permit exceedances, unreliable data, and few people left to act on them
 - **Origin:** seed lead.
 - **Problem in plain terms:** Facilities self-report pollutant discharges; many exceed limits; the national database is incomplete or wrong for a sizable share of facilities; and with federal lawsuits near zero, the remaining check is citizen suits by small groups who screen violations by hand.
 - **Concrete example:** GAO reported EPA's estimate that nearly 11,000 facilities significantly exceeded permit limits in 2018, and that only two of 17 states met EPA's data accuracy and completeness expectations (VERIFIED, GAO-21-290).
@@ -208,7 +183,7 @@ Scout territory: environmental monitoring and enforcement (air, water, waste, ch
 - **Biggest kill risk:** Looks like another ECHO dashboard unless the artifact-versus-real classification is demonstrably better; legal users may still insist on manual file review.
 - **Scores (1-5):** impact 4 / gap 3 / recognition 4 / adoption 4 / sophistication 3 / feasibility 4.
 
-### D08-08. Superfund remedy concerns buried in five-year review PDFs and never tracked
+### D08-07. Superfund remedy concerns buried in five-year review PDFs and never tracked
 - **Origin:** own discovery (EPA OIG audit, December 2026).
 - **Problem in plain terms:** Every five years EPA reviews whether cleanups at contaminated sites still protect people. Auditors found most engineering-control concerns written in those reports were never logged as issues that anyone tracks.
 - **Concrete example:** OIG read 1,284 five-year review reports from FY2020 to FY2024: 235 engineering-control issues were formally recorded as affecting protectiveness, while 1,010 further concerns appeared in the text without being recorded as issues (VERIFIED from OIG summary page).
@@ -230,7 +205,7 @@ Scout territory: environmental monitoring and enforcement (air, water, waste, ch
 - **Biggest kill risk:** Risks being a thin document-extraction wrapper; EPA may adopt OIG's recommendations and track these itself; audience is niche.
 - **Scores (1-5):** impact 3 / gap 4 (limited search) / recognition 3 / adoption 3 / sophistication 3 / feasibility 4.
 
-### D08-09. No validated public record of U.S. chemical incidents; access to facility risk plans narrowed
+### D08-08. No validated public record of U.S. chemical incidents; access to facility risk plans narrowed
 - **Origin:** own discovery (overlaps the seed lead on removed Risk Management Plan data, but the problem here is incident tracking rather than tool removal).
 - **Problem in plain terms:** There is no authoritative, public, validated list of chemical fires, explosions and toxic releases. The federal hotline data are raw initial phone reports, the best public tracker is compiled from news stories, and facility risk plans (with five-year accident histories) are no longer online from EPA.
 - **Concrete example:** EPA's page on accessing risk-plan data (updated 2026-04-10) directs the public to federal reading rooms, local emergency committees or FOIA; the Data Liberation Project's mirror runs through 2025-12-31 and is described as FOIA-dependent (both VERIFIED).
@@ -258,7 +233,7 @@ Scout territory: environmental monitoring and enforcement (air, water, waste, ch
 - **Scores (1-5):** impact 4 / gap 3 / recognition 4 / adoption 3 / sophistication 3 / feasibility 4.
 
 ## Leads checked and dropped
-- **Removal of EPA tools (EJScreen, Risk Management Plan public data tool):** Real, but largely answered by existing actors. The RMP tool is still offline (EPA page updated 2026-04-10) while the Data Liberation Project and EDGI host the data; EJScreen was rebuilt by outside data scientists per Inside Climate News [SEARCH-RESULT ONLY]. Saturated; folded into D08-09 only where incident tracking is concerned.
+- **Removal of EPA tools (EJScreen, Risk Management Plan public data tool):** Real, but largely answered by existing actors. The RMP tool is still offline (EPA page updated 2026-04-10) while the Data Liberation Project and EDGI host the data; EJScreen was rebuilt by outside data scientists per Inside Climate News [SEARCH-RESULT ONLY]. Saturated; folded into D08-08 only where incident tracking is concerned.
 - **Greenhouse Gas Reporting Program rollback:** Real and unresolved. The September 2025 proposal to end most reporting is not final; the reporting-year-2025 deadline was pushed to 2027-03-10 (Federal Register, 2026-10-14, checked via API), so no 2025 facility data exist yet. Dropped because substitution means estimating emissions, where Climate TRACE and state programs are obvious incumbents [BACKGROUND], and a solo developer cannot recreate reported data.
 - **Drinking-water violations data (SDWIS), PFAS monitoring (UCMR 5), lead service lines:** Not adequately researched (search budget). What I verified: ECHO's SDWA bulk file exists (558 MB, modified 2026-10-14); OIG's FY2027 report describes SDWIS as a legacy system being rebuilt and cites the Jackson, Mississippi failure of state oversight. BACKGROUND: consumer-facing tools such as EWG's tap water database are established, and under-reporting originates at state primacy agencies, which software cannot fix. Dropped as unverified rather than refuted.
 - **Coal ash:** Federal Register shows a wave of state coal-ash permit program approvals and proposals in 2026 (Louisiana, Virginia final; Arizona, Nebraska, Indiana, Wisconsin, Alabama proposed), so oversight is shifting to states. EIP's Ashtracker already covers groundwater data [site menu seen]. Saturated by a capable incumbent.
@@ -266,15 +241,37 @@ Scout territory: environmental monitoring and enforcement (air, water, waste, ch
 - **Industrial stormwater:** ECHO's multi-sector general permit dataset stopped at the permit's expiry on 2026-02-28 and EPA says no further datasets until the permit is reissued (VERIFIED on ECHO downloads page). Real data gap but only for EPA-administered states; not pursued.
 - **Wildfire smoke, heat, FEMA flood maps:** Not researched this session. BACKGROUND: well-funded incumbents (AirNow fire and smoke map, First Street) make these poor targets. Dropped unverified.
 - **Illegal dumping, tailings dams:** Not researched; no acknowledgment source found in the time available.
-- **New 2025-26 satellite datasets not yet operationalized (for example hourly air-quality or radar missions):** Could not search. Unexplored rather than refuted; Tanager-1 methane data is clearly operationalized already (D08-06).
-- **MethaneSAT coverage gap as a standalone problem:** The satellite was lost in June 2025 (VERIFIED) but Carbon Mapper's catalog shows continuing dense coverage; folded into D08-06.
+- **New 2025-26 satellite datasets not yet operationalized (for example hourly air-quality or radar missions):** Could not search. Unexplored rather than refuted; Tanager-1 methane data is clearly operationalized already (see the methane entry below).
+- **Methane super-emitters after the federal program's suspension (seed lead; researched in full, then dropped as saturated).** Details retained for the record:
+  - **Problem in plain terms:** Satellites and aircraft keep detecting large methane plumes at U.S. oil and gas sites, but the federal program that obliged operators to investigate third-party detections is on hold and proposed for elimination, and one flagship satellite is gone.
+  - **Concrete example:** EPA's program page says implementation is extended until 2027-01-22 under the July 2025 interim final rule; the Carbon Mapper catalog meanwhile lists 41,094 methane plumes, the newest from Tanager-1 over the Permian on 2026-11-18 (both VERIFIED).
+  - **Who has acknowledged it:**
+    - EPA, Methane Super Emitter Program page, https://www.epa.gov/compliance/methane-super-emitter-program (updated 2026-09-16) [OPENED].
+    - Federal Register, oil and gas sector "Additional Reconsideration" proposed rule, https://www.federalregister.gov/documents/2026/10/29/2026-22082/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and (2026-10-29) [title CHECKED via API; matched the term "super emitter"]. CNN and the California governor's office describe the proposal as eliminating the program [SEARCH-RESULT ONLY].
+    - MethaneSAT statement, https://www.methanesat.org/project-updates/methanesat-loses-contact-satellite (2025-07-01) [OPENED]: contact lost 2025-06-20; satellite likely not recoverable.
+    - RMI [SEARCH-RESULT ONLY]: since 2025 Carbon Mapper delivered or supported more than 460 U.S. notifications, with 68 confirmed mitigations.
+  - **Still unresolved as of late 2026?** Yes: program suspended, elimination proposed, not final.
+  - **How professionals handle it today:** Carbon Mapper and partners send voluntary notifications to operators and states; California runs its own satellite-based leak program; EDF, RMI and others publish basin analyses.
+  - **Why it remains unresolved:** Federal policy reversal; attribution of a plume to a responsible operator is labor-intensive; no obligation to respond.
+  - **Can software from an outsider help?** Partly; detection is done by funded teams. Remaining work is attribution, persistence tracking and public follow-up.
+  - **Public data and access:**
+    - Carbon Mapper API, https://api.carbonmapper.org/api/v1/catalog/plumes/annotated [CHECKED: open JSON, no key needed for the query I ran; emission rate, uncertainty, coordinates, plume image links]. Terms of use not read.
+    - EPA Super Emitter Data Explorer, https://echo.epa.gov/trends/methane-super-emitter-program/data-explorer [NOT CHECKED]: notifications received before the interim rule.
+    - State well and facility registries for attribution [NOT CHECKED].
+  - **Existing solutions found (first pass):** Carbon Mapper (detections, notifications); RMI; EDF; UNEP's MARS; California's program; commercial providers such as GHGSat and Kayrros [last two BACKGROUND]. A 2026 ES&T review of AI for methane mitigation exists, https://doi.org/10.1021/acs.est.6c02182 [title only].
+  - **Gap hypothesis:** INFERENCE. Detection is saturated. A possible wedge is an independent public ledger of repeat emitters by operator with documented response or non-response, replacing the transparency the federal program would have provided. RMI and Carbon Mapper may already cover this.
+  - **Possible product angle:** Plume-to-operator attribution and persistence scoring across state facility registries, with a public "unanswered detections" ledger.
+  - **Who would use it:** State oil and gas and air regulators (New Mexico, Colorado, California), EDF and Clean Air Task Force analysts, energy reporters, investors screening operators.
+  - **News hook:** Federal retreat from methane rules while satellites keep seeing leaks.
+  - **Biggest kill risk:** Crowded field of well-funded organizations; naming operators requires high attribution accuracy.
+  - **Why dropped:** detection, notification and basin analysis are covered by well-funded organizations; my gap estimate was 2 of 5.
 
 ## Observations
 - **One delayed rule explains several data gaps.** NPDES eRule Phase 2 covers sewer overflow reports, CAFO annual reports, MS4 reports and pretreatment reports. Its effective slip to 2028 is the common root of D08-01 and part of the CAFO lead. Any project here should align its schema with EPA's Phase 2 tables so it complements rather than competes with the eventual federal data.
 - **State fragmentation is the real frontier.** Federal datasets (ECHO, Carbon Mapper, USGS) are fresh and open; I confirmed weekly refreshes through mid-December 2026. The unmet needs sit where data live in 50 state systems (sewage events, air permits, enforcement dockets, well records).
 - **EIP and EDGI are everywhere.** EIP maintains trackers for enforcement, coal ash, fenceline monitoring, gas plants, plastics plants and emissions inventories; EDGI maintains enforcement notebooks and data mirrors. Any idea in this territory needs an explicit check against both, and they are also the most plausible first users.
 - **Capacity loss is documented.** OIG: EPA staff fell from 16,155 to 12,448 (about 23 percent) with reorganization effective 2025-11-16; states hold more than 96 percent of delegable authorities. This strengthens the case for tools aimed at state staff and outside watchdogs rather than at EPA headquarters.
-- **Naming facilities carries risk.** D08-02, D08-06 and D08-07 all involve flagging specific companies. Evidence standards and "discrepancy, not violation" language would be essential.
+- **Naming facilities carries risk.** D08-02 and D08-06 (and the dropped methane lead) involve flagging specific companies. Evidence standards and "discrepancy, not violation" language would be essential.
 - **Access notes for later stages.** gao.gov and nationalacademies.org block curl (Akamai) but GAO pages load through WebFetch; envirodatagov.org and spglobal.com returned 403; federalregister.gov HTML redirects to an unblock page but its JSON API works; EPA's hazardous-waste public site is a JavaScript app whose bulk-download route I could not confirm.
 - **Not explored but noticed:** EPA issued draft guidance on PFOA and PFOS in biosolids (Federal Register 2026-07-06), and ECHO publishes an 11 MB biosolids annual-report dataset; where sludge is land-applied at field level may be an untracked problem worth a separate look.
 
