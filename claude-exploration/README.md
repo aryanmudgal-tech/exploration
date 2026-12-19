@@ -39,4 +39,5 @@ Working notes are committed as they are produced, so the history shows the resea
 | 2026-12-18 | 0 | Branch created, mission brief written |
 | 2026-12-18 | 1 | Discovery sweep done: 18 scouts across 16 domains and 2 cross-cutting lenses documented 161 problems (`01-discovery/`). The shared web-search budget ran out part-way, so the scouts' checks for existing solutions are thin and their scores are provisional. |
 | 2026-12-18 | 2 | Triage done: all 161 problems listed with a decision (`02-triage/longlist.md`); 28 merged ideas shortlisted (`02-triage/shortlist.md`). |
-| 2026-12-18 | 3 | Kill-screen running: one adversarial analysis per shortlisted idea, public sources only (`03-kill-screen/`). |
+| 2026-12-18 | 3 | Kill-screen done (`03-kill-screen/SUMMARY.md`): of 28 ideas, none survived as framed, 20 survive only as a narrower wedge, 8 were killed. |
+| 2026-12-18 | 4 | Running: for the eight strongest wedges, an independent second review, replication of the key numbers from raw public data (`05-validation/`), a 14-point deep dive (`04-deep-dives/`) and a fact-check. |
