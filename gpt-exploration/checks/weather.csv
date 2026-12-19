@@ -1,0 +1,17 @@
+name,language,storm,number,utc,latitude,longitude,wind_mph,pressure_mb,source
+Imelda,en,AL092025,24,1500,33.2N,59.5W,75,980,https://www.nhc.noaa.gov/archive/2025/al09/al092025.public.024.shtml
+Imelda,es,AL092025,24,1500,33.2N,59.5W,75,980,https://www.nhc.noaa.gov/text/refresh/MIATASAT4%2Bshtml/282049.shtml
+Jerry,en,AL102025,18,2100,27.6N,63.6W,45,1005,https://www.nhc.noaa.gov/text/refresh/MIATCPAT5%2Bshtml/171739.shtml
+Jerry,es,AL102025,18,2100,27.6N,63.6W,45,1005,https://www.nhc.noaa.gov/text/refresh/MIATASAT5%2Bshtml/141154.shtml
+Karen,en,AL112025,4,2100,47.5N,30.2W,45,1000,https://www.nhc.noaa.gov/text/refresh/MIATCPAT1%2Bshtml/241410.shtml
+Karen,es,AL112025,4,2100,47.5N,30.2W,45,1000,https://www.nhc.noaa.gov/text/refresh/MIATASAT1%2Bshtml/100850.shtml
+Lorenzo,en,AL122025,11,2100,23.1N,42.5W,35,1006,https://www.nhc.noaa.gov/archive/2025/al12/al122025.public.011.shtml
+Lorenzo,es,AL122025,11,2100,23.1N,42.5W,35,1006,https://www.nhc.noaa.gov/text/refresh/MIATASAT2%2Bshtml/202034.shtml
+Melissa,en,AL132025,41,1500,39.0N,60.5W,85,973,https://www.nhc.noaa.gov/archive/2025/al13/al132025.public.041.shtml
+Melissa,es,AL132025,41,1500,39.0N,60.5W,85,973,https://www.nhc.noaa.gov/text/refresh/MIATASAT3%2Bshtml/300852.shtml
+Fay,en,AL062026,39,2100,23.7N,48.2W,30,1011,https://www.nhc.noaa.gov/text/refresh/MIATCPAT1%2Bshtml/031746.shtml
+Fay,es,AL062026,39,2100,23.7N,48.2W,30,1011,https://www.nhc.noaa.gov/mobile/text/refresh/MIATASAT1%2Bhtml/260301.shtml
+Marie,en,EP132026,30,1500,25.8N,127.4W,40,1000,https://www.nhc.noaa.gov/text/refresh/MIATCPEP3%2Bshtml/011440.shtml
+Marie,es,EP132026,30,1500,25.8N,127.4W,40,1000,https://www.nhc.noaa.gov/text/refresh/MIATASEP3%2Bshtml/042038.shtml
+Polo,en,EP172026,9,2100,14.6N,101.5W,180,892,https://www.nhc.noaa.gov/archive/2026/ep17/ep172026.public.009.shtml
+Polo,es,EP172026,9,2100,14.6N,101.5W,180,892,https://www.nhc.noaa.gov/mobile/text/refresh/MIATASEP2%2Bhtml/220542.shtml
