@@ -14,7 +14,7 @@ Date: 2026-12-21. Labels: **[V-today]** opened or computed by this analyst on 20
 >
 > **Since 2026-12-18.** Nothing material changed: directory live (3,539 completed audits, up 3), both comment deadlines unchanged, all GAO recommendations open (read through a summarising tool; the fact-check could confirm this only in the archived copy of 2026-10-25), no competing dataset found. New today: a rough probe suggests at least one in five "every standard met" final reports records corrective action in its narrative, and 10 of 40 sampled links in DOJ's own list of state audit reports return "not found" (both V-today; details in section 4).
 >
-> **Fact-check, 2026-12-21.** About 75 claims were re-checked against their sources and the replication was re-run; it reproduced exactly. Corrections that matter: (1) GAO's May 2026 report already gives a corrective-action count for the federal prison system (4 of 101 audits in the latest cycle, as BOP officials told GAO), so the claim in section 9 that no source reports this for DOJ-regime audits is narrowed to state and local audits; (2) the ICE preprint says its data were "digitally extracted", not extracted by hand, so the "people do this by hand" evidence is thinner; (3) 803, not 800, facility keys have two or more completed audits today; (4) the second reviewer's own check on Oregon and California found a lower every-standard-met share and a much higher interim-report share than the eight strata, so "nearly every" and "one in five" are sample-specific; (5) the keyword probe behind "one in five" has no script in the repository and its exact counts could not be reproduced, though an independent probe on the same 226 reports gave a higher count (60 of 221). The verdict and the scores are unchanged; the differentiation in section 9 is narrower than first written.
+> **Fact-check, 2026-12-21.** 78 claims were re-checked against their sources (59 confirmed, 6 corrected, 5 not supported, 2 unreachable, 6 unsourced) and the replication was re-run; it reproduced exactly. Corrections that matter: (1) GAO's May 2026 report already gives a corrective-action count for the federal prison system (4 of 101 audits in the latest cycle, as BOP officials told GAO), so the claim in section 9 that no source reports this for DOJ-regime audits is narrowed to state and local audits; (2) the ICE preprint says its data were "digitally extracted", not extracted by hand, so the "people do this by hand" evidence is thinner; (3) 803, not 800, facility keys have two or more completed audits today; (4) the second reviewer's own check on Oregon and California found a lower every-standard-met share and a much higher interim-report share than the eight strata, so "nearly every" and "one in five" are sample-specific; (5) the keyword probe behind "one in five" has no script in the repository and its exact counts could not be reproduced, though an independent probe on the same 226 reports gave a higher count (60 of 221). The verdict and the scores are unchanged; the differentiation in section 9 is narrower than first written.
 
 ## 1. The problem
 
@@ -302,3 +302,107 @@ None may say or imply that an audit was wrong.
 - S28 https://github.com/uclalawcovid19behindbars/custodial_mortality_project
 - S29 https://web.archive.org/web/20250429031758/https://www.bja.ojp.gov/program/prea/overview
 - S31 https://doi.org/10.1111/hojo.70048
+
+## Fact-check log
+
+Independent fact-check, 2026-12-21. Every source named below was opened on that date by the fact-checker with plain scripted requests, or recomputed from files downloaded that day. Classes: CONFIRMED; CORRECTED (the text above now carries the right value); NOT SUPPORTED BY SOURCE (the text was softened or relabelled); SOURCE UNREACHABLE (refusal recorded, not worked around); UNSOURCED (no source or script to check against). Totals: 78 claims checked; 59 confirmed, 6 corrected, 5 not supported, 2 unreachable, 6 unsourced. "Re-run" means the eight report bundles (232 PDFs) and the 62 directory exports were downloaded again and the scripts in `05-validation/K02-prea-audit-corpus/scripts` were executed; all 861 values in `outputs/sample_results.json` came out identical.
+
+| # | Claim | Classification | Source used in the check |
+|---|---|---|---|
+| 1 | Each facility audited at least once per three-year cycle (28 CFR 115.401(a)) | CONFIRMED | eCFR versioner API, title 28 part 115, version 2026-06-01 (S17) |
+| 2 | "The agency must publish the auditor's final report" (115.403(f)) | CORRECTED: published on the agency website if it has one, or otherwise made readily available | Same |
+| 3 | Reports run 98 to 285 pages | CONFIRMED | Re-run (S18) |
+| 4 | Directory covers audits initiated on or after 2022-06-30; export has 13 metadata columns and no findings | CONFIRMED | S1 page text; 62 CSV exports |
+| 5 | California Inspector General, 2025-08-21: 74 of 288 allegations reviewed; 67 of 74 (91 percent) lacked one or more investigative procedures | CONFIRMED | S9 PDF text |
+| 6 | Quotation "consistent record of full compliance in federal audits" in the department's printed reply | CONFIRMED | S9 PDF text |
+| 7 | 47 of 50 California prison finals list zero standards not met; 15 of 50 followed an interim report | CONFIRMED | Re-run (S18) |
+| 8 | GAO, 2026-05-05: one federal women's prison's 2022 final audit stated 100 percent compliance; ten employees later charged over 2016 to 2022 | CONFIRMED | S2 full text |
+| 9 | GAO: BOP does not analyse facility-level data for trends; seven recommendations | CONFIRMED | S2 full text |
+| 10 | All seven recommendations "Open" today | SOURCE UNREACHABLE for the live page (HTTP 403 to a scripted request; gao.gov robots.txt also 403). The Internet Archive copy of 2026-10-25 shows all seven "Open" | https://web.archive.org/web/20261025141833/https://www.gao.gov/products/gao-26-107343 |
+| 11 | February 2024 memo: over 1,000 reports by 127 auditors, early 2022 to early 2023; one contractor's auditors three times more likely to spend inadequate days onsite | CONFIRMED; comparison group and the 412-report share added to the text | S2 full text |
+| 12 | 34 U.S.C. 30307(e)(2)(F): final audit reports for state-run prisons on a website, updated yearly (2016) | CONFIRMED | S6 |
+| 13 | DOJ Inspector General, October 2014: inconsistencies among auditors in early BOP audits | CONFIRMED | S26 PDF text |
+| 14 | ProPublica and The Marshall Project, 2026-11-17: abuse continued while facilities passed audits | CONFIRMED | S10 page text |
+| 15 | The Intercept and LOOKOUT, 2026-09-29: one audit's stated zero allegations set against other records | CONFIRMED | S21 page text |
+| 16 | Prison Policy Initiative, 2017-11-08: over 500 audit results, 3 failures | CONFIRMED; the post limits this to 21 states and five years (added) | S19 page text |
+| 17 | That the Prison Policy Initiative count was a "hand count" | NOT SUPPORTED BY SOURCE: the post says "reviewed" and gives no method | S19 |
+| 18 | Brennan Center, 2026-01-26: funding terminated April 2025, partly reinstated for auditing only; 253 certified auditors; December 2025 memo | CONFIRMED | S11 page text |
+| 19 | ICE preprint: 230 audits, 70 percent with an initially deficient standard, posted 2026-11-25, still a preprint | CONFIRMED | S20 Crossref record and preprint page |
+| 20 | ICE audits "extracted by hand" | NOT SUPPORTED BY SOURCE: the methods say "digitally extracted"; five co-authors are credited with extraction; no further method | S20 preprint page |
+| 21 | 1,337 initially unmet standards, 177 still unmet | CONFIRMED | S20 Crossref abstract |
+| 22 | Reviews received at the journal on 2026-12-10 | CONFIRMED | S20 preprint page |
+| 23 | Just Detention International guide: many audits have fallen short | CONFIRMED | S24 PDF text |
+| 24 | GAO compared "four facilities" by hand | NOT SUPPORTED BY SOURCE as worded: GAO visited four BOP facilities and reviewed their audit reports among other documents | S2 full text |
+| 25 | The PREA Management Office "analyses the structured data internally and publishes nothing" | NOT SUPPORTED BY SOURCE as a verified fact: GAO documents one bulk review and never names the Online Audit System; the contractor page states the system's purpose; "publishes nothing" is an inference from not finding anything | S2; S23 page text |
+| 26 | 28 CFR 115.89: agencies publish aggregated data at least yearly | CONFIRMED | eCFR API (S17) |
+| 27 | BJS latest adult tables cover 2021-2022, published October 2026 (revised 2026-11-19) | CONFIRMED | S16 PDF and page |
+| 28 | ICPSR study 39545 omits facility names; jails are sampled | CONFIRMED | S14 DataCite record |
+| 29 | Four layouts; 2.6 percent of sampled reports use the older Word form | CONFIRMED (6 of 232) | Re-run; `outputs/sample_extras.json` |
+| 30 | Total row differs from its rows in 33 of 232 reports; allegations equal outcomes in 117 of 228 | CONFIRMED | Re-run (S18) |
+| 31 | Keyword probe: 45 of 221; 17 of 182; up to 22 standards; 16 of 16 genuine | UNSOURCED: no script or output in the repository. An independent probe gave 60 of 221, 29 of 182, up to 19 standards, 18 of 18 genuine, so the direction holds and the exact numbers do not transfer | Fact-checker's probe on the re-downloaded reports |
+| 32 | 40 sampled links in the DOJ list: 15 PDFs, 10 not found, 7 refusals, 4 timeouts, 4 other pages | CONFIRMED by an independent seeded sample (15 PDFs, 4 other pages, 10 404s, 7 403s, 4 no response) | S5; 40 scripted requests |
+| 33 | Unfiltered export returns HTTP 500 | CONFIRMED | S1 export URL |
+| 34 | Directory: 4,085 on the page; 4,051 exported rows; 3,539 completed, 438 in progress, 63 cancelled, 11 completed without report; latest completed onsite end 2026-11-20; all 62 exports HTTP 200 | CONFIRMED | S1 page; 62 CSV exports |
+| 35 | Footer says "All rights reserved"; robots.txt does not disallow /audit/ | CONFIRMED | S1; S27 |
+| 36 | About 0.68 MB a report; 95.1 percent of sampled completed rows had a report | CONFIRMED (232 PDFs for 244 completed rows; 147 MB zipped) | Re-run |
+| 37 | "One small ZIP (8 PDFs, 4.8 MB, 3 seconds)" pulled today | UNSOURCED: the bundle is not identified | None |
+| 38 | DOJ spreadsheet: 1,835 rows, 51 jurisdictions, 104 agencies, 1,480 facility names, August 2020 to August 2024, 1,411 distinct links | CONFIRMED | S5 parsed |
+| 39 | 503 completed jail audits | CONFIRMED | 62 CSV exports |
+| 40 | Paperwork notice assumes 13,000 respondents every three years | CONFIRMED (one PREA coordinator per facility, 8 hours each) | S7 full text |
+| 41 | 2,736 facility keys with a completed audit | CONFIRMED | 62 CSV exports |
+| 42 | BJA page tells auditors to run paper audits "until further notice", since late April 2025 | CONFIRMED (absent from the capture of 2025-04-25, present on 2025-04-29 and today) | S4; S29; Internet Archive CDX |
+| 43 | Completed audits 106, 108, 103 in April to June 2025 against 96, 99, 98 a year earlier | CONFIRMED (by onsite end date) | 62 CSV exports |
+| 44 | 800 facility keys with two or more completed audits (given as today's figure) | CORRECTED: 803 today; 800 was the 2026-12-18 figure | 62 CSV exports |
+| 45 | Handbook prescribes no minimum time onsite | CONFIRMED | S15 PDF text |
+| 46 | Sources-sought notice: contractor would "collect and analyze audit data"; posted 2026-05-20, archived 2026-06-25, no award shown | CONFIRMED on the aggregator page only | S13 |
+| 47 | Paperwork notice: "audit system continues"; comments to 2027-01-08 | CORRECTED: the notice seeks reinstatement of a previously approved collection; the date is right | S7 full text and API record |
+| 48 | Proposed rule of 2026-12-03 amends definitions, searches, training, screening, incident review; comments to 2027-01-04; 1,457 comments; audit sections untouched | CONFIRMED (the comment count is the Federal Register API's regulations.gov field; its sync time is not shown) | S8 |
+| 49 | Kids Over Profits repository parses three summary counts from one state's reports; pushed today | CONFIRMED (pushed 2026-12-21; code search finds the count strings only in its Florida files and one shared library) | S22; GitHub API |
+| 50 | No structured dataset of audit findings on GitHub, Zenodo, Dataverse, Hugging Face or Hacker News | CONFIRMED in the sense that fresh searches found none (9 GitHub searches, 2 Zenodo, 1 Dataverse, 2 Hugging Face, 3 Hacker News, 3 OpenAlex, 2 DataCite) | Public search APIs |
+| 51 | "A 2019 student paper on nine audits" labelled V-1 | UNSOURCED at that strength: the first analyst recorded it as a search result whose PDF did not load; label weakened | 03-kill-screen note; one web search summary |
+| 52 | Urban Institute award ends this month | CONFIRMED (2025-01-01 to 2026-12-31, $395,656) | USAspending API |
+| 53 | NICAR 2027 runs 2027-03-11 to 14; no custody-data session in the partial schedule | CONFIRMED (135 sessions listed) | S25 |
+| 54 | Academic analysis of HM Inspectorate of Prisons surveys exists | CONFIRMED (title, journal and date only) | Crossref record for S31 |
+| 55 | "No published share of audits needing corrective action" and "no source found reports it for DOJ-regime audits" | CORRECTED: GAO footnote 41 reports, from BOP officials, 4 of 101 BOP audits compliant after a corrective action period, one more in such a period in August 2025. Nothing found for state or local audits | S2 full text; 3 web searches; 1 Firecrawl search; OpenAlex |
+| 56 | The directory dates from late 2022 | CONFIRMED (first Internet Archive capture 2022-10-25) | Internet Archive CDX |
+| 57 | "About 250 state-by-type ZIPs" | CORRECTED: 204 state-by-type combinations have a completed audit today (310 are possible) | 62 CSV exports |
+| 58 | Parser baseline: 144 of 150 scalar fields confirmed, none wrong; 60 of 60 tables | CONFIRMED against the package file (the reading by eye cannot be re-run); 2 not extracted and 4 not checked added to the text | `outputs/manual_check.json` |
+| 59 | 167 lead-auditor names; ten names on 1,282 of 3,539 completed audits (36.2 percent) | CONFIRMED | 62 CSV exports |
+| 60 | 185 in-progress audits have onsite dates in January to May 2027 | CONFIRMED (by onsite start date) | 62 CSV exports |
+| 61 | 226 of 231 list zero standards not met; 44 of 232 had an interim report; all 5 with a failed standard among those | CONFIRMED | Re-run (S18) |
+| 62 | Interview-minimum check: 2 of 226 below the minimum once population is considered | CONFIRMED | Re-run (S18) |
+| 63 | Resource-center agreement: 2023-10-01 to 2027-03-31; $8,847,164 obligated; last modified 2026-07-23 | CONFIRMED | S12 |
+| 64 | No correction or extension recorded for either Federal Register document | CONFIRMED (corrections list empty; closing dates unchanged) | Federal Register API records for 2026-22816 and 2026-24581 |
+| 65 | Zero abuse allegations stated by 62 percent of facilities holding 1 to 50 people and 1.3 percent of those above 1,000 | CONFIRMED (23 of 37; 1 of 75) | Re-run (S18) |
+| 66 | 28 CFR 115.404: failure triggers a 180-day corrective action period | CONFIRMED | eCFR API (S17) |
+| 67 | 123 completed Federal Bureau of Prisons audits in the directory | CONFIRMED | 62 CSV exports |
+| 68 | UCLA custodial-mortality repository last pushed 2026-01-05 | CONFIRMED | S28; GitHub API |
+| 69 | One of eight reports read carries surnames in its narrative | UNSOURCED: no record of which reports were read | None |
+| 70 | "GAO already published contractor concentration" | CONFIRMED in substance (412 of over 1,000 reviewed reports by one contractor's auditors); wording tightened | S2 full text |
+| 71 | Headline "searchable for the first time" | NOT SUPPORTED BY SOURCE: the official directory already offers search by facility, auditor, location and type; headline reworded | S1 page text |
+| 72 | "One in seven allegation tables does not add up" (section 12) | CORRECTED: one in seven sampled reports (33 of 232) has at least one such table | Re-run (S18) |
+| 73 | No professional has asked for such a dataset; no records request for the audit-system data | No counterexample found in 3 web searches, 1 Firecrawl search and the API searches above. SOURCE UNREACHABLE for MuckRock and DocumentCloud (public APIs returned 403), so request logs remain unchecked | Searches listed |
+| 74 | "11 of 44 reports with an interim date had no hit" | UNSOURCED (derived from the unscripted probe); 8 of 44 in the independent probe | Fact-checker's probe |
+| 75 | Monthly cost figures | UNSOURCED (the text already says list prices were not checked) | None |
+| 76 | Second reviewer's estimate of an official dataset within 24 months: 10 to 15 percent | CONFIRMED as that reviewer's stated estimate, which is a judgement, not a measurement | 03-kill-screen second opinion |
+| 77 | Roughly 3,400 reports and about 2.3 GB | CONFIRMED as arithmetic on verified inputs (3,539 x 95.1 percent; 0.68 MB each) | Re-run; 62 CSV exports |
+| 78 | About 150,000 standard sections | CONFIRMED as arithmetic (about 3,400 reports x a median of 41 to 45 sections) | Re-run |
+
+Searches for counterexamples to the "nobody does this" claims (all 2026-12-21):
+
+- **No public structured dataset of audit findings.** GitHub repository searches for "PREA audit", "prison rape elimination act", "PREA audit reports dataset", "prearesourcecenter" and a scraper/parser/dataset query; GitHub code searches for "Auditor Overall Determination", "prea-audits.csv", "prearesourcecenter.org/audit" and "Number of standards exceeded" PREA. Only the advocacy repository already cited turned up. Zenodo, Harvard Dataverse, Hugging Face, Hacker News, OpenAlex and DataCite returned nothing relevant. One web search for newsroom bulk analyses returned the GAO report, the official directory and the 2019 student paper.
+- **No published share of audits needing corrective action.** One web search and one Firecrawl search returned individual audit reports, the ICE preprint and GAO. Reading GAO's full text turned up footnote 41 (4 of 101 BOP audits), which is a counterexample for the federal system. An OpenAlex search also surfaced a 2025 undergraduate thesis on PREA audit evaluations in private and federal prisons (abstract only read).
+- **No records request for the audit-system data, and nobody asking for a dataset.** One web search found none. The MuckRock and DocumentCloud APIs refused the request (403), so this is the weakest of the three absence claims.
+
+Residual concerns:
+
+1. The "at least one in five" finding rests on two unvalidated keyword probes that disagree on the count (45 and 60 of 221). Precision was spot-checked on 16 and 18 passages; recall is unknown. Some hits describe fixes made informally before any interim report, which is not the same thing as a formal corrective-action period.
+2. All report-level shares come from eight chosen strata. The second reviewer's rough check on two other state samples gave visibly different levels (12 of 163 with a standard not met; 81 of 166 with an interim date). No national figure exists yet.
+3. GAO's 4 of 101 for the federal system came from BOP officials, not from GAO's own count, and covers a different population from the eight strata; the two should not be compared directly.
+4. The absence claims cannot be proven. DocumentCloud, MuckRock, The Marshall Project archive, ICPSR pages, SAM.gov attachments and agency records-request logs were not searched because access was refused or no public index exists.
+5. The status of GAO's recommendations could be confirmed only as of 2026-10-25.
+6. The link check counts a 404 returned to a script. The 7 refusals and 4 non-responses are unresolved, both samples are small (10 of 40; interval roughly 14 to 40 percent), and some agencies may have moved reports without removing them.
+7. The paperwork notice describes a "reinstatement", and the BJA page still tells auditors to work outside the Online Audit System. What that means for the completeness and format of 2025 and 2026 reports in the directory is not established; steady monthly counts do not settle it.
+8. Facility keys (2,736; 803 with two or more audits) are name-city-state strings, not validated identities.
+9. Demand remains unevidenced. The correction to the ICE preprint ("digitally extracted", method unstated) removes one of the three examples of people doing this work by hand.
+10. Two analyst observations dated today (the 8-PDF bundle and the surnames in one of eight reports) and the cost figures have no record that would let anyone re-check them.

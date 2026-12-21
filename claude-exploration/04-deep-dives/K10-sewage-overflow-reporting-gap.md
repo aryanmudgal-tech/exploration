@@ -287,3 +287,108 @@ Today's figures come from short Python scripts (standard library, `-I`) run on f
 - S32 https://doi.org/10.1289/ehp14213
 - S33 https://github.com/cbs-news-data/combined-sewer-overflows
 - Earlier reviews: `03-kill-screen/K10-sewage-overflow-record.md`, `03-kill-screen/K10-second-opinion.md`
+
+## Fact-check log
+
+Independent fact-check, 2026-12-21. Classes: CONFIRMED (source opened or figure recomputed on 2026-12-21); CORRECTED (right value given); NOT SUPPORTED BY SOURCE; SOURCE UNREACHABLE (reason given; no refusal was worked around); UNSOURCED. S-numbers are the source key above. Figures marked "recomputed" come from EPA's zips with server dates of 2026-12-21 (S2, S3), Georgia's daily files and the Socrata and ArcGIS services, read with short standard-library scripts that are not stored in this repository. "Re-run" means the replication package (S22) was fetched and run again on 2026-12-21; its 2025 comparison table came out identical. Totals: 75 claims; 59 confirmed, 7 corrected, 3 not supported, 3 unreachable, 3 unsourced.
+
+| # | Claim | Classification | Source |
+|---|---|---|---|
+| 1 | The rule set 21 December 2025 for electronic sewer overflow and bypass event reports | CONFIRMED | S6, Table 1 to 40 CFR 127.16 |
+| 2 | 34 states approved to share all Phase 2 data as late as 2028-12-21 | CONFIRMED (35 memos listed; Rhode Island's covers one report type) | S4 |
+| 3 | EPA approved them "since" the deadline | CORRECTED: most memos are dated 2025-11-06, before the deadline; four are dated after it (Vermont, Texas, Michigan, Rhode Island) | S4 |
+| 4 | Quotation "is currently in development and does not represent all" | CONFIRMED | S1 |
+| 5 | Download summary page last updated 2025-06-25 | CONFIRMED | S1 |
+| 6 | At least seven states publish their own event files | CONFIRMED (re-run); Georgia publishes as well, and S24 reads an Alabama layer that was not opened here | S22; S15; S24 |
+| 7 | Potomac Interceptor: breach on 2026-01-19, 72-inch main, estimate of 243 million gallons | CONFIRMED | S9 |
+| 8 | Maryland portal row: MDC521199, owner DC Water, 280,000,000 gallons, Montgomery County | CONFIRMED | S10 |
+| 9 | EPA file: DC0021199, 242,000,000 gallons current; five versions received 2026-01-20 to 2026-04-16; superseded versions give no volume or 217, and a start five hours later | CONFIRMED (recomputed); the no-volume versions carry a rate | S3 |
+| 10 | No federal row at all for ordinary spills in Texas, New York or California | CORRECTED: Texas has 8 current events (4 dated 2025); New York and California have none | S2 |
+| 11 | GAO-23-105285: issued 2023-01-25; three recommendations open; status as of February 2026; full implementation expected by December 2028 | CONFIRMED through a summarising fetch only; a direct request returned 403 | S7 |
+| 12 | Deadline page updated 2026-12-01; Rhode Island for one report type; no deadline beyond 2028-12-21 | CONFIRMED | S4; S6 (127.24) |
+| 13 | EPA's own tools were given the same date | NOT SUPPORTED BY SOURCE: the page gives no date for that memo and the memo's text does not extract; softened | S4; https://www.epa.gov/system/files/documents/2025-11/npdesereportphase2compdeadlinestates.pdf |
+| 14 | AP, 2026-03-10: about half of states do not publicly report; deadline moved from 2025 to 2028 for most states; no dataset | SOURCE UNREACHABLE: the syndicating site's robots.txt names ClaudeBot, so it was not opened. Search-result summaries agree on the first two points | S8 |
+| 15 | Texas: NeT Sewer not ready for Texas data as of 2025-12-19; page modified 2026-05-06 | CONFIRMED | S12 |
+| 16 | Mississippi notice posted 2025-09-16: five-day reports through EPA's tool from 2025-12-21 | CONFIRMED | S13 |
+| 17 | EPA file: no Mississippi events dated 2025, 392 dated 2026 | CONFIRMED (recomputed) | S2 |
+| 18 | A Georgia nonprofit copies the state list every business day; files since 2026-01-02 | SOURCE UNREACHABLE: its robots.txt names ClaudeBot and Claude-SearchBot; not opened. Rests on the second reviewer | S16 |
+| 19 | A Florida estuary programme parses state pollution notices | CONFIRMED (repository description) | S26 |
+| 20 | Students push EPA's file to a shared sheet | CONFIRMED (README); "media client" reworded | S27 |
+| 21 | No inspector-general report on Phase 2 and no new Federal Register notice on the rule found | CONFIRMED as "none found": three Federal Register queries, one GovInfo query, and one search of the EPA OIG reports page that returned no matching text and is inconclusive | https://www.federalregister.gov/api/v1/documents.json ; https://www.epaoig.gov/reports |
+| 22 | EPA republishes its file about weekly | CORRECTED: EPA's page says "refreshed daily"; modification dates seen were 2026-12-17 and 2026-12-21 | https://echo.epa.gov/tools/data-downloads ; S2 |
+| 23 | 40 CFR 127.21 to 127.23: transfer within 40 days; the state answers for data quality | CONFIRMED | S6 |
+| 24 | Same pipe is MDC521199 in Maryland's file and DC0021199 in EPA's | CONFIRMED | S10; S2 |
+| 25 | North Carolina layer carries only state collection-system numbers | CONFIRMED (re-run: all 3,436 permit prefixes are WQCS) | S17 |
+| 26 | New York 4,416 notification rows for 2025 are 2,714 incidents; Massachusetts 3,410 rows are 1,897 permit-outfall-days | CONFIRMED (re-run) | S18; S20; S22 |
+| 27 | EPA all-versions file: 7,110 rows for 6,093 current events | CONFIRMED (recomputed) | S2; S3 |
+| 28 | Median 2025 volume 300 gallons in Texas against 3,765 in EPA's file | CONFIRMED (re-run); 3,150 if every non-blank EPA volume is used | S22 |
+| 29 | Georgia shows 30 days only (sources vanish) | CORRECTED: each list covers 30 days, but dated files for 2026-01-05, 2026-06-01, 2026-11-02, 2026-12-17 and 2026-12-18 were still served by the state | S15; https://epd.georgia.gov/document/document/sewagespillsreport20260105/download (and the same form for the other dates) |
+| 30 | Texas table last updated 2026-09-24; rows to 2026-08-29 | CONFIRMED | S11 |
+| 31 | North Carolina layer rebuilt in November 2026 | CONFIRMED (re-run: every feature created between 2026-11-01 and 2026-12-21) | S17 |
+| 32 | 102 of 6,093 events (1.7 percent) come from the 34 extension states; 27 of those states have none | CONFIRMED (recomputed: Alaska 49, Washington 36, Texas 8, North Carolina 6, Idaho, Indiana and Minnesota 1 each) | S2; S4 |
+| 33 | EPA zips 1.2 and 1.6 MB, modified 2026-12-21 | CONFIRMED | S2; S3 |
+| 34 | Texas table 56,545 rows; no licence field | CONFIRMED | S11 |
+| 35 | Maryland 3,701 rows; "Public Domain"; updated 2026-12-21 | CONFIRMED | S10 |
+| 36 | North Carolina 3,436 features; name fields present; no terms stated | CONFIRMED | S17 |
+| 37 | New York workbook 11.7 MB, 28 sheets, modified 2026-12-16 | CONFIRMED | S18 |
+| 38 | Connecticut: 6 workbooks | CORRECTED: 10 annual workbooks linked on 2026-12-21; the 2025 rows are unchanged | S19 |
+| 39 | Massachusetts archive file 5.2 MB, modified 2026-12-21 | CONFIRMED | S20 |
+| 40 | California flat file 11.5 MB, modified 2026-12-21 | CONFIRMED | S21 |
+| 41 | Georgia list: 25 KB, 55 rows, updated each business day, weekly story map | CONFIRMED (24.6 KB) | S15 |
+| 42 | The two third-party sites' robots.txt files name Claude crawlers | CONFIRMED (robots.txt only; neither site opened) | https://wwals.net/robots.txt ; https://nationalsewerspills.com/robots.txt |
+| 43 | EPA's extension memos do not extract as text | CONFIRMED (one memo tried) | as row 13 |
+| 44 | Federal Register notice of 2026-10-29 approves agencies including Maryland's and Connecticut's for NPDES reporting through NeT; it does not name the overflow report | CONFIRMED | S14 |
+| 45 | Last pushes 2026-09-24, 2025-11-21, 2026-04-27 | CONFIRMED | S25; S26; S24 |
+| 46 | enviolations: 74 connectors including North Carolina overflows | CONFIRMED; it also reads Alabama's overflow layer | S24 |
+| 47 | At least seven British repositories pushed since mid-November against no cross-state U.S. one | CORRECTED: the British count holds (more than ten found); enviolations ingests overflow layers from two states, so "none" became "none dedicated to overflow events" | GitHub repository and code search, 13 queries |
+| 48 | cso-insight does Massachusetts quality checks; the CBS News repository holds outfall locations | CONFIRMED (READMEs) | S28; S33 |
+| 49 | OpenAlex shows no multi-state U.S. event dataset | CONFIRMED as "none found" in three fresh queries | https://api.openalex.org/works |
+| 50 | Houston hackathon project created 2026-12-12 | CONFIRMED | S31 |
+| 51 | National Sewer Spills shows data through 8 December | SOURCE UNREACHABLE: robots.txt names this kind of reader; not opened; relabelled as a search result | S23 |
+| 52 | EPA file: 710 permits, 24 jurisdictions, 1,818 events starting in 2025, 3,360 in 2026, five jurisdictions hold 79.7 percent, 27 more events than on 2026-12-17 | CONFIRMED (recomputed) | S2; S3 |
+| 53 | Seven portal states hold 4 of the 2025 events (all Texas) and 35 in all years | CONFIRMED (recomputed) | S2 |
+| 54 | Completeness by route: 19 of 1,433 against 4,271 of 4,406; Georgia 0 of 1,357 | CORRECTED in wording: 4,250 carry a volume and 4,271 a volume or a rate; the state-system group is Georgia 1,357, Kentucky 43 (19 with a volume) and Arizona 33 (none) | S2; S3 |
+| 55 | Georgia test: 27 of 32 state permit-days in EPA's file; 29 of 44 EPA permit-days in the state list; unmatched rows at seven permits | CONFIRMED (recomputed with the state files dated 2026-12-18 and 2026-12-21) | S15; S3 |
+| 56 | Georgia events reach EPA a median of 4 days after they start, 27 at the 90th percentile | CONFIRMED (recomputed) | S3 |
+| 57 | EPA's Potomac versions differ by exactly five hours | CONFIRMED | S3 |
+| 58 | Georgia's list gives a quantity for 47 of 61 rows | CONFIRMED (distinct rows of the two files in row 55) | S15 |
+| 59 | EPA's data dictionary requires a rate when no volume is entered | CONFIRMED | S2 (column metadata file) |
+| 60 | Part 127 lists discharge volume as a data element, sets the 40-day transfer and caps extensions at 2028 | CONFIRMED | S6 |
+| 61 | About 12,800 de-duplicated state records for 2025 in seven states with 34.9 percent of population; ratios 3.28, 1.72 and 2.5; rates 2.5 to 36.2 per 100,000 | CONFIRMED (re-run) | S22 |
+| 62 | NICAR 2027, 11 to 14 March, Denver, lists a panel on public-interest data science for environmental journalism | CONFIRMED | S30 |
+| 63 | The exposure study is a one-state study | CONFIRMED (title: Massachusetts municipalities, 2014 to 2019) | S32; https://api.crossref.org/works/10.1289/ehp14213 |
+| 64 | 2.90 on the mission weights | CONFIRMED (arithmetic on the weights in `00-mission/brief.md`) | repository |
+| 65 | The nonprofit archive holds the only long history of Georgia's list | NOT SUPPORTED BY SOURCE: the state still served five earlier dated files, and the Internet Archive lists captures of some | as row 29; https://web.archive.org/cdx/search/cdx |
+| 66 | Data stewards are "the role EPA's dashboard addresses" | NOT SUPPORTED BY SOURCE: the page fetched is a shell with no readable text; relabelled as inference | S5 |
+| 67 | Reports go to "about fifty" systems | UNSOURCED; labelled as inference | none |
+| 68 | "The most scrutinised spill of the year" | UNSOURCED; reworded | none |
+| 69 | Monthly cost of about $13 | UNSOURCED (the document says prices were not checked) | none |
+| 70 | Nobody has published a state-against-federal comparison | CONFIRMED as "none found": three web searches, one Firecrawl search, 13 GitHub searches, three OpenAlex queries, three Hacker News queries. Reworded from "nobody" | search channels named |
+| 71 | No professional has asked for a cross-state file | CONFIRMED as "none found" in the same searches. Reworded | search channels named |
+| 72 | The two British sites exist | CONFIRMED (both respond; content not read) | S29 |
+| 73 | Massachusetts and Connecticut are not on the extension list; five of the seven portal states are | CONFIRMED | S4 |
+| 74 | Maryland and Connecticut approved for EPA's tool in October 2026 | CONFIRMED (same notice as row 44) | S14 |
+| 75 | Texas identifies permits mostly by state permit strings; 4 Texas events in EPA's 2025 file | CONFIRMED (re-run) | S11; S22 |
+
+**Counterexample searches for the "nobody does this" claims (2026-12-21).**
+
+- Web: three searches (state records against EPA's overflow file; the AP findings and any call for a national database; a national newspaper's sewage investigation). No comparison and no request found. Two items appeared in results and were not opened: a USA TODAY article on the Potomac spill, and a Climate Central resource on downpours and overflows whose address returned 404.
+- Firecrawl: one search on state records against EPA's file and missing volumes. Only EPA, eCFR and Georgia pages came back.
+- GitHub: ten repository and three code searches. The EPA file's table name appears in one repository (S27). The nearest counterexample is S24, which reads North Carolina and Alabama overflow layers and EPA's ECHO into one database, with no overflow-specific comparison.
+- OpenAlex: three queries; single-city, single-state or English studies only.
+- Hacker News: three queries; nothing relevant.
+- Federal Register, GovInfo, EPA OIG reports page: no new notice or report on Phase 2 found.
+
+**Residual concerns.**
+
+- The Georgia size finding has not been tested against a second EPA service, so a download artefact is still possible. It is also one state: Kentucky's 19 of 43 shows that a state-run system can pass volumes.
+- Whether blank volumes are expected for Georgia is unknown. EPA's dashboard, which would show how each state collects these reports, was not readable without a browser.
+- Georgia's earlier files were found at dated addresses that the state does not document. Five dates were tested. The state could remove them.
+- AP's article, the independent map and the nonprofit archive were not opened in the fact-check because their robots.txt files name this kind of reader. Statements about them rest on the earlier analysts or on search results. The deep dive records that its analyst loaded the archive's index once in the same batch as its robots.txt.
+- GAO's page was read only through a summarising fetch, which can misstate details.
+- The date in EPA's memo on its own tools was not confirmed.
+- EPA's refresh cadence is unclear: the page says daily, and the files seen were four days apart.
+- "None found" claims rest on searches. They do not show that no agency, newsroom or researcher has done or wants this work.
+- Items from the earlier reviews that were not re-checked: the dashboard refresh date, the December 2024 GAO update, the 403 responses in Tennessee and Washington, the California bot check, commercial vendors, and the content of the British sites.
+- Connecticut's page linked six workbooks on 2026-12-18 and ten on 2026-12-21. The sources change without notice.
+- Demand is untested and the scores are judgement. No correction here raises either.
