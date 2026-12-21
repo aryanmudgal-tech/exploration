@@ -39,7 +39,7 @@ I listed about 25 pairs that law or practice requires two public bodies to keep.
 | Within 20% | 79 | 49 | 95 | 223 (42%) |
 | Zero in one, not in the other | 88 | 32 | 50 | 170 (32%) |
 
-Of those 170, 101 districts show zero to the state and a positive number to Washington; 69 show the reverse. A large example, left out of the table because five of its schools carry federal missing codes: San Francisco Unified appears as zero, certified, in the state file, and as 69 incidents in the federal file. That shows two documents differ. It does not show which is wrong, or why.
+Of those 170, 101 districts show zero to the state and a positive number in the federal file; 69 show the reverse. A large example, left out of the table because five of its schools carry federal missing codes: San Francisco Unified appears as zero, certified, in the state file, and as 69 incidents in the federal file. That shows two documents differ. It does not show which is wrong, or why.
 
 Check on my reading of the files: I reproduce Disability Rights California's 735 of 993 exactly.
 
@@ -77,22 +77,23 @@ Check on my reading of the files: I reproduce Disability Rights California's 735
 
 **Test (VERIFIED computation, whole files, December 2026).** I took 74,007 FCC registrations marked constructed, over 200 feet, with no dismantling date.
 
-| Nearest FAA obstacle | Towers |
+| Best match in the FAA file | Towers |
 |---|---|
-| Same FAA study number, or within 500 feet | 71,914 (97.2%) |
-| Within 2,000 feet | 1,255 (1.7%) |
-| Within 1 mile | 383 (0.5%) |
-| None within 1 mile | 455 (0.6%) |
+| Same FAA study number | 45,746 (61.8%) |
+| No shared number, but an obstacle within 500 feet | 26,448 (35.7%) |
+| Within 2,000 feet | 1,021 (1.4%) |
+| Within 1 mile | 344 (0.5%) |
+| No shared number and nothing within 1 mile | 448 (0.6%) |
 
-*Correction to the labels:* the script tested the study number first, but no tower was counted as matched on it, so every match above is by position. The study-number join failed and needs repair before any reuse.
+A first run read the wrong FCC column and matched nothing on study number. The table is from the corrected run.
 
-**The records largely agree, which is a useful negative result.** Of the 455, 225 are listed at 300 feet or more and 18 at 500 feet or more; 24 were built in 2026 and may be filing lag; 428 carry an FAA study number. Wrong FCC coordinates and unreported demolition are likely causes and were not tested. No tower has been confirmed as standing. Imagery would be needed for each.
+**The records largely agree, which is a useful negative result.** Of the 448, 221 are listed at 300 feet or more and 18 at 500 feet or more; 24 were built in 2026 and may be filing lag; 403 carry an FAA study number that the FAA file does not contain. Wrong FCC coordinates and unreported demolition are likely causes and were not tested. No tower has been confirmed as standing. Imagery would be needed for each.
 
 **Existing solutions.** The FAA says it uses FCC data as a source (EXCERPT). Commercial obstacle databases exist and were not examined. Two small FCC-register tools appeared in a repository search; neither is described as making this comparison.
 
 **Product and size.** A checked list of a few hundred sites sent to the FAA and FCC for correction. CONTRIBUTION, two to four weeks.
 
-**First users.** FAA obstacle data staff, air-ambulance and agricultural operators. **Headline, only if imagery confirms it:** "Tall towers standing in one federal register are missing from the file pilots use." **Biggest risk:** most of the 455 turn out to be typing errors or demolished towers.
+**First users.** FAA obstacle data staff, air-ambulance and agricultural operators. **Headline, only if imagery confirms it:** "Tall towers standing in one federal register are missing from the file pilots use." **Biggest risk:** most of the 448 turn out to be typing errors or demolished towers.
 
 **Scores.** Impact 3, gap 3, recognition 3, adoption 3, sophistication 3, feasibility 5. **Weighted: 3.10.**
 
