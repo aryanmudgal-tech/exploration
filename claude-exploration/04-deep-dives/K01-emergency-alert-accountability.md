@@ -8,27 +8,29 @@ Date: 2026-12-21. Labels: **[V-me]** VERIFIED today by this analyst (page opened
 >
 > **Verdict.** Not worth building as the developer's side project: what stands is a data note of about 40 to 60 hours whose main tables already sit in this repository's validation folder and whose headline a few lines of code on an existing free corpus reproduce; release it only as a small contribution to that corpus, and only if the 48-hour test in section 17 passes.
 >
+> **Size.** About 40 to 60 hours over four to five weeks, then two to three hours a quarter. Not months of evenings, and not a main project.
+>
 > **Scores.** Impact 3, gap 2, recognition 3, adoption 3, sophistication 2, feasibility 5 (2.75 on the mission weights).
 >
-> **Checked today.** Nothing official changed since 2026-12-18: FEMA's list is still dated 7 December with no usage column; both bills are where they were in September 2025; the newest filing in the FCC docket concerns shark attacks; an FCC notice published today extends carrier logging only. WarnText shipped version 0.2.4 today, still without an authority table. Separately written code re-derived the replication's counts (909 and 985 exactly; 1,040 against 1,058 under my own test-wording rule). **New today:** the regional atlas published on 2026-12-11 states that it already holds a full national pull and classifies state relays, so a national version from that source is a small step.
+> **Checked today.** Nothing official changed since 2026-12-18: FEMA's list is still dated 7 December with no usage column; both bills are where they were in September 2025; the newest filing in the FCC docket is still the ruling of 15 December on shark attacks; an FCC notice published today extends carrier logging only. WarnText shipped version 0.2.4 today, still without an authority table. Separately written code re-derived the replication's counts (909 and 985 exactly; 1,040 against 1,058 under my own test-wording rule). **New today:** the regional atlas published on 2026-12-11 states that it already holds a full national pull and classifies state relays, so a national version from that source is a small step.
 
 ## 1. The problem
 
 FEMA publishes which agencies are authorized to send alerts through its national gateway (IPAWS), and separately every message sent through it. Nobody publishes the join: how many authorized agencies have actually used the system, and how recently. The last national figure is GAO's: by 1 October 2019, 236 of 1,372 state, territorial and local authorities (17.2%) had sent a Wireless Emergency Alert [S5, V-R]. The Congressional Research Service primer, updated 2026-01-15, still relies on GAO's 2020 report for coverage figures [S6, V-me].
 
-**Example.** On 2024-10-14 CBS News reported, from "available FEMA data", that of 43 counties with deaths in Hurricane Helene, 29 sent no alert through IPAWS, and that some of those were certified to do so [S11, V-me]. Each newsroom that asks this question rebuilds the answer for one event or one state: NBC 5 Dallas (2025-09-03) reported that about 120 of Texas's 254 counties had no county or city agency authorized, and did not analyse use [S10, V-me].
+**Example.** On 2024-10-14 CBS News reported, from its analysis of FEMA data, that of 43 counties with deaths in Hurricane Helene, 29 sent no alert through IPAWS, and that some counties certified to use the system sent none [S11, V-me]. Each newsroom that asks this question rebuilds the answer for one event or one state: NBC 5 Dallas (2025-09-03) reported that about 120 of Texas's 254 counties had no county or city agency authorized, and did not analyse use [S10, V-me].
 
-**The limit in the same breath.** The California State Auditor (2026-12-01) used IPAWS data to report that three Palisades evacuation areas received no phone alert for evacuation orders; the county's published response disputes conclusions that "rely principally" on phone alerts while leaving out other methods [S7, V-me]. Any usage count inherits that objection.
+**The limit in the same breath.** The California State Auditor (2026-12-01) used IPAWS data to report that three Palisades evacuation areas received no phone alert for evacuation orders; the county's response, printed in the same report, disputes conclusions that rest mainly on phone alerts and leave out its other warning methods [S7, V-me]. Any usage count inherits that objection.
 
 ## 2. Evidence
 
 - **GAO-20-294** (February 2020): the 17.2% figure; recommendation to the FCC on goals and measures listed "Open" in an Internet Archive capture of 2026-09-26 [S5; V-R, V-1]. gao.gov answered HTTP 403 today, so the status could not be re-read [V-me].
 - **CRS R48363, version 7** (2026-01-15): "It is unclear, given the available data, how many alerting authorities are trained in writing effective alerts and how many undergo regular training or exercises" [S6, V-me]. This is a footnote about training, not a request for usage counts.
 - **California State Auditor 2025-114** (2026-12-01): its alert recommendation asks the state emergency office to set, by June 2027, standards for verifying that phone alerts were sent. It does not ask for usage reporting [S7, V-me].
-- **ProPublica** (2025-08-28): at least 15 major disasters since 2016 with missing or late IPAWS alerts; the annual recertification Congress required in 2019 "remains in the works"; no dataset published [S8, V-me summary].
-- **NBC News** (2025-07): no Kerr County IPAWS alert as the flood began [S9, V-1]. Re-run today: 39 archive records for 2025-07-04 05:00 to 16:00 UTC, every one naming Kerr County sent by the National Weather Service, the first at 06:14 UTC [S1, V-me].
+- **ProPublica** (2025-08-28): at least 15 major disasters since 2016 with missing or late IPAWS alerts; the annual recertification Congress required in 2019 had not started; no dataset published [S8, V-me summary].
+- **NBC News** (2025-07): FEMA records showed no Kerr County IPAWS alert as the flood began [S9, V-1]; the archive cannot show messages on local opt-in systems. Re-run today: 39 archive records for 2025-07-04 05:00 to 16:00 UTC, every one naming Kerr County sent by the National Weather Service, the first at 06:14 UTC [S1, V-me].
 - **Congress:** H.R. 5154 (REACT Act, would require a FEMA report per authority): last action 2025-09-05, referred to subcommittee. H.R. 4669 (would require a GAO study): last action 2025-09-03, ordered reported [S19, V-me].
-- **FCC:** the July 2026 proposal contains no originator performance reporting [S20, V-1]. Today's notice extends carrier logging; logs go to the FCC, FEMA and emergency agencies, not the public; comments close 2027-02-19 [S20, V-me].
+- **FCC:** the July 2026 proposal contains no originator performance reporting [S20, V-1]. Today's notice extends carrier logging; logs go to the FCC, FEMA and emergency agencies, not the public; comments close 2027-02-19. The docket's newest filing is still the bureau's ruling of 2026-12-15 that shark attacks qualify for phone alerts [S20, V-me].
 - **Against:** in three rounds of searching, no testimony, letter, audit recommendation or issue asks for this table [V-1, V-2; none found today, V-me].
 
 ## 3. Existing workflow
@@ -50,7 +52,7 @@ The join is not the bottleneck: a group-by on WarnText returns the count [V-R]. 
 - **Relays.** For 225 of 770 county-level IDs with no real alert (29.2%), another sender's targeted, non-missing-person alert covered the county: 11 of 11 in Oklahoma, 1 of 60 in Iowa [V-R].
 - **Tests under live codes.** 73 IDs have only test-worded alerts under real event codes; the count moves from 984 to 1,070 with the rule [V-R], and to 1,040 under a wording list I wrote separately [V-me].
 - **Time window.** "Ever" gives 47.4%; "last 24 months" gives 64.2% [V-R].
-- **No history.** FEMA's list is one HTML page; cohorts must be rebuilt from Internet Archive captures (40 calendar months captured since 2021) [S24, V-me].
+- **No history.** FEMA's list is one HTML page; cohorts must be rebuilt from Internet Archive captures (40 calendar months captured since 2021) [S23, V-me].
 - **Practice is invisible.** FEMA sends monthly proficiency messages to a separate environment [S18, V-R].
 
 That this is a small manual resolution problem is why the residue is a data note and not software.
@@ -85,10 +87,10 @@ All [INF]; none has asked.
 |---|---|---|---|
 | IPAWS Archived Alerts [S1, S2] | 4,889,103 records (metadata, 21:07 UTC today); 84,880 not from the weather service; JSON API; next-day; no deprecation flag | "Solely for statistical research or as a reporting record"; required disclaimer; FEMA "may rescind your use" [S4, V-me]. 100 requests per 5 minutes, 2 concurrent; unwindowed counts return 503 [V-R] | Counts 84,880, 15,993 (2025), 505,278 (2022) re-run [V-me]; full pull about 370 MB transferred, 17 MB stored [V-R] |
 | FEMA authority list [S3] | HTML, 2,230 rows, five columns (ID, name, state, region, type); "Last updated December 7, 2026" | No history; parent pages answered 404 to a plain request | Parsed today with my own parser [V-me] |
-| Earlier list copies [S24] | 1,631 IDs (Jan 2022) to 2,177 (Sep 2026) | Captures may be incomplete | Five parsed [V-R]; capture index [V-me] |
+| Earlier list copies [S23] | 1,631 IDs (Jan 2022) to 2,177 (Sep 2026) | Captures may be incomplete | Five parsed [V-R]; capture index [V-me] |
 | WarnText 0.2.4 [S12] | 35,255 alert rows, 49,615 test rows; CSV and Parquet; weekly | Data under OpenFEMA terms, code Apache-2.0 | Card, manifest, file list [V-me]; overlap [V-R] |
 | GAO-20-294 [S5] | PDF | gao.gov 403; archive copy | [V-R] |
-| National Risk Index 1.20; Census gazetteer [S22, S23] | 25 MB zip; 142 KB | Public | [V-R] |
+| National Risk Index 1.20; Census gazetteer [S21, S22] | 25 MB zip; 142 KB | Public | [V-R] |
 | Iowa Environmental Mesonet [S16] | JSON | Two requests timed out today (40 s, 75 s); it answered on 2026-12-18 [V-2] | Not needed for this version |
 
 Not public: messages on opt-in vendor systems, carrier logs, practice messages, FEMA's portal.
@@ -101,15 +103,15 @@ Not public: messages on opt-in vendor systems, carrier logs, practice messages, 
 | GAO (2020) [S5] | The 2019 usage figure | Any update |
 | FEMA recertification (required 2019) | Not launched per ProPublica 2025 [S8]; no launch found since [V-1, V-me] | Public reporting |
 | H.R. 5154; H.R. 4669 [S19] | Would mandate a per-authority report; a GAO study | Not enacted [V-me] |
-| State maps (Colorado; a 9News county map) | State status | Colorado's page answered 403 today [S32, V-me]; 9News [SRO, V-2] |
-| **Commercial.** Alerting vendors; The Warn Room [S33] | Own customers' logs; paid evaluations | No cross-agency public figures [V-1] |
+| State maps (Colorado; a 9News county map) | State status | Colorado's page answered 403 today [S28, V-me]; 9News [SRO, V-2] |
+| **Commercial.** Alerting vendors; The Warn Room [S29] | Own customers' logs; paid evaluations | No cross-agency public figures [V-1] |
 | **Academic.** WarnText [S12] | Every non-weather message with ID, authority name and type, channel, language, counties | No authority table or zero rows as of today's build; 1,208 downloads, 0 likes, 0 stars [V-me] |
 | OK FireWarn [S14] | Oklahoma wildfire alerts; README says local alerts are relayed through state agencies | One state [V-me] |
-| Registered content audit [S27]; Albany group [S28] | Message content | Usage [V-1] |
-| **Independent.** NoVA Emergency Alert Atlas [S13] | Nine jurisdictions: senders, channels, languages, which agencies "originated only tests"; method note describes a full national pull of 84,608 messages and state-relay handling | National table; 5 views and 4 downloads today [V-me] |
+| Registered content audit [S26]; Albany group [S27] | Message content | Usage [V-1] |
+| **Independent.** NoVA Emergency Alert Atlas [S13] | Nine jurisdictions: senders, channels, languages, which local agencies sent only tests; method note describes a full national pull of 84,608 messages and state-relay handling | National table; 5 views and 4 downloads today [V-me] |
 | Phone Alert Atlas [S15] | National map of phone alerts since January 2025 | Per-authority use; single pull [V-2; live V-me] |
 | Viewers and pullers (426 code hits for the dataset name) | Display | Analysis [V-1]; no new entrant in today's searches [V-me] |
-| **Newsrooms, nonprofits.** NBC, CBS, ProPublica; an accessibility audit [S26] | One event, state or theme | Reusable national table [V-me, V-2] |
+| **Newsrooms, nonprofits.** NBC, CBS, ProPublica; an accessibility audit [S25] | One event, state or theme | Reusable national table [V-me, V-2] |
 | **Non-U.S.** France, Spain, Netherlands | Official bodies publish activations or reach themselves | No independent atlas found [SRO, V-1, V-2] |
 
 ## 9. Differentiation
@@ -130,7 +132,7 @@ What would stop them next month: nothing. WarnText could add the table in a day 
 - *Cohorts.* Report "first seen by" dates, since captures are irregular.
 - *Wording and privacy.* Drop sender addresses; no text of alerts about people.
 
-**Validation.** Yearly record counts equal the server's for all 15 years [V-R]. Agreement with WarnText on all 1,244 IDs under the event-code rule [V-R]. GAO's window reproduced within 4% [V-R]. Separately written recount today: 909 with no record and 985 with no non-test-coded alert, both exact; 1,040 (46.6%) with no real alert and 1,105 of 2,184 (50.6%) with a non-missing-person phone alert under my own wording rules, against 1,058 and 1,076 [V-me]. Still missing: the hand audit.
+**Validation.** Yearly record counts equal the server's for all 15 years [V-R]. Agreement with WarnText on all 1,244 IDs under the event-code rule [V-R]. GAO's window reproduced within 5% (246 against 236) [V-R]. Separately written recount today: 909 with no record and 985 with no non-test-coded alert, both exact; 1,040 (46.6%) with no real alert and 1,105 of 2,184 (50.6%) with a non-missing-person phone alert under my own wording rules, against 1,058 and 1,076 [V-me]. Still missing: the hand audit.
 
 **Timeline at 10 to 15 hours a week.** The counting is done. Week 1: the 48-hour test. Week 2: full-text re-pull, relay register for ten states, county coverage table. Week 3: per-ID table, methods note, privacy pass. Week 4: upstream offer, two outside readers, release. Week 5: buffer. Then two to three hours a quarter.
 
@@ -141,7 +143,7 @@ What would stop them next month: nothing. WarnText could add the table in a day 
 Plan only; nobody has been contacted.
 
 1. **WarnText's maintainer:** an issue proposing an `authorities` table with tests and the methods note. The corpus already carries every input, and a table inside it would outlive this project.
-2. **NBC 5 Investigates data reporter:** the Texas cut (180 listed IDs, 92 with no real alert under their own ID [V-R]) with the covered share and the script. Their series stopped at authorization, and the Texas session convenes 2027-01-12 [S25, V-me].
+2. **NBC 5 Investigates data reporter:** the Texas cut (180 listed IDs, 92 with no real alert under their own ID [V-R]) with the covered share and the script. Their series stopped at authorization, and the Texas session convenes 2027-01-12 [S24, V-me].
 3. **ProPublica's reporters on the 2025 story:** the cohort table and GAO comparison, as a denominator.
 4. **The CRS analyst for R48363:** the DOI and two neutral paragraphs; version 7 still cites 2020 figures.
 5. **One state alert-and-warning coordinator** (California, given the auditor's June 2027 deadline [S7]): the state table, with a request to correct relay handling.
@@ -253,13 +255,13 @@ This is a context statistic that leans towards good news. The alarming version d
 - S18 https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/ipaws-technical-support-services-facility/monthly-proficiency-demonstration-scenarios
 - S19 https://api.congress.gov/v3/bill/119/hr/5154 and https://api.congress.gov/v3/bill/119/hr/4669
 - S20 https://www.federalregister.gov/documents/2026/07/31/2026-15600/ ; https://www.federalregister.gov/documents/2026/12/21/2026-25867/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated ; https://docs.fcc.gov/public/attachments/DA-26-1341A1.pdf
-- S22 https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Counties.zip
-- S23 https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip
-- S24 https://web.archive.org/web/20220119113052/https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/alerting-authorities/agencies-organizations (and later captures)
-- S25 https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
-- S26 https://github.com/ideafe/three-senses/tree/main/research/ipaws-archive-audit-2026
-- S27 https://doi.org/10.17605/osf.io/h5472
-- S28 https://doi.org/10.1111/1468-5973.12518
-- S32 https://dhsem.colorado.gov/emergency-management/ipaws/ipaws-alerting-authority-process
-- S33 https://www.thewarnroom.com/
+- S21 https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Counties.zip
+- S22 https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip
+- S23 https://web.archive.org/web/20220119113052/https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/alerting-authorities/agencies-organizations (and later captures)
+- S24 https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
+- S25 https://github.com/ideafe/three-senses/tree/main/research/ipaws-archive-audit-2026
+- S26 https://doi.org/10.17605/osf.io/h5472
+- S27 https://doi.org/10.1111/1468-5973.12518
+- S28 https://dhsem.colorado.gov/emergency-management/ipaws/ipaws-alerting-authority-process
+- S29 https://www.thewarnroom.com/
 - Replication tables and scripts: `../05-validation/K01-emergency-alert-accountability/`. Today's recount scripts are kept outside the repository.
