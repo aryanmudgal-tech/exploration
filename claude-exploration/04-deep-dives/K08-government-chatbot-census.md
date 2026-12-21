@@ -48,25 +48,25 @@ Governments put chat assistants on their websites. No public list was found of w
 
 Texas is the one state found in these reviews with a standard notice form that applies to both state agencies and local governments; other states' duties were not surveyed [V-2 lists this as not checked]. Since 2025-09-01, Government Code 2054.711 has required each state agency and local government "deploying or using an artificial intelligence system that is public-facing" (or one that is a controlling factor in a consequential decision) to "include a standardized notice on all related applications, Internet websites, and public computer systems", on a form developed by the Department of Information Resources (DIR) [S1, V-T, FC]. DIR's form, "AI System Facts", was last updated 2026-04-23 [S4, V-T, FC]; another agency's notice page says DIR published the template on that date [S6, FC], so notices on the form have existed for about eight months, not since September 2025. DIR's page says: "Standardized notices do not need to be submitted to DIR for review" [S3, V-T, FC]. The notices are therefore scattered across individual websites, and no public list of them was found.
 
-**Dated example (V-T, computed 2026-12-21; recomputed by FC from the author's saved result files).** The author re-requested, once each, the 38 Texas government home pages on which a static pass on 2026-12-18 had seen web-chat vendor code or an AI-notice link. 36 returned HTML and 2 refused the robots.txt request. 35 embedded web-chat vendor code (30 distinct hosts, or 31 if www and non-www names are counted separately; the earlier figure of 32 counted a page with no vendor code; 29 pages from vendors that market an AI chatbot). 2 of the 35 had a home-page link labelled "AI Notice". One of those two notices describes a search-summary feature and does not mention a chat assistant [S6, FC], so 1 of the 35 pages was seen linking a notice that describes its chat assistant. For 3 more pages (three registered domains that resolve to one state-agency host) the site map listed an "AI System Facts" page that the static home page did not link; that page exists and describes the agency's chatbot [S6, FC]. For the 25 city and county pages, neither check found a notice; a site map was readable for only 9 of them. This is not a finding that any government lacks a notice: one can sit inside the chat window, on another page or in a PDF, under a different link label, or in a footer added by script, and whether a widget is an "AI system" under the statute cannot be decided from outside.
+**Dated example (V-T, computed 2026-12-21; recomputed by FC from the author's saved result files).** The author re-requested, once each, the 38 Texas government home pages on which a static pass on 2026-12-18 had seen web-chat vendor code or an AI-notice link. 36 returned HTML and 2 refused the robots.txt request. 35 embedded web-chat vendor code (30 distinct hosts, or 31 if www and non-www names are counted separately; the earlier figure of 32 matches the count across all 36 returned pages, one of which has no vendor code; 29 pages from vendors that market an AI chatbot). 2 of the 35 had a home-page link labelled "AI Notice". One of those two notices describes a search-summary feature and does not mention a chat assistant [S6, FC], so 1 of the 35 pages was seen linking a notice that describes its chat assistant. For 3 more pages (three registered domains that resolve to one state-agency host) the site map listed an "AI System Facts" page that the static home page did not link; that page exists and describes the agency's chatbot [S6, FC]. For the 25 city and county pages, neither check found a notice; a site map was readable for only 9 of them. This is not a finding that any government lacks a notice: one can sit inside the chat window, on another page or in a PDF, under a different link label, or in a footer added by script, and whether a widget is an "AI system" under the statute cannot be decided from outside.
 
 ## 2. Evidence
 
-- **Texas Legislature.** SB 1964 was signed 2025-06-20 and took effect 2025-09-01 [S1 history, V-T]. HB 149 (Business and Commerce Code 552.051, effective 2026-01-01) requires a governmental agency to disclose AI interaction "before or at the time of interaction", even if obvious; a hyperlink is allowed [S2, V-T].
-- **Texas DIR.** Published the form and a completed example for its own chatbot; says notices need not be submitted to it [S3, S5, V-T].
-- **Pending Texas bills, filed 2026-11-09.** HB 585 would require each state agency to publish an "Artificial Intelligence Impact Statement" linked from its home page [S8, V-T]. HB 605 would create a department to "monitor and assess state agency compliance" and keep a public registry of state-agency AI systems, stating the registry "does not replace" the 2054.711 notice [S9, V-T]. Both would take effect 2027-09-01 if enacted and cover state agencies only. The session opens 2027-01-12 [S10, V-T].
-- **Inspector general.** A Treasury Inspector General for Tax Administration audit, as summarized on 2026-06-24, found the IRS had set no performance measures for chat applications used by millions of taxpayers [S21, V-T for the summary; the audit itself was not opened].
-- **Researchers.** Stanford RegLab found unemployment-insurance chatbots in 25 states by targeted web searches and wrote that "Nearly every chatbot identified itself" as a bot [S18, V-R, V-2]. Its November 2026 brief recommends independent evaluation and announces no census [S18, V-R].
-- **Practitioners and journalists.** A Route Fifty commentator tested three city bots and could not reach others [S19, V-1]. Reporting republished by Governing found chatbots at seven New York county social-services departments that were absent from the state AI inventory [S20, V-S]. Industry Insider Texas covered DIR's own notice as a preview of disclosure expectations [S7, V-T].
-- **Non-U.S.** Codint checked all 342 Dutch municipalities on 2026-12-04: 37 had a chatbot; 35 of 37 said so on the first screen, 8 named AI, 10 showed a route to a person [S17, V-R]. The page was re-stamped "updated 21 December 2026"; the findings are unchanged [V-T].
+- **Texas Legislature.** SB 1964 was signed 2025-06-20 and took effect 2025-09-01 [S1 history, V-T, FC]. HB 149 (Business and Commerce Code 552.051, effective 2026-01-01) requires a governmental agency to disclose AI interaction "before or at the time of interaction", even if obvious; a hyperlink is allowed [S2, V-T, FC].
+- **Texas DIR.** Published the form and a completed example for its own chatbot; says notices need not be submitted to it [S3, S5, V-T, FC].
+- **Pending Texas bills, filed 2026-11-09.** HB 585 would require each state agency to publish an "Artificial Intelligence Impact Statement" linked from its home page [S8, V-T]. HB 605 would create a department to "monitor and assess state agency compliance" and keep a public registry of state-agency AI systems, stating the registry "does not replace" the 2054.711 notice [S9, V-T, FC]. Both would take effect 2027-09-01 if enacted and cover state agencies only; their transition sections set later first deadlines (initial impact statements by 2028-09-01 under HB 585, the initial registry by 2029-03-01 under HB 605) [S8, S9, FC]. The session opens 2027-01-12 [S10, V-T, FC].
+- **Inspector general.** A Treasury Inspector General for Tax Administration audit, as summarized on 2026-06-24, found the IRS had set no performance measures for its chat applications; the same summary reports an IRS official saying the chat programme serves millions of taxpayers a year [S21, V-T and FC for the summary; the audit itself was not opened].
+- **Researchers.** Stanford RegLab found unemployment-insurance chatbots in 25 states by targeted web searches and wrote that "Nearly every chatbot identified itself" as a chatbot or virtual agent, without giving a count [S18, V-R, V-2, FC]. Its November 2026 brief recommends independent evaluation and announces no census [S18, V-R, FC].
+- **Practitioners and journalists.** A Route Fifty commentator tested three city bots and could not reach three others [S19, V-1, FC]. Reporting republished by Governing said chatbots used by "at least seven" New York county social-services departments were absent from the state AI inventory [S20, V-S, FC]. Industry Insider Texas covered DIR's own notice as a preview, for technology vendors, of the information government customers may seek [S7, V-T, FC].
+- **Non-U.S.** Codint checked all 342 Dutch municipalities on 2026-12-04: 37 had a chatbot; 35 of 37 said so on the first screen, 8 named AI, 10 showed a route to a person [S17, V-R, FC]. The page was re-stamped "updated 21 December 2026"; the findings are unchanged [V-T, FC].
 
-Nobody was found asking for a census or an index of notices [V-2; my searches today, V-T].
+Nobody was found asking for a census or an index of notices [V-2; the author's searches, V-T; three further web searches by FC]. Absence in a few searches is weak evidence: requests made in meetings, email or records requests would not appear.
 
 ## 3. Existing workflow
 
-1. A government buys a chat product and embeds the vendor's script. In Texas it should also complete the DIR form and post it; nothing is filed centrally [S3, V-T].
-2. DIR collects an inventory of each state agency's AI systems [S1, V-T]. No AI dataset appears on the Texas open data portal [S27, V-T: zero results].
-3. The Attorney General runs a complaint page; enforcement starts from reports and complaints [S1, S11, V-T].
+1. A government buys a chat product and embeds the vendor's script. In Texas, if the product is an AI system under the statute, it should also complete the DIR form and post it; notices are not submitted to DIR [S3, V-T, FC]. (Separately, local governments must review heightened-scrutiny systems and give that review to DIR on request [S1, FC]; this does not cover ordinary chat assistants.)
+2. DIR collects an inventory of each state agency's AI systems [S1, V-T, FC]. A catalogue search for "artificial intelligence" on the Texas open data portal returned zero datasets [S27, V-T, FC; a control query on the same portal returned results].
+3. The Attorney General runs a complaint page; under 2054.709 the Attorney General reviews reports and complaints and decides whether to act [S1, S11, V-T, FC].
 4. Researchers build a list by hand for one program or region, use it once and move on [S18, V-R].
 5. Reporters work from launch announcements; associations and vendors rely on surveys of officials [V-2].
 
@@ -76,8 +76,8 @@ The slow step is establishing, site by site, what a chat element is and where it
 
 - A plain page fetch finds vendor code but not meaning. In the replication's national sample, 13 of 20 hits were a text-message prompt, not a chatbot; none of the 20 showed first-screen wording in HTML [S28, V-R].
 - A plain fetch misses widgets loaded by scripts: it saw 20 of 27 widgets that GSA's rendered scan saw (74%, interval 55 to 87%) [S28, V-R].
-- A notice has no fixed location. Today's check found notices linked from a footer [S5, S6, V-T], listed only in a site map [V-T], and, per a search excerpt for one state agency, shown inside the chat window and absent from the static HTML [search result, V-T].
-- Access is uneven. In the Texas pass of 2026-12-18, 45 of 699 domains (6.4%) refused or excluded a polite client and 83 did not respond [V-T, recomputed]. Two pages that answered on 2026-12-18 refused today [V-T]. A default client fared worse: 23% of 219 Texas domains returned 403 [V-2].
+- A notice has no fixed location. Today's check found notices linked from a footer [S5, S6, V-T, FC], listed in a site map but not linked from the static home page (one state agency; the notice page was opened) [S6, V-T, FC], and, per a search-engine excerpt for one state agency, referred to inside the chat window [search excerpt only, seen by the author and by FC; the chat window was not opened, so this is not verified].
+- Access is uneven. In the Texas pass of 2026-12-18, 45 of 699 domains (6.4%) refused or excluded a polite client, 83 did not respond and 27 returned other errors [V-T, recomputed; FC recount from the saved results file]. Two pages that answered on 2026-12-18 refused today [V-T, FC recount]. A default client fared worse: 23% of 219 Texas domains returned 403 [V-2].
 
 ## 5. Proposed product
 
@@ -95,66 +95,67 @@ A methods note gives the notice search procedure and hand-checked error rates. A
 
 ## 6. Target users
 
-- **DIR artificial intelligence and innovation staff.** They wrote the form and run the outreach programme SB 1964 requires [S1, V-T]. Use: see uptake, target outreach.
-- **Public Sector Artificial Intelligence Systems Advisory Board** (created by 2054.705 to "obtain and disseminate information" on government AI) [S1, V-T]. Use: a view of what is deployed. Whether the board has been seated was not checked.
+- **DIR artificial intelligence and innovation staff.** DIR developed the form, and SB 1964 assigns it an educational outreach programme (2054.704) [S1, S3, V-T, FC]. Use: see uptake, target outreach. INF; their interest was not verified.
+- **Public Sector Artificial Intelligence Systems Advisory Board** (created by 2054.705 to assist state agencies, including to "obtain and disseminate information" on AI systems) [S1, V-T, FC]. Use: a view of what is deployed. INF. Whether the board has been seated was not checked.
 - **Legislative staff working on HB 585 and HB 605** [S8, S9, V-T]. Use: evidence on how the existing notice duty is working. INF.
 - **Texas technology and statehouse reporters**, starting with the trade outlet that covered DIR's notice [S7, V-T]. Use: a session-timed story.
 - **Texas Municipal League and Texas Association of Counties staff; city and county IT directors.** Use: peer examples of completed notices. INF; their interest was not verified.
-- **Researchers** at Stanford RegLab and the UC Irvine-led city-chatbot project. Use: a dated sampling frame with error rates [V-2]. The UC Irvine page still returns 403 [S26, V-T].
+- **Researchers** at Stanford RegLab and the UC Irvine-led city-chatbot project. Use: a dated sampling frame with error rates [V-2]. The UC Irvine page still returns 403 [S26, V-T, FC]; its content is known here only from an aggregator copy [V-R].
 
 ## 7. Available data
 
 | Dataset | Size, format, freshness | Terms and limits | Verified |
 |---|---|---|---|
-| CISA .gov registry [S12] | 17,294 rows today (17,277 on 12-18); CSV; daily | CC0 per V-1. Domains, not governments | V-T: Texas has 780 domains of all types, of which 506 city, 154 county, 39 state (699) |
+| CISA .gov registry [S12] | 17,294 rows today (17,277 on 12-18); CSV; daily | CC0-1.0 per the repository licence field [V-1, FC]. Domains, not governments | V-T, FC: Texas has 780 domains of all types, of which 506 city, 154 county, 39 state (699) |
 | Texas State Library agency list [S16] | Web page; 138 agency sites extracted by an earlier run | Public page | V-T: page live; extraction not re-done |
-| Census 2022 Government Units Listing [S15] | 11.5 MB zip, XLSX; 2022 | Public; web addresses are four years old | V-T: Texas has 254 counties and 1,223 municipalities; a web address is listed for 167 and 710 |
-| DIR form and example notices [S4, S5, S6] | Web pages, PDF, DOCX | Public | V-T |
-| Texas home pages | 699 domains requested 2026-12-18 by an earlier, interrupted run using the replication's polite fetcher; 544 returned HTML | robots.txt obeyed; refusals recorded | V-T: detection re-run on the saved pages; 38 pages re-requested today |
-| GSA Site Scanning [S13] | 42.5 MB CSV; daily; 29,760 rows | Federal sites only; by-product, not needed for Texas | V-R; file refreshed 2026-12-21 [V-T] |
+| Census 2022 Government Units Listing [S15] | 11.5 MB zip, XLSX; 2022 | Public; web addresses are four years old | V-T, FC: Texas has 254 counties and 1,223 active municipalities; a web address is listed for 167 and 710 |
+| DIR form and example notices [S4, S5, S6] | Web pages, PDF, DOCX | Public. The first request for the form page was answered 429; a single retry after a pause succeeded | V-T, FC |
+| Texas home pages | 699 domains requested 2026-12-18 by an earlier, interrupted run using the replication's polite fetcher; 544 returned HTML | robots.txt obeyed; refusals recorded | V-T: detection re-run on the saved pages; 38 pages re-requested today. FC recounted the saved result files and did not re-request the pages |
+| GSA Site Scanning [S13] | 42.5 MB CSV; daily; 29,760 rows on 12-18, 29,762 today | Federal sites only; by-product, not needed for Texas | V-R; file refreshed 2026-12-21 [V-T, FC] |
 
-**Texas static pass (V-T, recomputed from the 2026-12-18 pages).** Of 544 home pages, 31 embed web-chat vendor code (5.7%, interval 4.0 to 8.0%), on 27 distinct hosts; 26 from vendors that market an AI chatbot; 26 carry a text-message prompt; 36 mention chat wording with no known vendor signature. Of 114 state-agency home pages, 7 embed web-chat vendor code. These are lower bounds on vendor code, not counts of chatbots.
+**Texas static pass (V-T, recomputed from the 2026-12-18 pages).** Of 544 home pages, 31 embed web-chat vendor code (5.7%, interval 4.0 to 8.0%), on 27 distinct hosts (28 if www and non-www names are counted separately); 26 from vendors that market an AI chatbot; 26 carry a text-message prompt; 36 mention chat wording with no known vendor signature. Of 114 state-agency home pages, 7 embed web-chat vendor code. These are lower bounds on vendor code, not counts of chatbots. FC recomputed these figures from the saved result files and they match.
 
-**Coverage limit (INF from V-T).** The .gov registry can cover at most 41% of Texas municipalities and 61% of counties by count. The Census listing extends the frame; its addresses are stale.
+**Coverage limit (INF from V-T, FC).** The .gov registry can cover at most 41% of Texas municipalities and 61% of counties by count (506 of 1,223 and 154 of 254; fewer in practice, because some governments hold several domains). The Census listing extends the frame; its addresses are stale.
 
 ## 8. Competitive analysis
 
 | Actor | Covers | Leaves open |
 |---|---|---|
-| Texas DIR [S3, V-T] | Form, example, rules | Notices need not be submitted; no list found |
+| Texas DIR [S3, V-T, FC] | Form, example, rules | Notices need not be submitted; no public list found |
 | Texas Attorney General [S11, V-T] | Complaint page | No proactive survey found |
-| HB 605, HB 585 [S8, S9, V-T] | Proposed registry and home-page statement | Not enacted; state agencies only; September 2027 at the earliest |
-| Risk Meridian [S25, V-T] | Paid compliance tool with a notice generator | Internal tool; no public index |
+| HB 605, HB 585 [S8, S9, V-T, FC] | Proposed registry and home-page statement | Not enacted (both "Filed", 2026-11-09); state agencies only; effective September 2027 at the earliest, with first statements due 2028-09-01 and the first registry 2029-03-01 |
+| Risk Meridian [S25, V-T, FC] | Paid compliance tool with a notice generator | Internal tool; no public index seen on the page (INF) |
+| A municipal compliance product described in a public repository [S29, FC] | Per its README: a governance platform for municipalities with an "external scanner" that finds AI on a city's public website and produces evidence under HB 149; documentation dated July 2026, last push 2026-08-26, no stars | A per-customer tool, not a public list; whether it is in use was not checked. It shows the scanning half is already built by someone close to the users |
 | GSA Site Scanning [S13, V-R] | Third-party services on federal home pages | No chat label; no state or local sites. The federal slice is a short script, not a project |
 | HTTP Archive [S24, V-R] | Generic chat-vendor detection | No first screen; misses government vendors |
-| Stanford RegLab [S18, V-R] | 25-state manual audit of one programme | No list; no notices. Publications page shows no census [V-T] |
+| Stanford RegLab [S18, V-R, FC] | 25-state manual audit of one programme | No list; no notices. Publications page (https://reglab.stanford.edu/publications/) shows no census [V-T, FC] |
 | UC Irvine-led project [S26, V-R via an aggregator copy] | Evaluation protocols for city chatbots | Not a census |
 | Codint [S17, V-R] | The same method, Netherlands, one day | U.S.; one-off; a vendor's research note |
 | German data paper (Krüger); Spanish vendor list [V-2, search results only] | Foreign mappings | U.S. |
 | StateScoop 2024 snapshot; Route Fifty test [V-1] | Descriptive one-offs | Not systematic |
 | Granicus, CivicPulse, NACo surveys [V-2, search results only] | Self-reported adoption | No site-level facts |
-| Open source [V-1, V-2, V-T] | Nothing: 34 GitHub searches across three reviews; a code search for "AI System Facts" returned 0 today | |
+| Open source [V-1, V-2, V-T, FC] | No public census, notice list or first-screen dataset found in 34 GitHub searches across three reviews plus 13 by FC. Corrections: a code search for the exact phrase "AI System Facts" returns 26 files, none seen to concern Texas notices (0 when "texas" or "2054.711" is added); and one adjacent repository exists [S29, row above] | A small Swiss list of government LLM chatbots also exists (https://github.com/liip/SwissGovernmentChatbots, FC); nothing equivalent for the U.S. was found |
 
-Changes since 2026-12-18 (V-T): none that matter. No new U.S. census, audit or notice list was found (four web searches, two Firecrawl searches, four GitHub searches, Hacker News); both Texas bills still show "Filed".
+Changes since 2026-12-18 (V-T): no new U.S. census, audit or notice list was found (four web searches, two Firecrawl searches, four GitHub searches, Hacker News); both Texas bills still show "Filed" [FC]. The fact-check added three web searches, one Firecrawl search, 13 GitHub searches, five Hacker News queries and four OpenAlex or Crossref queries: no public list or census was found, but the adjacent repository [S29] was, which earlier searches had missed.
 
 ## 9. Differentiation
 
-Different in one respect: it assembles public documents that a statute requires and no one gathers, and pairs them with dated observations of the pages they relate to. The Dutch precedent shows the method works; it had a voluntary register to compare against, while Texas has a mandatory notice. The reframing also answers the second reviewer's main worry. "Does the bot say it is a bot" is near 90% in both prior measurements and would be dull [V-2]; the variation is in the notice.
+Different in one respect: it assembles public documents that a statute requires and for which no public compilation was found, and pairs them with dated observations of the pages they relate to. The Dutch precedent shows the method was workable once, with hand checks (31 municipalities checked by hand; 3 chatbots found only by hand on sites that blocked the browser) [S17, FC]; it had a voluntary register to compare against, while Texas has a mandatory notice. The reframing also answers the second reviewer's main worry. "Does the bot say it is a bot" was 35 of 37 (95%) in the Dutch measurement and "nearly every" in Stanford's, which gives no figure, and would be dull [V-2, FC]; the variation is expected to be in the notice (INF; the 48-hour test is what would show it).
 
 Why others have not done it (INF): DIR does not require submission; the Attorney General acts on complaints; researchers need a list once; vendors sell compliance privately.
 
-What stops them next month: nothing. A compliance vendor, a Texas newsroom or a university could produce a one-off in days [V-2]. The only durable assets are a published error rate, the correction log and repeat snapshots. This is a timing play, not a defensible position.
+What stops them next month: nothing. A compliance vendor, a Texas newsroom or a university could produce a one-off in days [V-2, INF]; at least one municipal compliance product already describes a website scanner [S29, FC]. The only durable assets are a published error rate, the correction log and repeat snapshots. This is a timing play, not a defensible position.
 
 ## 10. Technical feasibility
 
-**Architecture.** (1) Frame builder joins the registry, the agency list and the Census listing into one table of governments and sites. (2) Polite fetcher (exists in the replication package). (3) Rendered pass with a headless browser for sites that allow it. (4) Signature matcher with a versioned list. (5) First-screen capture for the few dozen confirmed sites, semi-manual; one vendor's script accounts for 17 of today's 35 pages [V-T], so a handful of launcher handlers cover most. (6) Notice finder: page links, rendered links, site map, widget first screen. (7) Notice transcription into form fields. (8) Static site and CSV. Storage is a few gigabytes; a laptop is enough.
+**Architecture.** (1) Frame builder joins the registry, the agency list and the Census listing into one table of governments and sites. (2) Polite fetcher (exists in the replication package). (3) Rendered pass with a headless browser for sites that allow it. (4) Signature matcher with a versioned list. (5) First-screen capture for the few dozen confirmed sites, semi-manual; one vendor's script accounts for 17 of today's 35 pages [V-T, FC recount], so a handful of launcher handlers cover most. (6) Notice finder: page links, rendered links, site map, widget first screen. (7) Notice transcription into form fields. (8) Static site and CSV. Storage is a few gigabytes; a laptop is enough.
 
 **Hard parts.**
 - *Classification.* Vendor code does not say whether a bot, a person or nothing answers [S28, V-R]. Solution: assign "automated assistant" only from a rendered first screen; hand-check every positive.
-- *Rendering under blocking.* DOM dumps saved by the interrupted run on 2026-12-18 covered 23 pages; recomputed today, 10 were usable and 13 were block pages, shells or failures [V-T; unvalidated]. Solution: honour refusals, report the unreadable share, and check the small Texas set by hand in an ordinary browser.
+- *Rendering under blocking.* DOM dumps saved by the interrupted run on 2026-12-18 covered 23 pages; recomputed today, 10 were usable and 13 were block pages, shells or failures [V-T; FC re-ran the author's script on the saved dumps and got the same counts; unvalidated]. None of the 10 usable dumps showed a notice link or AI wording without a click. Solution: honour refusals, report the unreadable share, and check the small Texas set by hand in an ordinary browser.
 - *Notice recall.* Solution: a fixed search procedure, scored against a gold set of sites where a notice is known to exist [S5, S6].
 - *Unknown vendors.* The a-priori list found 3 of 7 web-chat hits nationally [S28, V-R]. Solution: review all generic "chat" mentions by hand each run.
-- *Entity resolution.* 35 pages today were 32 hosts, and some governments hold several domains [V-T]. About 1,500 entities; normalised names plus manual review.
+- *Entity resolution.* 35 pages today were 30 hosts (31 counting www separately), and some governments hold several domains [V-T, corrected by FC]. About 1,600 entities (254 counties, 1,223 municipalities, roughly 140 state agencies); normalised names plus manual review.
 
 **Validation.** All positives and 100 random negatives hand-checked; notice-finder recall on the gold set; a second pass a week later to count "not found" records that flip; every figure published with its denominator and unreadable share.
 
@@ -177,7 +178,7 @@ The DIR check (2) comes before any press contact, so that errors surface private
 ## 12. Public demonstration
 
 - **Lookup.** Type a Texas city, county or agency; see what was observed, when, and where a notice was or was not found.
-- **Notices side by side.** Which model and developer each government names, how long conversations are kept, whether testing is reported. Example from two notices read today: DIR's says its chatbot "retains inputs and outputs for two years"; Texas.gov's says "No user inputs or search outputs are logged/retained" [S5, S6, V-T].
+- **Notices side by side.** Which model and developer each government names, how long conversations are kept, whether testing is reported. Example from two notices read today: DIR's says its chatbot "retains inputs and outputs for two years"; Texas.gov's, which covers a search-summary feature, says "No user inputs or search outputs are logged/retained" [S5, S6, V-T, FC].
 - **Caveats on every page.** Not a legal determination. One date. Listed pages only, so a lower bound. Unreadable sites shown separately. Whether a widget is an "AI system" under Texas law is not assessed.
 
 ## 13. Impact measurement
@@ -201,15 +202,15 @@ The DIR check (2) comes before any press contact, so that errors surface private
 ## 15. Verified facts, reasonable inferences, speculation
 
 **Verified.**
-- 2054.711 covers state agencies and local governments; DIR says notices need not be submitted to it [S1, S3, V-T].
-- SB 1964 signed 2025-06-20, effective 2025-09-01; the second reviewer had left this open [S1, V-T].
-- Texas: 31 of 544 home pages with web-chat vendor code on 2026-12-18; today 2 of 35 with a home-page notice link, and at least 2 further hosts with a notice elsewhere [V-T].
-- National sample: 7 of 229 home pages with web-chat vendor code (3.1%, interval 1.5 to 6.2%); static recall 74% [S28, V-R].
-- The December 2025 order's preemption proposal excludes state government use of AI [S23, V-2]. One search today found no enacted federal preemption; this was not checked exhaustively.
+- 2054.711 covers state agencies and local governments; DIR says notices need not be submitted to it [S1, S3, V-T, FC].
+- SB 1964 signed 2025-06-20, effective 2025-09-01; the second reviewer had left this open [S1, V-T, FC].
+- Texas: 31 of 544 home pages with web-chat vendor code on 2026-12-18; today 2 of 35 with a home-page link labelled "AI Notice", of which 1 leads to a notice that describes a chat assistant; 1 further host with a chatbot notice listed in its site map and opened [V-T, corrected by FC]. A second further host rests on a search excerpt only and is not verified.
+- National sample: 7 of 229 home pages with web-chat vendor code (3.1%, interval 1.5 to 6.2%); static recall 74% on 27 federal pages [S28, V-R; FC re-ran the detection scripts on the saved pages and got the same counts].
+- The December 2025 order's preemption proposal excludes state government use of AI [S23, V-2, FC via the Federal Register full-text file]. One search by the author found no enacted federal preemption; no source is given for this, FC did not re-check it, and it should be read as unverified.
 
 **Inferences.**
 - Texas has roughly 30 to 60 government sites with an automated web assistant, counting rendering losses and non-.gov sites.
-- Most local governments with a vendor chatbot do not link a notice from the home page; the share with no notice anywhere is unknown.
+- In static HTML, none of the 25 city and county home pages with web-chat vendor code linked a page labelled as an AI notice; whether that holds for rendered pages, other link labels or the chat window is untested, and the share with no notice anywhere is unknown.
 
 **Speculation.**
 - Opening a widget may start a vendor session the government pays for (raised by the second reviewer).
@@ -219,21 +220,21 @@ The DIR check (2) comes before any press contact, so that errors surface private
 ## 16. Scores on the rubric
 
 - **Impact 2.** A compliance nudge in one state and a convenience for a few researchers.
-- **Gap 4.** No one lists the notices or first screens; the gap is cheap for others to close.
+- **Gap 4.** No public list of the notices or first screens was found; the gap is cheap for others to close, and one compliance product already describes the scanning step [S29, FC].
 - **Recognition 3.** Texas or trade press if the pattern survives hand checking.
-- **Adoption 3.** Usable with no permission and tied to a live statute and pending bills, hence one point above the second reviewer's 2; still, nobody has asked for it.
+- **Adoption 3.** Usable with no permission and tied to a live statute and pending bills, hence one point above the second reviewer's 2; still, nobody was found asking for it, and the extra point rests on inference, not on any observed demand.
 - **Sophistication 2.** Crawler, signatures, rendered capture, manual validation.
 - **Feasibility 5.** Under two months, under $10 a month.
 
 ## 17. The most important assumption still unvalidated, and a 48-hour experiment to test it
 
-**Assumption.** That "automated assistant observed, notice not found" can be established reliably from outside, and that after proper checking the result is neither trivial nor wrong. Today's 2 of 35 comes from static home pages only and will shrink.
+**Assumption.** That "automated assistant observed, notice not found" can be established reliably from outside, and that after proper checking the result is neither trivial nor wrong. Today's 2 of 35 comes from static home pages and one link label only; the count of governments without a findable notice will shrink under a proper search, and one of the two linked notices already turned out to describe a different system [FC].
 
 The blocks below are working hours, about 16 in total, spread over one weekend.
 
 **Hours 0 to 2.** Read the public documentation of the five most common vendor families in the Texas hits to learn whether opening the launcher creates a billable session. If any does, do not open that vendor's widgets.
 
-**Hours 2 to 9.** In an ordinary browser, visit the 32 hosts from today's check and 40 randomly chosen non-hit Texas home pages. For each: is an automated assistant shown; what does the first screen say; is a notice linked in the widget, the footer, the privacy page or the site map. Send no message. Save screenshots.
+**Hours 2 to 9.** In an ordinary browser, visit the 30 hosts from today's check and 40 randomly chosen non-hit Texas home pages. For each: is an automated assistant shown; what does the first screen say; is a notice linked in the widget, the footer, the privacy page or the site map. Send no message. Save screenshots.
 
 **Hours 9 to 11.** Repeat the notice search for all positives by a second route (site search for "AI System Facts", "AI notice", "artificial intelligence"). Count records that flip.
 
@@ -247,9 +248,9 @@ The blocks below are working hours, about 16 in total, spread over one weekend.
 
 ## 18. Candidate launch headlines
 
-1. *"Texas requires a standard notice wherever a government runs public-facing AI. On N government sites showing a chat assistant, we found one on X."* Must be true: hand-confirmed assistants, a multi-route notice search, each government given time to reply, and text that does not assert any assistant is an "AI system" in the legal sense. Already verified: the statute, the form date, DIR's statement, 2 of 35 home-page links.
-2. *"What Texas governments say about their AI, in one table."* Must be true: at least 20 notices. Already verified: notices from DIR, Texas.gov, the Regulatory Efficiency Office and the Commission on the Arts [S5, S6, V-T].
-3. *"About one in twenty Texas government .gov home pages loads chatbot vendor code."* Verified as a static lower bound (5.7%). True but dull.
+1. *"Texas requires a standard notice wherever a government runs public-facing AI. On N government sites showing a chat assistant, we found one on X."* Must be true: hand-confirmed assistants, a multi-route notice search, each government given time to reply, and text that does not assert any assistant is an "AI system" in the legal sense. Already verified: the statute, the form date, DIR's statement, and 2 of 35 home-page links labelled "AI Notice" (1 of them to a notice describing a chat assistant) [FC].
+2. *"What Texas governments say about their AI, in one table."* Must be true: at least 20 notices. Already verified: four completed notices, from DIR, Texas.gov (for a search feature), the Regulatory Efficiency Office and the Workforce Commission [S5, S6, FC]. The Commission on the Arts page is a statement that it uses no public-facing AI, not a completed notice [S6, FC].
+3. *"About one in twenty Texas government .gov home pages loads chatbot vendor code."* Verified as a static lower bound on vendor code (5.7% of the 544 pages that returned HTML), not on chatbots; "chatbot vendor code" would need to read "web-chat vendor code", since some of it is contact-centre or live-chat software. True but dull.
 
 ## 19. Questions for the developer
 
