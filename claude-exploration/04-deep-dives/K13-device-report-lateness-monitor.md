@@ -16,7 +16,7 @@ Date: 2026-12-21. Labels: **[V-me]** opened or computed by this analyst on 2026-
 
 ## 1. The problem
 
-A device maker must report a death, serious injury or reportable malfunction to FDA within 30 calendar days of becoming aware of it (21 CFR 803.50) [S25, V-R]. Each public record carries the date FDA received it and the awareness date the maker entered [S1, V-R]. No open, continuing series of how old reports are on arrival was found [V-1, V-2, V-me; FC searches in the log]. Fixed-period academic studies exist [S2, S4, S36], and a subscriber column has reported a firm-level on-time share at least once [S16, FC search excerpt only]. Batches of reports about events logged months or years earlier therefore enter the public database looking like new activity, and a clinician, researcher or reporter cannot tell a new problem from an old one being filed now.
+A device maker must report a death, serious injury or reportable malfunction to FDA within 30 calendar days of becoming aware of it (21 CFR 803.50) [S25, V-R]. Each public record carries the date FDA received it and the awareness date the maker entered [S1, V-R]. No open, continuing series of how old reports are on arrival was found [V-1, V-2, V-me; FC searches in the log]. Fixed-period academic studies exist [S2, S4, S36], and a subscriber column has reported a firm-level on-time share at least once [S16, FC search excerpt only]. Batches of reports about events logged months or years earlier can enter the public database looking like new activity, and a clinician, researcher or reporter cannot tell a new problem from an old one being filed now.
 
 **Example, published.** In a BMJ study of 4,432,548 reports received from September 2019 to December 2022, 9.1% arrived more than 180 days after the awareness date. One glucose monitor accounted for 7% of all late reports (late meaning more than 30 days), and nearly all of them arrived in March 2021, the month of a recall [S2, V-me, full text read today; FC].
 
@@ -107,7 +107,7 @@ Where October and November 2026 records sit in the bulk export was not determine
 | FDA AEMS [S11] | Page still dated 2026-03-11; says nothing on device timing [V-me summary; FC page text] | The public dashboard did not finish loading in about a minute today, so its device coverage is unchecked |
 | GAO-26-107619 [S7] | Recalls | Report timeliness |
 | **Newsrooms.** The Capitol Forum "MAUDE Monthly" [S16] | Subscriber-only; the analyst recorded ten pieces on its public search page and a date of 2026-07-15 on the one opened [V-me; not re-opened]; headlines refer to report backlogs at several named firms. A search-engine excerpt read on 2026-12-21 says one piece gave the share of a firm's January reports that were made within the 30-day period [FC, excerpt only, year not shown] | Article text is locked, and the site's robots file reserves its content against AI training and AI input and disallows named AI crawlers [S37, FC], so the analyst read only headlines and one date and the fact-checker did not open the site at all. On the excerpt evidence the column has reported a firm-level on-time share at least once; how often, for which firms, and whether it computes lags beyond the 30-day test is unknown. No open dataset is visible |
-| ICIJ [S5]; Hunterbrook Media [S26, V-2]; ProPublica [V-1] | Single stories; ICIJ's device database last grew in 2019 [V-1] | No series |
+| ICIJ [S5]; Hunterbrook Media [S26, V-2]; ProPublica [V-1] | Single stories; ICIJ's device database last grew in 2019 [V-1; not re-checked] | No series |
 | **Commercial.** Device Events [S20] | Paid search, trend visualisations and email notifications; founder co-authored the 2026 study [V-2; S4 FC] | The home page loaded on 2026-12-21 without a CAPTCHA and names no timeliness measure [FC]; inner pages and features are unchecked. On 2026-12-18 the second reviewer received a CAPTCHA page [V-2] |
 | MDR Ledger [S17] | Paid evidence packages for regulatory staff (free tier; $299 a package; $1,490 a year; $399 a month); loads FDA bulk and change files; tracks AEMS status | Archived home page of 2026-12-10 shows no lag or awareness-date measure; the live site answered HTTP 429 [V-me; FC, including a 429 on its robots file] |
 | Basil, Atlas Compliance, ClearDocket, seal.run | Industry intelligence, inspection citations, count surges | No lag measure seen on the pages the earlier reviewers opened [V-1, V-2; not re-opened] |
@@ -288,3 +288,113 @@ Not supportable: "late reporting is rising", or any headline using "violation", 
 - S39 https://health.ec.europa.eu/medical-devices-eudamed/overview_en
 - S40 http://web.archive.org/web/20261208171350/https://www.gao.gov/products/gao-26-107619
 - S41 https://api.openalex.org/works?filter=cites:W4408406037
+
+## Fact-check log
+
+Independent check carried out on 2026-12-21. Every source below was opened or queried that day unless the row says otherwise. Classes: CONFIRMED; CORRECTED (the text above now carries the right value); NOT SUPPORTED BY SOURCE; SOURCE UNREACHABLE; UNSOURCED (no source or script that a reader could re-run). "Package" means the replication package [S18]. Counts from openFDA were re-run with newly written code, one request per receipt month. Firms are not named, in line with the rule at the top of this document.
+
+| # | Claim | Class | Source checked |
+|---|---|---|---|
+| 1 | Makers must report within 30 calendar days (21 CFR 803.50) | CONFIRMED | eCFR API, version of 2026-12-17, section 803.50 |
+| 2 | BMJ 2025: 4,432,548 reports, September 2019 to December 2022; 9.1% after 180 days | CONFIRMED | S2 full text |
+| 3 | BMJ 2025: one glucose monitor 7% of late reports, nearly all in March 2021, a recall month | CONFIRMED | S2 full text ("late" there means over 30 days) |
+| 4 | BMJ 2025: 13.6% late; three makers 54.8% of late reports | CONFIRMED | S2 full text |
+| 5 | BMJ 2025: FDA reluctant to single out firms; others could publish a list | CONFIRMED | S2 full text |
+| 6 | BMJ 2025 published 2025-03-12; corresponding author in St. Louis; co-authors at Minnesota, Yale, UCSF | CONFIRMED | S2 metadata |
+| 7 | openFDA device events: 27,115,485 records, last updated 2026-12-09 | CONFIRMED | S1 |
+| 8 | 3,287,803 manufacturer reports, January to November 2026 | CONFIRMED | S1 |
+| 9 | 458,568 (13.9%) with lag of 181 days or more | CONFIRMED | S1; 458,567 when the awareness date is bounded below at 1900 |
+| 10 | 431,929 with no awareness date | CONFIRMED | S1 |
+| 11 | December 2026 query returns nothing | CONFIRMED | S1 (HTTP 404, no matches) |
+| 12 | 2026 share is the highest since 2019; yearly shares 1.5 to 13.9% | CONFIRMED | 2022 (284,843 of 2,804,768, 10.16%) and 2026 re-run; other years read from `outputs/yearly_summary.csv` only |
+| 13 | One product code: 84,871 in Q2, 73,502 in Q3, 50 in October and November | CONFIRMED | S1 |
+| 14 | "57.8% say they come from a retrospective review" | CORRECTED | S1: 265,003 (57.8%) contain the word; 178,940 (39.0%) contain the phrase "retrospective review" |
+| 15 | 97.2% malfunction reports; 479 death reports | CONFIRMED | S1 |
+| 16 | Five largest codes 214,262, 58,103, 55,191, 15,247, 13,493; 77.7% | CONFIRMED | S1; month-level lists give 55,197 and 15,251, so the figures are lower bounds |
+| 17 | Three of the five are glucose-monitor codes; all five "Ineligible" for summary reporting | CONFIRMED | S21 |
+| 18 | Codes with a 1,000+ quarter: 8, 8, 21; with a 5,000+ quarter: 3, 3, 8 (2024 to 2026) | CONFIRMED | S1 |
+| 19 | Ten artifact days: 169,270 reports, 167,091 undated | CONFIRMED | `outputs/bursts_and_artifacts.json`; not re-run against the API |
+| 20 | Report keys jump at 2026-07-16 | CONFIRMED | Package README only; the key is a text field in the API and the jump could not be re-tested there |
+| 21 | Calibration against BMJ 2025 "within 0.5 points" | CORRECTED | `outputs/bmj_calibration.json`: largest gap 0.53 (70.47 against 71.0) |
+| 22 | Replication "took about 500 requests and 12 minutes" | CORRECTED | Package README: about 500 requests in all; 12 minutes is the series script alone (about 225 requests) |
+| 23 | Bulk index: 380 partitions, 19,031 MB, export 2026-12-18, no 2026 Q4, 557,028 under "All other data" | CONFIRMED | S1 download index |
+| 24 | About 13.5 GB zipped for 2019 to 2026; 2026 Q2 is ten partitions, 675 MB | CONFIRMED | S1 download index (13,469 MB; 675.4 MB) |
+| 25 | FDA current-year base file 3,216,872 records; page current 2026-11-16 | CONFIRMED | S10 |
+| 26 | FDA bulk server refused scripted downloads on 2026-12-18 | CONFIRMED | Package README; deliberately not re-tested |
+| 27 | Recall endpoint 60,043 records, updated 2026-12-18; registration listing updated 2026-12-07 | CONFIRMED | S23, S22 |
+| 28 | openFDA data CC0 with an "unvalidated" disclaimer; 1,000 requests a day without a key, 120,000 with one | CONFIRMED | S34 |
+| 29 | BMJ 2025 dataset: version 1, 2025-02-03, CC BY 4.0, no newer version | CONFIRMED | S3 (DataCite: version 1 issued 2025-02-03; no version 2 record) |
+| 30 | BMJ 2026: 55% of about 6,300 summary reports past the deadline; 2026-10-14 | CONFIRMED | S4 abstract through Crossref and Europe PMC (6,308 reports) |
+| 31 | Device Events founder co-authored the 2026 study; "former FDA analyst" | CONFIRMED | S4 author affiliation; ICIJ says former FDA official; wording adjusted |
+| 32 | ICIJ article dated 2026-11-20; exemptions never made public | CONFIRMED | S5 |
+| 33 | Senators' letter of 2023-12-13, question 8 quotation | CONFIRMED | S6 PDF text |
+| 34 | GAO-26-107619 is about recalls; dated 2025-12-08 | CONFIRMED | S7 full report (published 2025-12-08, released 2025-12-12) |
+| 35 | Both GAO recommendations "Open"; HHS comments June 2026 | CONFIRMED | S40 archived copy of 2026-12-08; the live product page answered HTTP 403 |
+| 36 | GAO product page "does not mention adverse-event reports" | CORRECTED | S40: an "Adverse events" topic tag is present; no discussion of report timeliness |
+| 37 | Warning letter of 2026-01-08 cites 803.50(a)(1) and (a)(2) and records a planned retrospective review and submission of newly identified reports | CONFIRMED | S9 page text |
+| 38 | Warning letter of 2026-01-23 cites quality-system rules, not Part 803 | CONFIRMED | S8 page text (Part 820 citations only) |
+| 39 | The 2026-01-08 letter quotes a report number whose prefix resolves to the same site | CONFIRMED | S9, S22 |
+| 40 | Reports under that prefix: about 1,000 a month early in 2026, 11,687 to 22,127 a month from April; 137,418 from April, 128,485 with 2026 awareness dates; 916 with old dates | CONFIRMED | S1 (957 and 965 in January and February; 919 for the last figure on this check's query) |
+| 41 | OIG names safety of FDA-regulated products a top management challenge | CONFIRMED | S31 PDF text; wording aligned with the heading |
+| 42 | Capitol Forum column exists; a headline refers to late reports after FDA scrutiny | CONFIRMED | URL in S16 and a search-engine listing; the site was not opened |
+| 43 | That piece is dated 2026-07-15; the public search page lists ten pieces | SOURCE UNREACHABLE | S37: the site's robots file reserves content against AI input and disallows named AI crawlers; not opened |
+| 44 | "Whether it computes awareness-to-receipt lags is unknown" | CORRECTED | A search-engine excerpt says one piece gave a firm's share of reports made within 30 days; excerpt only |
+| 45 | Patient-safety newsletter column of December 2026 relays the BMJ 2026 findings | CONFIRMED | S28 |
+| 46 | A maker told MedTech Dive its late reports came from a retrospective review of service records after an inspection | CONFIRMED | S19 (published 2025-03-18) |
+| 47 | Report timeliness absent from the draft user-fee letter; FDA's page shows only the draft | CONFIRMED | S15 (PDF text search; page current 2026-07-10) |
+| 48 | AEMS page dated 2026-03-11 and silent on device timing | CONFIRMED | S11 |
+| 49 | openFDA updates page has no notice on device events | CONFIRMED | S12 (latest item 2026-08-22, unrelated) |
+| 50 | Recommendations due to Congress by 2027-01-15; current authority expires 2027-09-30 | CONFIRMED | S13, S14 |
+| 51 | Summary reporting is quarterly, so lags up to about 122 days can be permitted | CONFIRMED | S24 text (schedule table) |
+| 52 | MDR Ledger: prices, AEMS tracking, 19.87 million re-issued records, no lag measure on the archived home page of 2026-12-10 | CONFIRMED | S17 archived copy; live site answered HTTP 429 |
+| 53 | Three cited GitHub repositories and their creation dates | CONFIRMED | GitHub API |
+| 54 | "Nine MAUDE repositories created since 2026-12-10" | CORRECTED | GitHub search for "maude" on 2026-12-21: 18 hits, 12 about FDA MAUDE |
+| 55 | Code search for the awareness-date field with "retrospective" returns 0 | CONFIRMED | GitHub code search |
+| 56 | Open source: "none measures age on arrival" | CORRECTED | S38 computes the lag as a model feature; no published series found |
+| 57 | 19 citing papers in Europe PMC, none a tracker | CONFIRMED | Europe PMC citations API; OpenAlex lists 62 citing works [S41] |
+| 58 | Academic work: "no update", "the papers stop in 2022" | CORRECTED | S36, published 2026-12-21, studies timeliness for one device class (title and machine summary only) |
+| 59 | "No regulator found publishing both dates per report" | CORRECTED | S35: Health Canada extract has `RECEIPT_DT` and `INC_AWARE_DT`; 325,271 of 327,430 incidents carry both |
+| 60 | EU vigilance data not public | CONFIRMED | S39: vigilance module listed as in development |
+| 61 | No bill on device-report timeliness in the 119th Congress | CONFIRMED | Six GovInfo searches of the BILLS collection; keyword searches only |
+| 62 | Nobody found asking for a continuing tool | CONFIRMED | Not found in three further searches (below) |
+| 63 | "FDA publishes no timeliness statistics [S2]" | NOT SUPPORTED BY SOURCE | S2 does not say this; none found in three searches; text softened |
+| 64 | Device Events "returns a CAPTCHA page" | CORRECTED | S20 home page loaded on 2026-12-21 (HTTP 200) |
+| 65 | MAUDE-Atlas preprint and PyMAUDE exist | CONFIRMED | Crossref record for S30 (posted 2026-11-23); GitHub search |
+| 66 | Hunterbrook ran a single story; short sellers use the database | CONFIRMED | S26 (publisher's own disclosure) |
+| 67 | Score of 3.00 on the mission weights | CONFIRMED | Arithmetic checked against `00-mission/brief.md`; now 2.75 with gap 2 |
+| 68 | "Every number has been validated" | NOT SUPPORTED BY SOURCE | Rows 70 and 71 have no script; the bulk cross-check is still planned |
+| 69 | Most of one wave sits at one maker (firm-level query) | CONFIRMED | Partly: in June 2026 one name string held 77% of that code's 181-day-plus reports; other months not run |
+| 70 | 582 of 600 sampled reports contain "retrospective review" | UNSOURCED | No script in the package; the population share is 67.5% (row 14) |
+| 71 | Three samples of 300: no repeated report number; one prefix with two name strings | UNSOURCED | No script in the package |
+| 72 | ICIJ's device database last grew in 2019 | UNSOURCED | Rests on the first review; the page needs scripts to render and was not re-checked |
+| 73 | Four named vendors show no lag measure | UNSOURCED | Rests on the earlier reviews; not re-opened |
+| 74 | AEMS dashboard did not finish loading | UNSOURCED | Analyst's observation; not re-tested |
+| 75 | SEC full-text search refused an undeclared automated request | SOURCE UNREACHABLE | Not re-tested: a declared request would need contact details |
+| 76 | Nobody publishes an open, continuing age-on-arrival series | CONFIRMED | None found in the searches below; the earlier absolute wording was narrowed |
+| 77 | Both earlier reviews missed the subscriber column | CONFIRMED | Text search of both kill-screen files |
+| 78 | FDA device-files and AEMS pages unchanged since 2026-12-18 | CONFIRMED | S10, S11 dates equal those in the package README |
+| 79 | Federal Register notice of 2026-07-08 on the user-fee public meeting | CONFIRMED | S14 through the Federal Register API (91 FR 42198) |
+
+Totals: 79 claims; 60 confirmed, 10 corrected, 2 not supported by the source, 2 unreachable, 5 unsourced.
+
+**Searches for counterexamples to the "nobody does this" claims (all 2026-12-21).**
+
+- GitHub, 10 searches: repositories for "MAUDE late reporting", "medical device adverse event reporting timeliness", "maude report lag manufacturer aware", "openfda device late reports 30 days", "maude" created since 2026-12-10, "pymaude"; code for the awareness-date field with "retrospective", with "late" and "180", with lag terms, and with both date fields and "lag". Result: no published series; one project that computes the lag as a model feature [S38].
+- Scholarly, 6 searches: Europe PMC citations of S2 and one keyword search; OpenAlex citations of S2 and three keyword searches. Result: one device-class timeliness paper [S36]; no all-device update.
+- Web, 3 searches and 1 Firecrawl search (titles and excerpts only): the subscriber column; trackers or dashboards of late device reports; calls for a published list or a bill. Result: the column excerpt in row 44; no tracker, dashboard, request for a continuing tool or bill.
+- Hacker News, 4 searches: nothing relevant.
+- GovInfo, 6 searches of 119th Congress bills: nothing on report timeliness; one recall-process bill.
+- Non-U.S.: Health Canada's extract downloaded (21 MB) and its fields read [S35]; EUDAMED overview page read [S39]. Result: the counterexample in row 59.
+
+**Residual concerns**
+
+1. The lower gap score rests on a search-engine excerpt, not on the column's own text. The fact-checker did not open the site because its robots file reserves content against AI input. The analyst's own reading of headlines and one date sits uneasily with that same reservation, and the date of 2026-07-15 and the count of ten pieces could not be re-checked.
+2. Two same-day samples (rows 70 and 71) have no script and one of them conflicts with the population count. Treat the 97% figure as unusable.
+3. Yearly shares for 2019 to 2021 and 2023 to 2025, the artifact-day counts, the report-key jump and the follow-up test were read from the package and not re-run. The follow-up test uses three partitions that are not a random sample.
+4. Product-code totals come from top-100 lists and are lower bounds. The site series in section 10 changes slightly with the form of the prefix query (144,860 against 144,099 reports for January to November 2026).
+5. Health Canada's awareness date is defined as the date the reporter became aware, which is not the same field as FDA's. Whether anyone already publishes a lag series from the Canadian file was not searched.
+6. Only the title and a machine-written summary of the December 2026 paper [S36] were available. Its period, method and overlap with this project are unknown.
+7. Several OpenAlex-listed preprints that cite S2, among them an open-source MAUDE extraction framework, were not examined for timeliness features.
+8. Vendor features, the ICIJ database date, the SEC refusal, the AEMS dashboard and FDA's bulk server were not re-checked.
+9. The bill searches are keyword searches in one collection. A bill that amends the reporting section without those words would be missed.
+10. Only the gap score was revisited. The other five scores are judgements that this check did not re-assess.
