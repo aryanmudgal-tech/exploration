@@ -1,0 +1,13 @@
+ga_20260105.json rows 92 with a quantity 73 ; rows with an overflow type (full report in) 81 of which with a quantity 73
+ga_20260601.json rows 65 with a quantity 54 ; rows with an overflow type (full report in) 53 of which with a quantity 51
+ga_20261102.json rows 61 with a quantity 55 ; rows with an overflow type (full report in) 59 of which with a quantity 54
+ga_20261217.json rows 61 with a quantity 49 ; rows with an overflow type (full report in) 52 of which with a quantity 49
+ga_20261218.json rows 57 with a quantity 46 ; rows with an overflow type (full report in) 48 of which with a quantity 46
+ga_20261221.json rows 55 with a quantity 43 ; rows with an overflow type (full report in) 46 of which with a quantity 43
+distinct state rows over all snapshots 278 with a quantity 229 permit-days 235
+state permit-days with a quantity 193
+  also in EPA overflow file 167 ; also in EPA violations file 190 ; in both EPA files 166
+state permit-days with a quantity that also have an EPA violation quantity 184 ; at least one identical number 174
+  one row on each side 150 ; identical number 143
+  of those, also in the overflow file (volume column blank there) 162 ; identical number 152
+  chance control (200 shuffles): mean identical 1.79 max 5

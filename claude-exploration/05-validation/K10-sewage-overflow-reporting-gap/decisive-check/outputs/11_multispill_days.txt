@@ -1,0 +1,1 @@
+{'permit-days tested': 31, 'EPA amount equals one spill of the day': 28, 'neither': 3} ; state spills on those days 66 EPA amounts on those days 31

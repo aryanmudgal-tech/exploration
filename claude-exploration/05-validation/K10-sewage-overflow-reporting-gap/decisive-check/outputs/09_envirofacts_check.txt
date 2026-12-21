@@ -1,0 +1,3 @@
+sampled violation rows 12 ; served by the API 11 ; quantity identical to the bulk file 11
+days from spill date to creation of the violation row: min 2 median 4 max 13
+rows entered by the most common account 10 of 11

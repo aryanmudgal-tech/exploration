@@ -1,0 +1,18 @@
+ga_20260105.json rows 92 number given 73 zero 1
+ga_20260601.json rows 65 number given 54 zero 1
+ga_20261102.json rows 61 number given 55 zero 0
+ga_20261217.json rows 61 number given 49 zero 0
+ga_20261218.json rows 57 number given 46 zero 0
+ga_20261221.json rows 55 number given 43 zero 0
+(1) zeros removed: state permit-days with an amount above zero 192 ; EPA comment amount above zero too 184 ; identical 174 ; also in the overflow file 162 identical 152
+    shuffle control: mean 2.0 max 9 of 184
+(2) permit-days in the overflow file with a comment amount on the same permit, by date shift
+    shift  +0 days: 1017 of 1101 (92%); permits with under 20 events: 179 of 202 (89%)
+    shift  +7 days:  274 of 1101 (25%); permits with under 20 events: 3 of 202 (1%)
+    shift +14 days:  282 of 1101 (26%); permits with under 20 events: 4 of 202 (2%)
+    shift +28 days:  269 of 1101 (24%); permits with under 20 events: 1 of 202 (0%)
+    shift  -7 days:  273 of 1101 (25%); permits with under 20 events: 4 of 202 (2%)
+    shift -14 days:  289 of 1101 (26%); permits with under 20 events: 4 of 202 (2%)
+    shift -28 days:  284 of 1101 (26%); permits with under 20 events: 4 of 202 (2%)
+(3) SQL recount: permit-days, events, permit-days with an amount, events that can take an amount = (1101, 1357, 1017, 1020)
+    largest permit holds 418 events; excluding it, events that can take an amount: 762 of 939

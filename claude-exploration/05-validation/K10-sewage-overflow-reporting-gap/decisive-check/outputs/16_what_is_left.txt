@@ -1,0 +1,3 @@
+one event that day : permit-days 910 events 910 violation rows 907 events that can take an amount 835 left without 75 (of these, no violation row that day 31 )
+several events that day : permit-days 191 events 447 violation rows 193 events that can take an amount 185 left without 262 (of these, no violation row that day 2 )
+all: events 1357 left without an amount 337

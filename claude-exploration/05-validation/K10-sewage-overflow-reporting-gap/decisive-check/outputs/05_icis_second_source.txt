@@ -1,0 +1,13 @@
+single-event violation rows, all states 319034 Georgia 12169
+Georgia overflow/bypass/spill-type rows 7711
+  by year [(2013, 6), (2014, 14), (2015, 15), (2016, 51), (2017, 198), (2018, 474), (2019, 820), (2020, 964), (2021, 785), (2022, 726), (2023, 789), (2024, 853), (2025, 798), (2026, 1018)]
+  codes [(('A0020', 'WW SSO - Discharge to Waters'), 6271), (('A0026', 'WW SSO - Overflow to Dry Land or Building Backup'), 738), (('A0015', 'Effluent Violations - Unauthorized Discharge'), 310), (('A0S12', 'WW SSO - Numeric effluent violation '), 147), (('A0023', 'Effluent Violations - Industrial Spill'), 75), (('A0018', 'Effluent Violations - Approved Bypass'), 69), (('A0011', 'Effluent Violations - Unapproved Bypass'), 49), (('B0S20', 'WW SSO - Improper Operation and Maintenance'), 17), (('A0S22', 'WW SSO - Narrative effluent violation'), 6), (('E0019', 'WW SSO - Failure to report violation that may endanger public health 1'), 5), (('D0S11', 'WW SSO - Discharge without a valid permit (includes satellite systems)'), 5), (('E0018', 'WW SSO - Failure to report other violation'), 4)]
+  dated 2025-04-01 or later 1632 with a comment 1491 comment with a gallon amount 203
+  all years: with comment 7427 gallon amount 5466
+Georgia events in the overflow file with a single-event violation on the same permit within one day: 1328 of 1357
+other states, overflow-type single-event violations dated 2025-26: {'AZ': 22, 'KY': 13, 'IL': 1549, 'MS': 445, 'TX': 7, 'NC': 6, 'FL': 1768, 'OH': 239}
+permits flagged for overflow report data groups GA {}
+permits flagged for overflow report data groups AZ {}
+permits flagged for overflow report data groups KY {}
+permits flagged for overflow report data groups IL {}
+permits flagged for overflow report data groups MS {}

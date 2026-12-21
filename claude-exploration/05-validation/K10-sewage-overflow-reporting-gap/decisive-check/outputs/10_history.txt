@@ -1,0 +1,5 @@
+copy            events | ES2 events with volume or rate / events, by state prefix; EPA tool (ES1)
+2025-09-18        1574 | ES1 1512/1574
+2026-09-16        5250 | ES1 3754/3878  GA 0/1092  AZ 0/237  KY 19/43
+2026-10-29        5614 | ES1 3996/4128  GA 0/1200  AZ 0/243  KY 19/43
+latest            6093 | ES1 4301/4436  GA 0/1357  AZ 0/257  KY 19/43

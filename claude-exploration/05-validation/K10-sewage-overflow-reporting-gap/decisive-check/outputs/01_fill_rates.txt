@@ -1,0 +1,71 @@
+all-versions events 7110 reports 5993 current file events 6093
+event columns ['permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_key', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_bypass_description_text', 'sewer_overflow_bypass_reporting_requirement_code', 'sewer_overflow_reporting_requirement_desc', 'wet_weather_occurance_indicator', 'sewer_overflow_structure_type_code', 'sewer_overflow_structure_type_desc', 'sewer_overflow_structure_type_code_other_text', 'collection_system_identifier', 'permitted_feature_identifier', 'latitude_measure', 'longitude_measure', 'sewer_overflow_bypass_duration_hours', 'sewer_overflow_bypass_start_datetime', 'sewer_overflow_bypass_end_datetime', 'discharge_quantification_method_code', 'discharge_quantification_method_desc', 'sewer_overflow_bypass_discharge_volume_gallons', 'sewer_overflow_bypass_discharge_rate_gph', 'anticipated_bypass_text', 'anticipated_bypass_expect_limit_violation', 'anticipated_bypass_expect_limit_violation_text', 'payload_id', 'transaction_type', 'current_report_form_flag', 'replaced_date', 'replacing_payload_id']
+current columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'program_report_received_date', 'program_report_start_date', 'program_report_end_date', 'electronic_submission_type_code', 'electr_submission_type_desc', 'program_report_npdes_data_group_number_code', 'program_report_npdes_data_group_desc', 'payload_id', 'transaction_type', 'sewer_overflow_bypass_description_text', 'sewer_overflow_bypass_reporting_requirement_code', 'sewer_overflow_reporting_requirement_desc', 'wet_weather_occurance_indicator', 'sewer_overflow_structure_type_code', 'sewer_overflow_structure_type_desc', 'sewer_overflow_structure_type_code_other_text', 'collection_system_identifier', 'permitted_feature_identifier', 'latitude_measure', 'longitude_measure', 'sewer_overflow_bypass_duration_hours', 'sewer_overflow_bypass_start_datetime', 'sewer_overflow_bypass_end_datetime', 'discharge_quantification_method_code', 'discharge_quantification_method_desc', 'sewer_overflow_bypass_discharge_volume_gallons', 'sewer_overflow_bypass_discharge_rate_gph', 'anticipated_bypass_text', 'anticipated_bypass_expect_limit_violation', 'anticipated_bypass_expect_limit_violation_text', 'event_transaction_type', 'collection_system_owner_type_code', 'collection_system_owner_type_desc', 'collection_system_population']
+report columns ['permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'program_report_received_date', 'program_report_start_date', 'program_report_end_date', 'electronic_submission_type_code', 'electr_submission_type_desc', 'program_report_npdes_data_group_number_code', 'payload_id', 'transaction_id', 'transaction_type', 'current_report_form_flag', 'replaced_date', 'replacing_payload_id']
+
+ROUTE by jurisdiction, current file
+IL {'ES1': 1790}
+GA {'ES2': 1357}
+PR {'ES1': 997}
+MS {'ES1': 406}
+AZ {'ES1': 47, 'ES2': 257}
+RI {'ES1': 261}
+SD {'ES1': 218}
+NH {'ES1': 185}
+NE {'ES1': 170}
+DC {'ES1': 147}
+NN {'ES1': 58}
+AK {'ES1': 49}
+KY {'ES2': 43}
+WA {'ES1': 36}
+MA {'ES1': 21}
+GU {'ES1': 17}
+VI {'ES1': 14}
+TX {'ES1': 8}
+NC {'ES1': 6}
+NM {'ES1': 2}
+ID {'ES1': 1}
+UT {'ES1': 1}
+IN {'ES1': 1}
+MN {'ES1': 1}
+
+GA fill rate for every event column, current file
+  sewer_overflow_bypass_event_key                               1357 of 1357   1357 distinct
+  permit_identifier                                             1357 of 1357   
+  program_report_form_set_id                                    1357 of 1357   1326 distinct
+  program_report_form_id                                        1357 of 1357   [('1', 1357)]
+  sewer_overflow_bypass_event_id_ext                            1357 of 1357   [('1', 1357)]
+  program_report_received_date                                  1357 of 1357   369 distinct
+  program_report_start_date                                     1357 of 1357   490 distinct
+  program_report_end_date                                       1357 of 1357   486 distinct
+  electronic_submission_type_code                               1357 of 1357   [('ES2', 1357)]
+  electr_submission_type_desc                                   1357 of 1357   [('Authorized NPDES program electronic reporting system', 1357)]
+  program_report_npdes_data_group_number_code                   1357 of 1357   [('G9A', 1357)]
+  program_report_npdes_data_group_desc                          1357 of 1357   [('Sewer Overflow/Bypass Event Report', 1357)]
+  payload_id                                                    1357 of 1357   1357 distinct
+  transaction_type                                              1357 of 1357   [('R', 1357)]
+  sewer_overflow_bypass_description_text                           0 of 1357   [('', 1357)]
+  sewer_overflow_bypass_reporting_requirement_code              1357 of 1357   [('1', 1357)]
+  sewer_overflow_reporting_requirement_desc                     1357 of 1357   [('5-day reporting for noncompliance that may endanger health or the environment', 1357)]
+  wet_weather_occurance_indicator                               1357 of 1357   [('N', 1357)]
+  sewer_overflow_structure_type_code                               0 of 1357   [('', 1357)]
+  sewer_overflow_structure_type_desc                               0 of 1357   [('', 1357)]
+  sewer_overflow_structure_type_code_other_text                  205 of 1357   80 distinct
+  collection_system_identifier                                  1357 of 1357   95 distinct
+  permitted_feature_identifier                                     0 of 1357   [('', 1357)]
+  latitude_measure                                              1179 of 1357   83 distinct
+  longitude_measure                                             1179 of 1357   83 distinct
+  sewer_overflow_bypass_duration_hours                          1357 of 1357   65 distinct
+  sewer_overflow_bypass_start_datetime                          1357 of 1357   1291 distinct
+  sewer_overflow_bypass_end_datetime                            1357 of 1357   1282 distinct
+  discharge_quantification_method_code                             0 of 1357   [('', 1357)]
+  discharge_quantification_method_desc                             0 of 1357   [('', 1357)]
+  sewer_overflow_bypass_discharge_volume_gallons                   0 of 1357   [('', 1357)]
+  sewer_overflow_bypass_discharge_rate_gph                         0 of 1357   [('', 1357)]
+  anticipated_bypass_text                                          0 of 1357   [('', 1357)]
+  anticipated_bypass_expect_limit_violation                        0 of 1357   [('', 1357)]
+  anticipated_bypass_expect_limit_violation_text                   0 of 1357   [('', 1357)]
+  event_transaction_type                                        1357 of 1357   [('R', 1357)]
+  collection_system_owner_type_code                                0 of 1357   [('', 1357)]
+  collection_system_owner_type_desc                                0 of 1357   [('', 1357)]
+  collection_system_population                                     0 of 1357   [('', 1357)]

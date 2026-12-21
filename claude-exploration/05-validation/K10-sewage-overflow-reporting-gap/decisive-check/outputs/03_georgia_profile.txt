@@ -1,0 +1,24 @@
+GA current events 1357 permits 95
+start year | n, volume, rate, duration, method
+   2025 [368, 0, 0, 368, 0]
+   2026 [989, 0, 0, 989, 0]
+receipt quarter | n, volume, rate, duration, method
+   2025Q2 [61, 0, 0, 61, 0]
+   2025Q3 [81, 0, 0, 81, 0]
+   2025Q4 [199, 0, 0, 199, 0]
+   2026Q1 [287, 0, 0, 287, 0]
+   2026Q2 [309, 0, 0, 309, 0]
+   2026Q3 [219, 0, 0, 219, 0]
+   2026Q4 [201, 0, 0, 201, 0]
+GA permits with at least one volume or rate: 0 of 95 ; events per permit median 2 max 418
+GA rows in all-versions file 1357 flags Counter({'Y': 1357}) volume 0 rate 0 method 0 desc text 0 tx Counter({'R': 1357})
+GA report rows 1357 Counter({('ES2', 'R', 'Y', 'G9A'): 1357})
+GA received dates 2025-04-04 to 2026-12-17
+GA start dates 2025-04-01 to 2026-12-16
+duration hours agrees with end minus start within 1 h: 1343 differs: 14
+GA duration top values [('1.00', 424), ('2.00', 309), ('0.00', 154), ('3.00', 154), ('4.00', 87), ('5.00', 41), ('6.00', 23), ('7.00', 16), ('9.00', 14), ('12.00', 11), ('10.00', 9), ('25.00', 9)]
+structure other text: filled 205 distinct 60
+other text with a digit+gal: 0
+GA permits with coordinates 83 permits with exactly one coordinate pair 81
+collection_system_identifier equals permit id: 1357 of 1357 pattern [('GA9999999', 1285), ('GAJ999999', 35), ('GAU999999', 30), ('GAIS99999', 5), ('GAG999999', 2)]
+form set id pattern [('M-9999999-999999', 492), ('M-9999999-9999999', 344), ('M-999999-999999', 174), ('M-99999999-999999', 139), ('M-99999999-9999999', 115), ('M-999999-9999999', 91), ('I-9999999-9999999', 1), ('I-99999999-9999999', 1)]

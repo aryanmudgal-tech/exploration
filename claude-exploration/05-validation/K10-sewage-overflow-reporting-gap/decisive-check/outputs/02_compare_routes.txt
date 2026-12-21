@@ -1,0 +1,112 @@
+type 6093 rows; columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_bypass_type_code_id', 'sewer_overflow_bypass_type_code', 'sewer_overflow_bypass_type_desc', 'sewer_overflow_bypass_type_code_sequence']
+cause 6537 rows; columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_bypass_cause_id', 'sewer_overflow_bypass_cause_code', 'sewer_overflow_bypass_cause_desc', 'sewer_overflow_bypass_cause_other_text']
+action 7905 rows; columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_bypass_corrective_action_id', 'sewer_overflow_bypass_corrective_action_code', 'sewer_overflow_bypass_corrective_action_desc', 'sewer_overflow_bypass_corrective_action_other_text']
+impact 6663 rows; columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_bypass_impact_id', 'sewer_overflow_bypass_impact_code', 'sewer_overflow_bypass_impact_desc', 'sewer_overflow_bypass_impact_other_text']
+water 3045 rows; columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_bypass_receiving_water_id', 'name_receiving_water']
+treatment 1770 rows; columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_treatment_id', 'sewer_overflow_treatment_code', 'sewer_overflow_treatment_desc', 'bypass_treatment_plant_equipment_code', 'bypass_treatment_plant_equipment_desc']
+
+groups {'EPA tool (ES1)': 4436, 'GA (ES2)': 1357, 'AZ (ES2)': 257, 'KY (ES2)': 43}
+
+column                                                        EPA tool (ES1)          GA (ES2)          AZ (ES2)          KY (ES2)
+program_report_form_id                                             4436/4436         1357/1357           257/257             43/43
+sewer_overflow_bypass_event_id_ext                                 4436/4436         1357/1357           257/257             43/43
+program_report_received_date                                       4436/4436         1357/1357           257/257             43/43
+program_report_start_date                                          4436/4436         1357/1357           257/257             43/43
+program_report_end_date                                            4436/4436         1357/1357           257/257             43/43
+electronic_submission_type_code                                    4436/4436         1357/1357           257/257             43/43
+electr_submission_type_desc                                        4436/4436         1357/1357           257/257             43/43
+program_report_npdes_data_group_number_code                        4436/4436         1357/1357           257/257             43/43
+program_report_npdes_data_group_desc                               4436/4436         1357/1357           254/257             43/43
+transaction_type                                                   4436/4436         1357/1357           257/257             43/43
+sewer_overflow_bypass_description_text                             3642/4436            0/1357           257/257             43/43
+sewer_overflow_bypass_reporting_requirement_code                   4436/4436         1357/1357           257/257             43/43
+sewer_overflow_reporting_requirement_desc                          4436/4436         1357/1357           257/257             43/43
+wet_weather_occurance_indicator                                    4406/4436         1357/1357           257/257             43/43
+sewer_overflow_structure_type_code                                 3974/4436            0/1357           257/257             43/43
+sewer_overflow_structure_type_desc                                 3974/4436            0/1357           257/257             43/43
+sewer_overflow_structure_type_code_other_text                       427/4436          205/1357            49/257              0/43
+collection_system_identifier                                       3974/4436         1357/1357             0/257              0/43
+permitted_feature_identifier                                        318/4436            0/1357             0/257              0/43
+latitude_measure                                                   4436/4436         1179/1357           246/257             43/43
+longitude_measure                                                  4436/4436         1179/1357           246/257             43/43
+sewer_overflow_bypass_duration_hours                               4298/4436         1357/1357           257/257              0/43
+sewer_overflow_bypass_start_datetime                               4301/4436         1357/1357           257/257             43/43
+sewer_overflow_bypass_end_datetime                                 4282/4436         1357/1357           257/257             43/43
+discharge_quantification_method_code                               4301/4436            0/1357             0/257             19/43
+discharge_quantification_method_desc                               4301/4436            0/1357             0/257              0/43
+sewer_overflow_bypass_discharge_volume_gallons                     4280/4436            0/1357             0/257             19/43
+sewer_overflow_bypass_discharge_rate_gph                             21/4436            0/1357             0/257              0/43
+anticipated_bypass_text                                              30/4436            0/1357             0/257              0/43
+anticipated_bypass_expect_limit_violation                            30/4436            0/1357             0/257              0/43
+anticipated_bypass_expect_limit_violation_text                        7/4436            0/1357             0/257              0/43
+event_transaction_type                                             4436/4436         1357/1357           257/257             43/43
+collection_system_owner_type_code                                  3971/4436            0/1357             0/257              0/43
+collection_system_owner_type_desc                                  3971/4436            0/1357             0/257              0/43
+collection_system_population                                       3971/4436            0/1357             0/257              0/43
+[child] type present                                               4436/4436         1357/1357           257/257             43/43
+[child] cause present                                              4436/4436         1285/1357           257/257              0/43
+[child] action present                                             4301/4436         1346/1357           257/257              0/43
+[child] impact present                                             4301/4436         1302/1357           257/257              0/43
+[child] water present                                              1620/4436         1354/1357            28/257             43/43
+[child] treatment present                                           250/4436         1290/1357           230/257              0/43
+
+sewer_overflow_bypass_reporting_requirement_code
+    EPA tool (ES1) {'1': 2848, '2': 1212, '3': 346, '4': 30}
+    GA (ES2) {'1': 1357}
+    AZ (ES2) {'4': 224, '1': 29, '3': 4}
+    KY (ES2) {'1': 43}
+sewer_overflow_reporting_requirement_desc
+    EPA tool (ES1) {'5-day reporting for noncompliance that may endanger health or the environment': 2848, 'Other noncompliance reporting': 1212, 'Wet-weather CSO reporting requirement not related to noncompliance reporting': 346, 'Anticipated bypass notice': 30}
+    GA (ES2) {'5-day reporting for noncompliance that may endanger health or the environment': 1357}
+    AZ (ES2) {'Anticipated bypass notice': 224, '5-day reporting for noncompliance that may endanger health or the environment': 29, 'Wet-weather CSO reporting requirement not related to noncompliance reporting': 4}
+    KY (ES2) {'5-day reporting for noncompliance that may endanger health or the environment': 43}
+wet_weather_occurance_indicator
+    EPA tool (ES1) {'N': 2629, 'Y': 1777, 'blank': 30}
+    GA (ES2) {'N': 1357}
+    AZ (ES2) {'N': 211, 'Y': 46}
+    KY (ES2) {'N': 27, 'Y': 16}
+sewer_overflow_structure_type_code
+    EPA tool (ES1) {'MAN': 1199, 'PUM': 1163, 'BAS': 555, 'blank': 462, 'OTH': 417, 'BRO': 320, 'CSO': 320}
+    GA (ES2) {'blank': 1357}
+    AZ (ES2) {'MAN': 89, 'OTH': 69, 'BRO': 68, 'PUM': 31}
+    KY (ES2) {'OTH': 43}
+discharge_quantification_method_code
+    EPA tool (ES1) {'BPJ': 2762, 'MOD': 1002, 'ARM': 283, 'OTH': 188, 'blank': 135, 'MDM': 66}
+    GA (ES2) {'blank': 1357}
+    AZ (ES2) {'blank': 257}
+    KY (ES2) {'blank': 24, 'BJP': 19}
+transaction_type
+    EPA tool (ES1) {'N': 4436}
+    GA (ES2) {'R': 1357}
+    AZ (ES2) {'R': 183, 'N': 74}
+    KY (ES2) {'N': 43}
+program_report_form_id
+    EPA tool (ES1) {'1': 3788, '2': 407, '3': 174, '4': 36, '5': 21, '7': 6, '6': 3, '11': 1}
+    GA (ES2) {'1': 1357}
+    AZ (ES2) {'75766': 1, '46641': 1, '52391': 1, '39934': 1, '91949': 1, '81023': 1, '46293': 1, '129976': 1}
+    KY (ES2) {'2': 43}
+program_report_npdes_data_group_number_code
+    EPA tool (ES1) {'G9A': 4271, 'G9B': 135, 'G9C': 30}
+    GA (ES2) {'G9A': 1357}
+    AZ (ES2) {'G9A': 221, 'G9B': 29, 'G9C': 4, 'C9A': 3}
+    KY (ES2) {'G9A': 43}
+child type
+    EPA tool (ES1) [('SSO:Sanitary Sewer Overflow Event', 3608), ('CSO:Combined Sewer Overflow Event', 480), ('BYP:Bypass Event', 348)]
+    GA (ES2) [('SSO:Sanitary Sewer Overflow Event', 1347), ('CSO:Combined Sewer Overflow Event', 7), ('BYP:Bypass Event', 3)]
+    AZ (ES2) [('SSO:Sanitary Sewer Overflow Event', 230), ('BYP:Bypass Event', 27)]
+    KY (ES2) [('BYP:Bypass Event', 43)]
+child cause
+    EPA tool (ES1) [('HLI:High Levels of Inflow and/or Infiltration', 1072), ('PSF:Pump Station - Electrical Failure', 619), ('BFO:Blockage - Fats/Oil/Grease', 316), ('BRW:Blockage - Rags or wipes', 311), ('PSM:Pump Station - Mechanical Failure', 270), ('BOD:Blockage - Other Debris', 242), ('BTR:Blockage - Tree Roots', 186), ('BPA:Broken Pipe - Aging Infrastructure', 183), ('OCN:Other Cause in Sewer Collection System - Not ', 157), ('BPO:Broken Pipe - Other', 145), ('PSO:Pump Station - Other', 142), ('PSI:Pump Station - Inadequate Capacity', 127)]
+    GA (ES2) [('BFO:Blockage - Fats/Oil/Grease', 405), ('BRW:Blockage - Rags or wipes', 364), ('BOD:Blockage - Other Debris', 335), ('BPO:Broken Pipe - Other', 133), ('BTR:Blockage - Tree Roots', 62), ('PSE:Pump Station - Operator Error', 60), ('BPA:Broken Pipe - Aging Infrastructure', 54), ('HLI:High Levels of Inflow and/or Infiltration', 46), ('FTP:Flooding of Treatment Plant - Hurricane or La', 42), ('BPC:Broken Pipe - Caused by Construction or Maint', 28), ('OTM:Other Cause at Treatment Plant - Mechanical F', 13), ('OCN:Other Cause in Sewer Collection System - Not ', 10)]
+    AZ (ES2) [('OCN:Other Cause in Sewer Collection System - Not ', 61), ('BOD:Blockage - Other Debris', 55), ('BRW:Blockage - Rags or wipes', 35), ('OTN:Other Cause at Treatment Plant - Not Elsewher', 32), ('BFO:Blockage - Fats/Oil/Grease', 30), ('OCM:Other Cause in Sewer Collection System - Mech', 30), ('BPO:Broken Pipe - Other', 30), ('BTR:Blockage - Tree Roots', 17), ('PSF:Pump Station - Electrical Failure', 14), ('BPC:Broken Pipe - Caused by Construction or Maint', 14), ('HLI:High Levels of Inflow and/or Infiltration', 13), ('OCE:Other Cause in Sewer Collection System - Elec', 7)]
+    KY (ES2) []
+child action
+    EPA tool (ES1) [('OTH:Other', 1078), ('FLU:Sewer Flushing, Rodding, Blockage/Debris Remo', 766), ('DIS:Disinfection Treatment of Sewer Overflow or B', 676), ('FEP:Fix Electrical Problem', 583), ('FMP:Fix Mechanical Problem', 296), ('FBP:Fix Broken Pipe', 268), ('CLE:Site Clean-up (including street sweeping)', 252), ('PMR:Pipe/Manhole Rehabilitation/Repair', 211), ('III:Implement Inflow and Infiltration Control Pro', 198), ('SER:Sewer Rehabilitation', 172), ('LIM:Limit Access to Areas Affected by Sewer Overf', 126), ('UPS:Upgrade Pump Station Capacity', 118)]
+    GA (ES2) [('FLU:Sewer Flushing, Rodding, Blockage/Debris Remo', 959), ('FBP:Fix Broken Pipe', 196), ('OTH:Other', 151), ('CBC:Catch Basin Cleaning', 128), ('CLE:Site Clean-up (including street sweeping)', 73), ('FMP:Fix Mechanical Problem', 65), ('FEP:Fix Electrical Problem', 20), ('LIM:Limit Access to Areas Affected by Sewer Overf', 8)]
+    AZ (ES2) [('OTH:Other', 200), ('DIS:Disinfection Treatment of Sewer Overflow or B', 110), ('FLU:Sewer Flushing, Rodding, Blockage/Debris Remo', 97), ('LIM:Limit Access to Areas Affected by Sewer Overf', 80), ('IRC:Increase Routine Cleaning Frequency', 59), ('PMR:Pipe/Manhole Rehabilitation/Repair', 41), ('FBP:Fix Broken Pipe', 37), ('FEP:Fix Electrical Problem', 27), ('PEP:Public Education Program', 24), ('CBC:Catch Basin Cleaning', 23), ('FMP:Fix Mechanical Problem', 22), ('PSR:Pump Station Repair', 18)]
+    KY (ES2) []
+child impact
+    EPA tool (ES1) [('NOI:No observable impacts', 2601), ('ODO:Odors', 499), ('AEI:Aesthetic impairment', 452), ('OTH:Other', 325), ('SBB:Sewage Backup in Building (caused by problem ', 231), ('SLS:Sewage on Land Surface with Potential Human E', 222), ('AHI:Aquatic habitat impairment', 182), ('ALI:Aquatic life impairment', 49), ('ALB:Algal blooms', 20), ('BEC:Beach Contamination', 14), ('EUT:Eutrophication', 10), ('SBC:Shellfish Bed Contamination', 7)]
+    GA (ES2) [('NOI:No observable impacts', 799), ('ODO:Odors', 397), ('SLS:Sewage on Land Surface with Potential Human E', 325), ('SBB:Sewage Backup in Building (caused by problem ', 24), ('OTH:Other', 4), ('DWC:Drinking Water Contamination', 4), ('BEC:Beach Contamination', 2)]
+    AZ (ES2) [('NOI:No observable impacts', 370), ('OTH:Other', 56), ('ODO:Odors', 27), ('AEI:Aesthetic impairment', 24), ('SBB:Sewage Backup in Building (caused by problem ', 9), ('ALI:Aquatic life impairment', 2)]
+    KY (ES2) []

@@ -1,0 +1,16 @@
+Georgia overflow-type single-event violations dated from 2025-04-01: 1632 permits 183
+  comment form Counter({'template': 1247, 'gallons-text': 192, 'none': 141, 'text-no-amount': 52})
+  "QUANTITY:" template first and last date 2025-04-01 2026-12-16 rows 1247
+  with a number 1439 of 1632 ; greater than zero 1435
+  agency codes Counter({'ST6': 1632})
+Georgia events in the overflow file 1357 permits 95
+one-to-one match, tolerance 0 day(s): 1072 of 1357 ; with a quantity number 1020 ; above zero 1018
+one-to-one match, tolerance 1 day(s): 1116 of 1357 ; with a quantity number 1060 ; above zero 1057
+unambiguous permit-day keys (one event, one violation): 851 ; with a quantity number 808
+permit-day keys in overflow file 1101 ; keys with the same number of rows in both files 854
+permit-day keys where every matching violation has a quantity 1015 of 1101
+quantities: n 1060 median 980.0 (amounts as entered, not validated)
+  start year 2025 events 368 matched 327 with quantity 311
+  start year 2026 events 989 matched 789 with quantity 749
+permits with at least one matched quantity 86 of 95
+violations from 2025-04-01 not paired with an overflow event 516 Counter({'template': 197, 'gallons-text': 182, 'none': 91, 'text-no-amount': 46})

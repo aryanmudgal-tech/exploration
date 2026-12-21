@@ -1,0 +1,6 @@
+cause columns ['sewer_overflow_bypass_event_key', 'permit_identifier', 'program_report_form_set_id', 'program_report_form_id', 'sewer_overflow_bypass_event_id_ext', 'sewer_overflow_bypass_cause_id', 'sewer_overflow_bypass_cause_code', 'sewer_overflow_bypass_cause_desc', 'sewer_overflow_bypass_cause_other_text']
+codes counted as weather-related {'HLI': 'High Levels of Inflow and/or Infiltration', 'FCS': 'Flooding of Collection System - Hurricane or Large Stormwater Event', 'FTP': 'Flooding of Treatment Plant - Hurricane or Large Stormwater Event', 'INT': 'Inadequate Treatment Plant Capacity - High Levels of Inflow and/or Infiltration'}
+GA events 1357 wet-weather flag {'N': 1357} ; events with a weather-related cause 69 flag on those {'N': 69}
+AZ events 257 wet-weather flag {'N': 211, 'Y': 46} ; events with a weather-related cause 22 flag on those {'Y': 20, 'N': 2}
+KY events 43 wet-weather flag {'N': 27, 'Y': 16} ; events with a weather-related cause 0 flag on those {}
+EPA tool events 4436 wet-weather flag {'Y': 1777, 'N': 2629, 'blank': 30} ; events with a weather-related cause 1302 flag on those {'Y': 1262, 'N': 40}

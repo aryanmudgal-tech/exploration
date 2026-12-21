@@ -1,0 +1,26 @@
+(a) Georgia violations from 2025-04-01: 1632 distinct permit+date+code keys 1632 max rows per key 1
+  permit-days in overflow file 1101 with one event 910 with several 191 holding 447 events
+  single-event permit-days with a violation the same day 879 with an amount 838 of 910
+  several-event permit-days with a violation the same day 190 with an amount 182 of 191 ; events there 447 violations there 193 amounts there 185
+  upper bound of events that can have their own amount: sum over permit-days of min(events, amounts) = 1023 of 1357
+  permit-days with an amount within one day 1041 of 1101 ; with any violation within one day 1073
+  permit-days with no violation within one day 28
+  permits with 5+ events 25 : median distinct coordinates in overflow file 1 , in violation comments 14
+(b) AZ events 303 permit-days 298 with a violation within one day 46 with an amount in the comment 0 ; overflow-type violations since 2019-09 50
+(b) KY events 43 permit-days 41 with a violation within one day 0 with an amount in the comment 0 ; overflow-type violations since 2019-09 17
+(c) overflow-type violations dated from 2025-04-01 by state: rows, with comment, comment states an amount
+    GA [1632, 1491, 1450]
+    NM [154, 144, 126]
+    ID [113, 80, 32]
+    NE [249, 169, 26]
+    WA [29, 27, 6]
+    MS [443, 382, 5]
+    MI [12, 8, 4]
+    DE [6, 3, 2]
+    AK [27, 23, 1]
+    CT [3, 1, 1]
+    IN [128, 128, 1]
+    OR [26, 26, 1]
+    SC [5, 3, 1]
+    AL [11, 0, 0]
+    all [9005, 5359, 1656]
