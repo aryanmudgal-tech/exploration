@@ -16,13 +16,12 @@ All checks were made on 2026-12-21. Labels: VERIFIED (opened today), SEARCH-RESU
 | gohokies2005/bva-reversal-census; opsarticaDev/bva-representation-pipeline | Decision-level outcomes 2021-25 (derived labels CC0); representation study of 1.19 million decisions (MIT) | Neither README describes a judge analysis | Yes (READMEs, file lists) |
 | Ames, Handan-Nader, Ho and Marcus, 72 Stanford Law Review 1 (2020) | Internal data. Finds no evidence that the effect of quality review differs from judge to judge. | A keyword search of the text found no estimate of spread in grant rates | Yes (PDF, searched) |
 
-No grant, contract, thesis, preprint or newsroom project on post-2019 judge variation was found. Channels: NSF awards, USAspending, arXiv, Crossref, Zenodo, Dataverse, DataCite, OpenAlex, Hacker News, GitHub. This absence is INFERENCE from limited searches. One Australian query returned only general guidance on review bodies.
+No grant, contract, thesis, preprint or newsroom project on post-2019 judge variation was found. Channels: NSF awards, USAspending, arXiv, Crossref, Zenodo, Dataverse, DataCite, OpenAlex, Hacker News, GitHub. This absence is INFERENCE from limited searches.
 
 ## 2. What is already public about the finding
 
 - Judge-by-judge rates: public on CaseScribe. A reporter can already show that individual judges differ.
 - "The judge you draw matters": already claimed in the April 2026 paper, on pre-reform cases.
-- The Board does not study consistency: public since GAO's November 2023 report and hearing.
 - **New, as far as I could find:** a spread estimate for the current system with chance removed, its persistence within conditions and docket lanes, evidence that judges do not receive the same case mix, and a separate estimate for the attorney who drafts the decision.
 
 ## 3. Demand
@@ -35,9 +34,8 @@ For:
 Against:
 - Each request is addressed to the Board or VA. Nobody was found asking an outsider for this.
 - In the hearing exchange I read, GAO's witness steered a member toward root causes of remands, not judge spread. Pending bills do the same (section 5).
-- GitHub issues, Hacker News and one community search showed no request. The Reddit results were about waiting times.
+- GitHub issues, Hacker News and one community search showed no request, and nobody was found doing this by hand in 2025 or 2026.
 - Advocates cannot choose a judge, so the result does not change what they file. INFERENCE.
-- Nobody was found who did this work by hand in 2025 or 2026.
 
 ## 4. The data test
 
@@ -74,16 +72,15 @@ Against:
 - The same Zenodo note says a Senate substitute was released on 2026-12-07 and had not been voted on. I did not check whether it keeps the quality section.
 - H.R. 6698, reported 2026-10-06, would add remand factors to the annual report, not judge consistency (https://www.govinfo.gov/content/pkg/BILLS-119hr6698rh/html/BILLS-119hr6698rh.htm). VERIFIED.
 - Bills not enacted before the current Congress ends in early January 2027 lapse. Reintroduction would be a modest news hook. INFERENCE.
-- The Board's report page lists nothing newer than FY2024. A nominee to chair the Board had a Senate hearing in September 2026 (https://www.militarytimes.com/news/2026/09/24/nominees-voice-commitment-to-veterans-during-hearing-for-veterans-appeals-roles/). VERIFIED.
+- The Board's report page lists nothing newer than FY2024. VERIFIED.
 - **Redundancy risk:** low from government, high from CaseScribe, which holds the data and publishes stories often. It could post an equivalent chart at any time. INFERENCE.
 
 ## 6. Risks
 
-- Readers will turn a spread into accusations against judges or attorneys. Publish no names, no ranking and no small cells; ship coded identifiers. Anyone can still recover names from citation numbers.
+- Readers will turn a spread into accusations against judges or attorneys. Publish no names, no ranking and no small cells; ship coded identifiers and derived fields only, not text. Anyone can still recover names from citation numbers.
 - A high or low rate is not evidence of error. GAO itself says some variation is expected.
-- Politics: press coverage describes disputes over how Board judges are selected (SEARCH-RESULT ONLY), so the result may be used against the institution.
+- Politics: an advocacy group has publicly alleged partisan screening of Board judges (SEARCH-RESULT ONLY; not assessed here), so the result could be pulled into that dispute.
 - The convenient 2025 file states no licence. A release should be rebuilt from va.gov originals.
-- Decisions describe private medical histories. Release derived fields, not text.
 
 ## 7. Verdict and score
 
@@ -113,7 +110,7 @@ Weighted total 3.10. If recognition were scored 4, the total would be 3.35, leve
 - Current case-assignment rules from a primary source; Westlaw and Lexis features.
 - The 2019 Journal of Law, Economics, and Organization article in full. VA inspector general coverage was one search only, with no Board consistency report found.
 - OpenAlex keyword results from 2024 onward were mostly irrelevant, and later queries were refused when the shared free quota ran out.
-- German, British and Canadian sources beyond the first review.
+- German, British and Canadian sources beyond the first review; one Australian query returned only general guidance.
 
 ## 9. Search log
 
