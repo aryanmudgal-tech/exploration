@@ -89,7 +89,7 @@ All [INF]; none has asked.
 
 | Dataset | Size, format, freshness | Terms and limits | Verified |
 |---|---|---|---|
-| IPAWS Archived Alerts [S1, S2] | 4,889,103 records (metadata, 21:07 UTC today); 84,880 not from the weather service; JSON API; next-day; no deprecation flag | "Solely for statistical research or as a reporting record"; required disclaimer; FEMA "may rescind your use" [S4, V-me]. 100 requests per 5 minutes, 2 concurrent; unwindowed counts return 503 [V-R] | Counts 84,880, 15,993 (2025), 505,278 (2022) re-run [V-me]; full pull about 370 MB transferred, 17 MB stored [V-R] |
+| IPAWS Archived Alerts [S1, S2] | 4,889,103 records (metadata, 21:07 UTC today); 84,880 not from the weather service; JSON API; next-day; no deprecation flag | Users agree the data "will be used solely for statistical research or as a reporting record"; required not-endorsed statement; FEMA "may rescind your use of the data" [S4, V-me, FC]. 100 requests per 5 minutes, 2 concurrent; unwindowed counts return 503 [V-R, FC]; published with a 24-hour delay [S1, FC] | Counts 84,880, 15,993 (2025), 505,278 (2022) re-run [V-me]; the two yearly counts reproduced by the fact-check, the 84,880 not (the unwindowed and per-year non-weather counts returned 503); WarnText 0.2.4 holds 84,870 such records to 2026-12-20 14:00 UTC [FC]; full pull about 370 MB transferred, 17 MB stored [V-R] |
 | FEMA authority list [S3] | HTML, 2,230 rows, five columns (ID, name, state, region, type); "Last updated December 7, 2026" | No history; parent pages answered 404 to a plain request | Parsed today with my own parser [V-me] |
 | Earlier list copies [S23] | 1,631 IDs (Jan 2022) to 2,177 (Sep 2026) | Captures may be incomplete | Five parsed [V-R]; capture index [V-me] |
 | WarnText 0.2.4 [S12] | 35,255 alert rows, 49,615 test rows; CSV and Parquet; weekly | Data under OpenFEMA terms, code Apache-2.0 | Card, manifest, file list [V-me]; overlap [V-R] |
@@ -105,30 +105,30 @@ Not public: messages on opt-in vendor systems, carrier logs, practice messages, 
 |---|---|---|
 | **Government.** FEMA list and adoption map [S3] | Authorization, monthly | Use [V-me] |
 | GAO (2020) [S5] | The 2019 usage figure [V-R] | Any update |
-| FEMA recertification (required 2019) | Not launched per ProPublica 2025 [S8]; no launch found since [V-1, V-me] | Public reporting |
-| H.R. 5154; H.R. 4669 [S19] | Would mandate a per-authority report; a GAO study | Not enacted [V-me] |
+| FEMA recertification (required 2019) | Still "in the works" per ProPublica 2025 [S8]; no launch found since [V-1, V-me; none found in one web search by the fact-check, FC] | Public reporting |
+| H.R. 5154; H.R. 4669 [S19] | Would mandate an annual per-authority report on training, testing and exercises (not on live-alert use) [FC]; a GAO study of alerting effectiveness | Not enacted [V-me, FC]; live-alert use would stay unreported even if H.R. 5154 passed as introduced [INF] |
 | State maps (Colorado; a 9News county map) | State status | Colorado's page answered 403 today [S28, V-me]; 9News [SRO, V-2] |
-| **Commercial.** Alerting vendors; The Warn Room [S29] | Own customers' logs; paid evaluations | No cross-agency public figures [V-1] |
-| **Academic.** WarnText [S12] | Every non-weather message with ID, authority name and type, channel, language, counties | No authority table, and no rows for IDs that never sent, as of today's build; 1,208 downloads, 0 likes, 0 stars [V-me] |
+| **Commercial.** Alerting vendors; The Warn Room [S29] | Own customers' logs [INF]; training, consulting and evaluations [S29, FC] | No cross-agency public figures found by the first analyst [V-1]; not re-tested in the fact-check beyond three indirect searches, so this is weak [FC] |
+| **Academic.** WarnText [S12] | Every non-weather message with ID, authority name and type, channel, language, counties; its manifest states one national count, 1,269 authorities with real alerts [FC] | No authority table, and no rows for IDs that never sent, as of today's build; 1,208 downloads, 0 likes, 0 stars [V-me, FC] |
 | OK FireWarn [S14] | Oklahoma wildfire alerts; README says local alerts are relayed through state agencies | One state [V-me] |
 | Registered content audit [S26]; Albany group [S27] | Message content | Usage [V-1] |
-| **Independent.** NoVA Emergency Alert Atlas [S13] | Nine jurisdictions: senders, channels, languages, which local agencies sent only tests; method note describes a full national pull of 84,608 messages and state-relay handling | National table; 5 views and 4 downloads today [V-me] |
-| Phone Alert Atlas [S15] | National map of phone alerts since January 2025 | Per-authority use; single pull [V-2; live V-me] |
-| Viewers and pullers (426 code hits for the dataset name) | Display | Analysis [V-1]; no new entrant in today's searches [V-me] |
+| **Independent.** NoVA Emergency Alert Atlas [S13] | Nine jurisdictions: senders, channels, languages, which local agencies sent only tests; method note describes a national pull of every non-weather-service message (84,608 on 2026-12-11) and state-relay handling | National table; 5 views and 4 downloads today [V-me, FC] |
+| Phone Alert Atlas [S15] | National map of phone alerts since January 2025 | Per-authority use; single pull dated 2026-10-28 [V-2; live V-me, FC] |
+| Viewers and pullers (426 code hits for the dataset name on 2026-12-18; 427 today [FC]) | Display | Analysis [V-1]; no new entrant in today's searches [V-me]; none found by the fact-check (a repository created 2026-11-28 describes itself as a national alert dashboard with maps and email subscriptions; its description mentions no per-authority usage figures) [FC] |
 | **Newsrooms, nonprofits.** NBC, CBS, ProPublica; an accessibility audit [S25] | One event, state or theme | Reusable national table [V-me, V-2] |
 | **Non-U.S.** France, Spain, Netherlands | Official bodies publish activations or reach themselves | No independent atlas found [SRO, V-1, V-2] |
 
 ## 9. Differentiation
 
-Three things are not already public: cohort denominators from dated list copies; relay and identity resolution with a published error rate; and a phone-alert figure built to GAO's definition and checked on GAO's own window (246 IDs against GAO's 236 [V-R]; 258 under my looser rules [V-me]).
+Three things were not found in public sources: cohort denominators from dated list copies; relay and identity resolution with a published error rate; and a phone-alert figure built to GAO's definition and checked on GAO's own window (246 IDs against GAO's 236 [V-R]; 245 in the fact-check's recount on WarnText [FC]; 258 under my looser rules [V-me; not reproducible, FC]).
 
-Why others have not: WarnText is a message-level corpus for content research; newsrooms work one state at a time; FEMA has no mandate to report use; GAO has not been asked again.
+Why others have not [INF throughout; none of these reasons is documented]: WarnText is a message-level corpus for content research; the newsroom examples found work one event or one state at a time; no requirement that FEMA report use was found; no newer GAO usage figure was found, and the GAO study in H.R. 4669 is not enacted.
 
-What would stop them next month: nothing. WarnText could add the table in a day [V-R]. The Northern Virginia atlas's maker already holds the national pull [S13, V-me]. A newsroom with WarnText needs an afternoon. The only assets are care and being first, and both are perishable.
+What would stop them next month: nothing known [INF]. WarnText could probably add the table quickly, since a group-by on its tables already returns the counts [INF from V-R; the earlier "in a day" was an estimate, not a verified fact, FC]. The Northern Virginia atlas's method note says it already pulled every non-weather-service message nationally [S13, V-me, FC]. A newsroom with WarnText would need little time [INF]. The only assets are care and being first, and both are perishable.
 
 ## 10. Technical feasibility
 
-**Architecture.** Standard-library Python scripts pull non-weather records month by month (about 140 requests) into compressed JSON lines (17 MB), parse the list and its archived copies, and write CSV and JSON; the full analysis runs in 9 seconds on a laptop [V-R]. A scheduled job snapshots FEMA's list monthly. Output is static files on Zenodo and a repository. No database, no server.
+**Architecture.** Standard-library Python scripts pull non-weather records month by month (about 140 requests) into compressed JSON lines (17 MB), parse the list and its archived copies, and write CSV and JSON [V-R]; the analysis is said to run in about 9 seconds on a laptop [UNSOURCED: the run time is not stated in the replication package, FC]. A scheduled job snapshots FEMA's list monthly. Output is static files on Zenodo and a repository. No database, no server.
 
 **Hard parts.**
 - *Relay and identity resolution.* Generate candidates from sender names, county codes and polygons, then review by hand per state. This is the only hard step and it is clerical, not algorithmic.
@@ -136,7 +136,7 @@ What would stop them next month: nothing. WarnText could add the table in a day 
 - *Cohorts.* Report "first seen by" dates, since captures are irregular.
 - *Wording and privacy.* Drop sender addresses; no text of alerts about people.
 
-**Validation.** Yearly record counts equal the server's for all 15 years [V-R]. Agreement with WarnText on all 1,244 IDs under the event-code rule [V-R]. GAO's window reproduced within 5% (246 against 236) [V-R]. Separately written recount today: 909 with no record and 985 with no non-test-coded alert, both exact; 1,040 (46.6%) with no real alert and 1,105 of 2,184 (50.6%) with a non-missing-person phone alert under my own wording rules, against 1,058 and 1,076 [V-me]. Still missing: the hand audit.
+**Validation.** Yearly record counts equal the server's for all 15 years [V-R]. Agreement with WarnText on all 1,244 IDs under the event-code rule [V-R]. GAO's window reproduced within 5% (246 against 236) [V-R]. Separately written recount today: 909 with no record and 985 with no non-test-coded alert, both exact; 1,040 (46.6%) with no real alert and 1,105 of 2,184 (50.6%) with a non-missing-person phone alert under my own wording rules, against 1,058 and 1,076 [V-me; the scripts are outside the repository, so the 1,040, 1,105 and 258 could not be reproduced, FC]. Fact-check recount from WarnText 0.2.4 and FEMA's list as downloaded 2026-12-21: 909 and 985 exact; 1,055 with no Alert that WarnText does not code as a test; 1,077 of 2,184 (49.3%) with a non-test, non-missing-person phone alert; 245 IDs in GAO's window; 673 of 1,618 in the January 2022 cohort [FC]. The yearly counts for 2022 and 2025 match the server; the "15 of 15" claim rests on the replication's own output file [V-R]. Still missing: the hand audit.
 
 **Timeline at 10 to 15 hours a week.** The counting is done. Week 1: the 48-hour test. Week 2: full-text re-pull, relay register for ten states, county coverage table. Week 3: per-ID table, methods note, privacy pass. Week 4: upstream offer, two outside readers, release. Week 5: buffer. Then two to three hours a quarter.
 
