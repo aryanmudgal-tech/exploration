@@ -5,7 +5,7 @@ Checked on 2026-12-21. All sources were opened that day unless a line says other
 **Answer: NO. The gap is not real in EPA's holdings as a whole.** The size is blank in one EPA file and present in another.
 
 - In EPA's sewer overflow and bypass file, 0 of 1,357 Georgia events have a volume or a flow rate. That blank is complete, and it is not a one-day download fault.
-- EPA's ICIS-NPDES national data set, a separate public download, lists the same spills as "single-event violations". Their comment field states a quantity. Matched on permit and date, it supplies an amount for 1,020 of the 1,357 events (75 percent).
+- EPA's ICIS-NPDES national data set, a separate public download, lists the same spills as "single-event violations". Their comment field usually states a quantity. Matched on permit and date, it supplies an amount for 1,020 of the 1,357 events (75 percent).
 - Where Georgia's own list and EPA's comment both give an amount, the two numbers are identical on 174 of 184 permit-days.
 - The launch finding cannot be published as worded. A narrower one can (see "What this does to the launch finding").
 
@@ -55,7 +55,7 @@ The ICIS-NPDES data set has a table of single-event violations. EPA says such vi
 
 All VERIFIED [C1, C4]. "Own amount" means each violation row is used once. A separate recount in SQL gave the same 1,017 and 1,020.
 
-EPA's Envirofacts data service is a third public route to the same table. Of 12 violation rows sampled at random, it served 11, all with the same amount as the bulk file. Those rows were created 2 to 13 days after the spill. VERIFIED [C6].
+EPA's Envirofacts data service is a third public route to the same table. Of 12 violation rows sampled at random, it served 11, all with the same amount as the bulk file. Those rows were created 2 to 13 days after the spill. Several were updated later, so this does not prove the amount was there from the first day. VERIFIED [C6].
 
 ### 3. They are the state's numbers
 
@@ -116,7 +116,7 @@ Evidence for a mapping fault:
 - Georgia's reporting form asks for a discharge volume and a structure type [C14]. Both are blank in EPA's overflow file on all 1,357 events, although the free text for "other" structures arrives on 205.
 - The wet-weather flag is "N" on all 1,357 Georgia events, including all 69 with a weather-related cause. For EPA's own tool it is "Y" on 1,262 of 1,302 such events [C1].
 - Kentucky's volumes do arrive by the same route, so EPA's column works for it [C1].
-- EPA's published schema lets a report omit the whole volume block [C15]. EPA's guide says the receiving system accepts every file that passes the schema check and does not yet return a response file [C8]. An omission would therefore not be flagged (INFERENCE).
+- EPA's published schema lets a report omit the whole volume block [C15]. That part of the schema was last modified in June 2024, before Georgia's first event. EPA's guide says the receiving system accepts every file that passes the schema check and does not yet return a response file [C8]. An omission would therefore not be flagged (INFERENCE).
 
 **Still unknown:** which side drops the number. The state system may leave it out, or EPA's loading step may lose it. The submitted files are not public, so public sources cannot settle this. The evidence leans toward the sending side (INFERENCE).
 
@@ -134,7 +134,7 @@ Evidence for a mapping fault:
 
 ## Corrections to earlier notes in this repository
 
-- **"Arizona 0 of 33" should be 0 of 228.** The earlier count dropped 224 Arizona events because their requirement code is labelled "Anticipated bypass notice", although their report type is a standard event report. The 33 it kept were 29 extreme-event reports, which need no volume, and 4 bypass notices.
+- **"Arizona 0 of 33" should be 0 of 228.** The earlier count dropped 224 Arizona events because their requirement code is labelled "Anticipated bypass notice". By report type, 221 of them are standard event reports and 3 carry an unrecognised type code. The 33 it kept were 29 extreme-event reports, which need no volume, and 4 bypass notices.
 - **"19 of 1,433" should be 19 of 1,628**, and Georgia is 83 percent of that group, not 95 percent.
 - **The single-event violation table was not considered** in the earlier K10 notes.
 
@@ -151,6 +151,7 @@ Evidence for a mapping fault:
 - The eCFR site returned a CAPTCHA page. The rule was read in the 2025 printed edition on GovInfo instead.
 - GovInfo's API was over its shared limit and was not used.
 - One page on enviro.epa.gov was requested once, at the same moment as the robots.txt file that disallows it. It held no data and nothing from it is used.
+- The echo.epa.gov site asks for 10 seconds between requests. A final check that the links in this file respond made five small requests to it about 3 seconds apart, which was too fast. The data downloads kept to the 10 seconds.
 
 ## How to re-run
 
