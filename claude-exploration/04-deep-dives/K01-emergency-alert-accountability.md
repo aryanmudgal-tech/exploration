@@ -27,8 +27,8 @@ FEMA publishes which agencies are authorized to send alerts through its national
 - **GAO-20-294** (February 2020): the 17.2% figure; recommendation to the FCC on goals and measures listed "Open" in an Internet Archive capture of 2026-09-26 [S5; V-R, V-1]. gao.gov answered HTTP 403 today, so the status could not be re-read [V-me].
 - **CRS R48363, version 7** (2026-01-15): "It is unclear, given the available data, how many alerting authorities are trained in writing effective alerts and how many undergo regular training or exercises" [S6, V-me]. This is a footnote about training, not a request for usage counts.
 - **California State Auditor 2025-114** (2026-12-01): its alert recommendation asks the state emergency office to set, by June 2027, standards for verifying that phone alerts were sent. It does not ask for usage reporting [S7, V-me].
-- **ProPublica** (2025-08-28): at least 15 major disasters since 2016 with missing or late IPAWS alerts; the annual recertification Congress required in 2019 had not started; no dataset published [S8, V-me summary].
-- **NBC News** (2025-07): FEMA records showed no Kerr County IPAWS alert as the flood began [S9, V-1]; the archive cannot show messages on local opt-in systems. Re-run today: 39 archive records for 2025-07-04 05:00 to 16:00 UTC, every one naming Kerr County sent by the National Weather Service, the first at 06:14 UTC [S1, V-me].
+- **ProPublica** (2025-08-28): at least 15 major disasters since 2016 with missing or late IPAWS alerts; the annual recertification Congress required in 2019 was still being prepared, and FEMA said funding for it had not been approved; no dataset published [S8, V-me summary].
+- **NBC News** (2025-07): FEMA records showed no Kerr County IPAWS alert as the flood began [S9, V-1]; the archive cannot show messages on local opt-in systems. Re-run today: 39 archive records for 2025-07-04 05:00 to 16:00 UTC; the twelve that name Kerr County all came from the National Weather Service, the first at 06:14 UTC [S1, V-me].
 - **Congress:** H.R. 5154 (REACT Act, would require a FEMA report per authority): last action 2025-09-05, referred to subcommittee. H.R. 4669 (would require a GAO study): last action 2025-09-03, ordered reported [S19, V-me].
 - **FCC:** the July 2026 proposal contains no originator performance reporting [S20, V-1]. Today's notice extends carrier logging; logs go to the FCC, FEMA and emergency agencies, not the public; comments close 2027-02-19. The docket's newest filing is still the bureau's ruling of 2026-12-15 that shark attacks qualify for phone alerts [S20, V-me].
 - **Against:** in three rounds of searching, no testimony, letter, audit recommendation or issue asks for this table [V-1, V-2; none found today, V-me].
@@ -41,6 +41,8 @@ FEMA publishes which agencies are authorized to send alerts through its national
 4. Telephone the state to learn whether it relays alerts for counties.
 5. Request vendor logs and local records for channels outside IPAWS.
 6. Publish one event or one state. No reusable table results [S8, S10, S11].
+
+The steps are inferred from the methods those reports and the auditor describe [INF].
 
 State alert coordinators may see more in FEMA's login-only tools (not checked) [SPEC].
 
@@ -100,12 +102,12 @@ Not public: messages on opt-in vendor systems, carrier logs, practice messages, 
 | Actor | Covers | Leaves open |
 |---|---|---|
 | **Government.** FEMA list and adoption map [S3] | Authorization, monthly | Use [V-me] |
-| GAO (2020) [S5] | The 2019 usage figure | Any update |
+| GAO (2020) [S5] | The 2019 usage figure [V-R] | Any update |
 | FEMA recertification (required 2019) | Not launched per ProPublica 2025 [S8]; no launch found since [V-1, V-me] | Public reporting |
 | H.R. 5154; H.R. 4669 [S19] | Would mandate a per-authority report; a GAO study | Not enacted [V-me] |
 | State maps (Colorado; a 9News county map) | State status | Colorado's page answered 403 today [S28, V-me]; 9News [SRO, V-2] |
 | **Commercial.** Alerting vendors; The Warn Room [S29] | Own customers' logs; paid evaluations | No cross-agency public figures [V-1] |
-| **Academic.** WarnText [S12] | Every non-weather message with ID, authority name and type, channel, language, counties | No authority table or zero rows as of today's build; 1,208 downloads, 0 likes, 0 stars [V-me] |
+| **Academic.** WarnText [S12] | Every non-weather message with ID, authority name and type, channel, language, counties | No authority table, and no rows for IDs that never sent, as of today's build; 1,208 downloads, 0 likes, 0 stars [V-me] |
 | OK FireWarn [S14] | Oklahoma wildfire alerts; README says local alerts are relayed through state agencies | One state [V-me] |
 | Registered content audit [S26]; Albany group [S27] | Message content | Usage [V-1] |
 | **Independent.** NoVA Emergency Alert Atlas [S13] | Nine jurisdictions: senders, channels, languages, which local agencies sent only tests; method note describes a full national pull of 84,608 messages and state-relay handling | National table; 5 views and 4 downloads today [V-me] |
@@ -231,7 +233,7 @@ This is a context statistic that leans towards good news. The alarming version d
 3. Would you rather give the table to WarnText than own a site?
 4. Are you willing to put your name on a table that lists public agencies, and to handle corrections?
 5. Will you write to reporters and a CRS analyst yourself? Without that, adoption is nil.
-6. Does your employer have any tie to alerting vendors, carriers or emergency management?
+6. Is there any conflict of interest (alerting vendors, carriers, emergency management) that would affect publishing this?
 
 ## Source key
 
@@ -265,3 +267,5 @@ This is a context statistic that leans towards good news. The alarming version d
 - S28 https://dhsem.colorado.gov/emergency-management/ipaws/ipaws-alerting-authority-process
 - S29 https://www.thewarnroom.com/
 - Replication tables and scripts: `../05-validation/K01-emergency-alert-accountability/`. Today's recount scripts are kept outside the repository.
+
+Not checked today: GAO's recommendation status (403); FEMA's login-only portal; Colorado's state page (403); the contents of FCC docket comments; whether newsrooms keep private pipelines; the Iowa Environmental Mesonet (timeouts). Today's searches for a published national count or a new official report (two web searches, five GitHub searches, OpenAlex, Zenodo) returned nothing new.
