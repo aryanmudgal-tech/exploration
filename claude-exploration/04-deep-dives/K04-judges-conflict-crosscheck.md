@@ -16,7 +16,7 @@ Date: 2026-12-21. Fact-checked the same day by an independent reviewer; correcti
 
 ## 1. The problem
 
-The Courthouse Ethics and Transparency Act of 13 May 2022 told the judiciary to put judges' financial disclosure reports online within 90 days of the date each report is required to be filed, "in a full-text searchable, sortable, and downloadable format" [S7, V-R, V-fc]. What exists is a portal offering "downloadable electronic copies" of reports [S5, V-fc]. It asks for name, occupation and address at every visit, states that the request is a public record, and runs a CAPTCHA at registration [S5, V-me, V-R]. Fix the Court's post describes searching a company name there and getting hits inside reports, which implies full-text search [S1, V-me; INF]. No analyst has seen its result screens, so whether they sort is unknown. No structured table of holdings for report years 2021-2025 was found by three analysts [V-1, V-2, V-R] or by the fact-checker's searches on 21 December. What was found is hand-compiled sheets: the two in S2, and a 2023 Fix the Court sheet summarising transactions of 106 Article III judges, last updated May 2023 [V-fc].
+The Courthouse Ethics and Transparency Act of 13 May 2022 told the judiciary to put judges' financial disclosure reports online within 90 days of the date each report is required to be filed, "in a full-text searchable, sortable, and downloadable format" [S7, V-R, V-fc]. What exists is a portal offering "downloadable electronic copies" of reports [S5, V-fc]. It asks for name, occupation and address at every visit, states that the request is a public record, and runs a CAPTCHA at registration [S5, V-me, V-R]. Fix the Court's post describes searching a company name there and getting hits inside reports, which implies full-text search [S1, V-me; INF]. No analyst has seen its result screens, so whether they sort is unknown. No structured table of holdings for report years 2021-2025 was found by three analysts [V-1, V-2, V-R] or by the fact-checker's searches on 21 December. What was found is hand-compiled sheets: the two in S2, and a 2023 public sheet, apparently Fix the Court's [INF from its notes], summarising transactions of 106 Article III judges and last updated May 2023 [V-fc, F1].
 
 **Example.** On 9 December 2026 Fix the Court published a count of judges who listed one technology stock in their 2025 reports. Its note says a portal search for the company returned 270 hits, many of them false (a misspelt word, shares sold mid-year), that only 2,040 of about 2,200 required reports were posted, and that the count of 199 is therefore a minimum. The same post describes a staff member downloading 50 judges' transaction reports (160 transactions) and links a sheet tabulating them [S1, V-me, V-fc]; that the tabulation was done by hand is an inference. 
 
@@ -378,7 +378,7 @@ Independent check on 2026-12-21. Every source named below was opened that day by
 
 **Claims that nobody does something: fresh searches and what they found.**
 
-- *No structured table of holdings for report years 2021-2025.* Channels: two web searches (structured or downloadable judge disclosure data for 2022-2025; parsed datasets of judges' transaction reports), seven GitHub repository searches, four GitHub code searches (portal host name, form heading, mirror host name, watchdog file pattern), Hacker News (3), Zenodo, Harvard Dataverse, Hugging Face (2) and OpenAlex. No structured 2021-2025 table was found. Nearest items: a 2023 Fix the Court sheet summarising transactions of 106 Article III judges, compiled by hand and last updated May 2023; a DuckDB repackaging of the CourtListener files; a civic-platform repository whose test fixtures refer to trades read from Supreme Court justices' annual reports; a quantitative-trading repository that only cites the portal as a source. None covers circuit or district judges' holdings for 2021-2025.
+- *No structured table of holdings for report years 2021-2025.* Channels: two web searches (structured or downloadable judge disclosure data for 2022-2025; parsed datasets of judges' transaction reports), seven GitHub repository searches, four GitHub code searches (portal host name, form heading, mirror host name, watchdog file pattern), Hacker News (3), Zenodo, Harvard Dataverse, Hugging Face (2) and OpenAlex. No structured 2021-2025 table was found. Nearest items: a 2023 public sheet, apparently Fix the Court's, summarising transactions of 106 Article III judges and last updated May 2023 [F1]; a DuckDB repackaging of the CourtListener files [F2]; a civic-platform repository whose test fixtures refer to trades read from Supreme Court justices' annual reports [F3]; a quantitative-trading repository that only cites the portal as a source. None covers circuit or district judges' holdings for 2021-2025.
 - *No measurement of holdings-to-case overlaps for any year after 2021.* One web search for 2023-2026 analyses returned the 2014 and 2021 studies and the April 2026 Louisiana report, which covers one region and one set of cases. OpenAlex returned nothing relevant from 2024 onward. No counterexample found.
 - *No parser for the current forms in open source.* Covered by the GitHub searches above. No counterexample found.
 - *No GAO audit of conflict screening.* One Firecrawl search. No counterexample found; see row 33.
@@ -386,10 +386,22 @@ Independent check on 2026-12-21. Every source named below was opened that day by
 
 Search counts for the fact-check: WebSearch 3 (standard); Firecrawl 1; GitHub 14 searches (7 repository, 5 code, 2 issue) plus about 15 direct reads; Hacker News 3; Zenodo 1; Dataverse 1; Hugging Face 2; OpenAlex 2; Crossref 1; Internet Archive 1. Refusals recorded and not worked around: gao.gov (403), the bill-status API (429).
 
+Additional sources opened by the fact-checker on 2026-12-21 (not in the source key):
+
+- F1 https://docs.google.com/spreadsheets/d/1cimePh8pC8cQECTQoW6-5gdYn1WAnXLI-LCosjFxphs
+- F2 https://github.com/ian-nason/courtlistener-database
+- F3 https://github.com/ThePillory/thepillory-web (file `workers/sync/test/scotus.test.mjs`)
+- F4 https://fixthecourt.com/robots.txt ; https://thirdbranch.icu/robots.txt ; https://pub.jefs.uscourts.gov/robots.txt
+- F5 https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-partI-chap21-sec455.htm
+- F6 https://api.crossref.org/works/10.1016/j.jacceco.2026.101949
+- F7 Transactions sheet linked from S1: https://docs.google.com/spreadsheets/d/1IEcjwoNeg3OqIoXNe_hAHBH9uEpqqmZL7Buev0TBPfQ
+- F8 The thirteen circuit pages linked from https://fixthecourt.com/cca-fdrs/
+- F9 https://api.github.com/repos/freelawproject/courtlistener/issues/1867 , /2295 and /2682 (comments of 2026-12-18)
+
 **Residual concerns.**
 
 1. The probe's "15% missed" figure comes from one unusual report: 348 of the 380 missed rows are in a single file. It shows that silent loss happens; it is not an estimate of a typical loss rate across circuits.
-2. The count of 237 reports for 2025, the 13% missing share and the "about 237 files" in the 48-hour test are mid-November figures from the watchdog's tracker. Its pages list more files now for at least two circuits, and one circuit's file names carry no year, so the present total for 2025 was not established.
+2. The count of 237 reports for 2025, the 13% missing share and the file count in the 48-hour test are mid-November figures from the watchdog's tracker. Its pages list more files now for at least two circuits, and one circuit's file names carry no year, so the present total for 2025 was not established.
 3. The Journal's findings are verified only through the ABA Journal summary and the Chief Justice's report; the Journal's own articles were not opened by any reviewer.
 4. The accounting paper's sample period, the status of H.R. 11236 after 9 December and the 2004 GAO report rest on search results or on the analyst's earlier read, because the sources refused or rate-limited direct requests.
 5. Nobody has seen the portal's search and download screens, so the 100-file batch limit, sorting and the form of downloads are second-hand (Free Law Project, 2024; Fix the Court, 2026).
