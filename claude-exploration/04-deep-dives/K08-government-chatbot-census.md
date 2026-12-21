@@ -2,7 +2,7 @@
 
 Analysis date: 2026-12-21. No chatbot was messaged, no widget was opened, nobody was contacted, and no local government is named here.
 
-> **Summary.** The "census of chatbots on 17,000 .gov domains" did not hold up under two reviews and a replication. What stands is a single-state data release: find every Texas state and local government website that shows the public an automated chat assistant, record what the first screen says without sending a message, and collect every "AI System Facts" notice that Texas law has required those governments to post since 2025. The state's IT department wrote the notice form (April 2026) and says notices need not be submitted to it; no list of them was found. A check made today found a home-page link to such a notice on 2 of 35 Texas government home pages that load web-chat vendor code; that is a count of where a link was seen, not a finding about any government's compliance.
+> **Summary.** The "census of chatbots on 17,000 .gov domains" did not hold up under two reviews and a replication. What stands is a single-state data release: find every Texas state and local government website that shows the public an automated chat assistant, record what the first screen says without sending a message, and collect every "AI System Facts" notice, the standard public notice Texas law has required since 2025 wherever a government runs public-facing AI. The state's IT department wrote the notice form (April 2026) and says notices need not be submitted to it; no list of them was found. A check made today found a home-page link to such a notice on 2 of 35 Texas government home pages that load web-chat vendor code; that is a count of where a link was seen, not a finding about any government's compliance.
 >
 > **Verdict: worth a 48-hour test first.** If the test passes, this is a 6-to-8-week data release (about 80 to 100 hours) with an optional quarterly refresh. It is not a project that fills months of evenings, and it will not demonstrate hard engineering.
 >
@@ -11,34 +11,33 @@ Analysis date: 2026-12-21. No chatbot was messaged, no widget was opened, nobody
 **Labels.** V-T = opened or computed by me today (2026-12-21). V-R = replication analyst, 2026-12-18. V-2 = second reviewer, 2026-12-18. V-1 = first reviewer, 2026-12-18. V-S = discovery scout, 2026-12-18. INF = inference. SPEC = speculation.
 
 **Sources (cited as [S#]).**
-[S1] Texas SB 1964, enrolled: https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01964F.htm ; history: https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1964
-[S2] Texas HB 149 (TRAIGA), enrolled: https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm
-[S3] DIR, AI Templates and Resources: https://dir.texas.gov/ai-templates-and-resources
-[S4] DIR, AI System Facts template: https://dir.texas.gov/resource-library-item/ai-system-facts
-[S5] DIR, notice for its own chatbot: https://dir.texas.gov/resource-library-item/ai-notice
-[S6] Texas.gov notice: https://www.texas.gov/ai-notice ; Texas Regulatory Efficiency Office notice: https://efficiency.texas.gov/ai-notice ; Texas Commission on the Arts notice: https://www.arts.texas.gov/ai-notice/
-[S7] Industry Insider Texas, 2026-07-17: https://insider.govtech.com/texas/news/dir-chatbot-notice-offers-look-at-ai-disclosure-expectations
-[S8] Texas HB 585 (90R), introduced: https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00585I.htm
-[S9] Texas HB 605 (90R), introduced: https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00605I.htm
-[S10] Texas Legislative Council, dates of interest: https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
-[S11] Texas Attorney General, Consumer AI Rights: https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights
-[S12] CISA .gov registry: https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv
-[S13] GSA Site Scanning file: https://api.gsa.gov/technology/site-scanning/data/site-scanning-latest.csv ; documentation: https://github.com/GSA/site-scanning-documentation
-[S14] OMB 2025 federal AI inventory: https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory
-[S15] Census Bureau, 2022 Government Units Listing: https://www2.census.gov/programs-surveys/gus/datasets/2022/govt_units_2022.ZIP
-[S16] Texas State Library, agencies list: https://www.tsl.texas.gov/apps/lrs/agencies/index.html
-[S17] Codint, Dutch municipal chatbot study: https://codint.nl/onderzoek/chatbot-gemeenten/
-[S18] Stanford RegLab, "Evaluation as Due Process": https://dho.stanford.edu/wp-content/uploads/ALR.pdf ; issue brief: https://hai.stanford.edu/assets/files/hai-reglab-issue-brief-blueprint-for-evaluating-ai-public-administration.pdf
-[S19] Route Fifty commentary, 2026-03-18: https://www.route-fifty.com/artificial-intelligence/2026/03/i-tested-3-city-ai-chatbots-heres-what-they-actually-do/412202/
-[S20] Governing, 2026-08-03: https://www.governing.com/artificial-intelligence/the-first-step-to-governing-ai-finding-it
-[S21] NYCPA news item on a TIGTA audit, 2026-06-24: https://nysscpa.org/news/7290825-irs-chatbots-under-scrutiny-after-audit-finds-accuracy-and-oversight-concerns-2026-06-24
-[S22] California SB 896, chaptered text (archive copy of 2026-08-08): http://web.archive.org/web/20260808020233/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB896
-[S23] Executive order of December 2025: https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence
-[S24] HTTP Archive technology list: https://cdn.httparchive.org/v1/technologies?category=Live%20chat
-[S25] Risk Meridian, Texas public-sector AI compliance product: https://riskmeridian.com/solutions/government
-[S26] UC Irvine announcement: https://research.uci.edu/?p=35282
-[S27] Socrata catalogue search: https://api.us.socrata.com/api/catalog/v1?domains=data.texas.gov&q=artificial%20intelligence&only=datasets
-[S28] Replication package: `05-validation/K08-government-chatbot-census/README.md`
+- [S1] Texas SB 1964, enrolled: https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01964F.htm ; history: https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1964
+- [S2] Texas HB 149 (TRAIGA), enrolled: https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm
+- [S3] DIR, AI Templates and Resources: https://dir.texas.gov/ai-templates-and-resources
+- [S4] DIR, AI System Facts template: https://dir.texas.gov/resource-library-item/ai-system-facts
+- [S5] DIR, notice for its own chatbot: https://dir.texas.gov/resource-library-item/ai-notice
+- [S6] Texas.gov notice: https://www.texas.gov/ai-notice ; Texas Regulatory Efficiency Office notice: https://efficiency.texas.gov/ai-notice ; Texas Commission on the Arts notice: https://www.arts.texas.gov/ai-notice/
+- [S7] Industry Insider Texas, 2026-07-17: https://insider.govtech.com/texas/news/dir-chatbot-notice-offers-look-at-ai-disclosure-expectations
+- [S8] Texas HB 585 (90R), introduced: https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00585I.htm
+- [S9] Texas HB 605 (90R), introduced: https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00605I.htm
+- [S10] Texas Legislative Council, dates of interest: https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
+- [S11] Texas Attorney General, Consumer AI Rights: https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights
+- [S12] CISA .gov registry: https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv
+- [S13] GSA Site Scanning file: https://api.gsa.gov/technology/site-scanning/data/site-scanning-latest.csv ; documentation: https://github.com/GSA/site-scanning-documentation
+- [S15] Census Bureau, 2022 Government Units Listing: https://www2.census.gov/programs-surveys/gus/datasets/2022/govt_units_2022.ZIP
+- [S16] Texas State Library, agencies list: https://www.tsl.texas.gov/apps/lrs/agencies/index.html
+- [S17] Codint, Dutch municipal chatbot study: https://codint.nl/onderzoek/chatbot-gemeenten/
+- [S18] Stanford RegLab, "Evaluation as Due Process": https://dho.stanford.edu/wp-content/uploads/ALR.pdf ; issue brief: https://hai.stanford.edu/assets/files/hai-reglab-issue-brief-blueprint-for-evaluating-ai-public-administration.pdf
+- [S19] Route Fifty commentary, 2026-03-18: https://www.route-fifty.com/artificial-intelligence/2026/03/i-tested-3-city-ai-chatbots-heres-what-they-actually-do/412202/
+- [S20] Governing, 2026-08-03: https://www.governing.com/artificial-intelligence/the-first-step-to-governing-ai-finding-it
+- [S21] NYCPA news item on a TIGTA audit, 2026-06-24: https://nysscpa.org/news/7290825-irs-chatbots-under-scrutiny-after-audit-finds-accuracy-and-oversight-concerns-2026-06-24
+- [S22] California SB 896, chaptered text (archive copy of 2026-08-08): http://web.archive.org/web/20260808020233/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB896
+- [S23] Executive order of December 2025: https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence
+- [S24] HTTP Archive technology list: https://cdn.httparchive.org/v1/technologies?category=Live%20chat
+- [S25] Risk Meridian, Texas public-sector AI compliance product: https://riskmeridian.com/solutions/government
+- [S26] UC Irvine announcement: https://research.uci.edu/?p=35282
+- [S27] Socrata catalogue search: https://api.us.socrata.com/api/catalog/v1?domains=data.texas.gov&q=artificial%20intelligence&only=datasets
+- [S28] Replication package: `05-validation/K08-government-chatbot-census/README.md`
 
 ## 1. The problem
 
@@ -66,8 +65,7 @@ Nobody was found asking for a census or an index of notices [V-2; my searches to
 2. DIR collects an inventory of each state agency's AI systems [S1, V-T]. No AI dataset appears on the Texas open data portal [S27, V-T: zero results].
 3. The Attorney General runs a complaint page; enforcement starts from reports and complaints [S1, S11, V-T].
 4. Researchers build a list by hand for one program or region, use it once and move on [S18, V-R].
-5. Reporters work from launch announcements, one bot at a time [V-2].
-6. Associations and vendors estimate adoption from surveys of officials [V-2, seen in search results only].
+5. Reporters work from launch announcements; associations and vendors rely on surveys of officials [V-2].
 
 ## 4. The bottleneck
 
@@ -90,7 +88,7 @@ A methods note gives the notice search procedure and hand-checked error rates. A
 
 **After six months.** Two more quarterly snapshots showing notices and assistants that appeared or disappeared; Texas cities and counties not on .gov; optionally California state-agency sites against Government Code 11549.66, which requires a prominent generative-AI disclaimer and information on reaching a human employee [S22, V-T]; the national .gov static sweep released only as an unvalidated sampling frame [V-2].
 
-**Deliberately not done.** No message to any bot. No accuracy testing. No legal conclusion; the wording is "not found by this procedure on this date". No "AI" label unless the government, its notice or the vendor says so. No inventory comparison: the replication found that claim unsupportable [S28, V-R]. No chat endpoints published. No phone, text-message or app-only assistants.
+**Deliberately not done.** No message to any bot. No accuracy testing. No legal conclusion; the wording is "not found by this procedure on this date". No "AI" label unless the government, its notice or the vendor says so. No comparison with AI inventories: the federal one has no website field and the replication found the claim unsupportable [S28, V-R]. No chat endpoints published. No phone, text-message or app-only assistants.
 
 ## 6. Target users
 
@@ -110,9 +108,7 @@ A methods note gives the notice search procedure and hand-checked error rates. A
 | Census 2022 Government Units Listing [S15] | 11.5 MB zip, XLSX; 2022 | Public; web addresses are four years old | V-T: Texas has 254 counties and 1,223 municipalities; a web address is listed for 167 and 710 |
 | DIR form and example notices [S4, S5, S6] | Web pages, PDF, DOCX | Public | V-T |
 | Texas home pages | 699 domains requested 2026-12-18 by an earlier, interrupted run using the replication's polite fetcher; 544 returned HTML | robots.txt obeyed; refusals recorded | V-T: detection re-run on the saved pages; 38 pages re-requested today |
-| GSA Site Scanning [S13] | 42.5 MB CSV; daily; 29,760 rows | Federal sites only | V-R; file still refreshed 2026-12-21 [V-T] |
-| OMB 2025 AI inventory [S14] | 3.1 MB CSV; 3,611 rows; last pushed 2026-05-14 | No website field | V-R; V-T for date |
-| HTTP Archive [S24] | 94 live-chat products; monthly | Lacks government-niche vendors | V-R; V-T for list length |
+| GSA Site Scanning [S13] | 42.5 MB CSV; daily; 29,760 rows | Federal sites only; by-product, not needed for Texas | V-R; file refreshed 2026-12-21 [V-T] |
 
 **Texas static pass (V-T, recomputed from the 2026-12-18 pages).** Of 544 home pages, 31 embed web-chat vendor code (5.7%, interval 4.0 to 8.0%), on 27 distinct hosts; 26 from vendors that market an AI chatbot; 26 carry a text-message prompt; 36 mention chat wording with no known vendor signature. Of 114 state-agency home pages, 7 embed web-chat vendor code. These are lower bounds on vendor code, not counts of chatbots.
 
@@ -126,7 +122,7 @@ A methods note gives the notice search procedure and hand-checked error rates. A
 | Texas Attorney General [S11, V-T] | Complaint page | No proactive survey found |
 | HB 605, HB 585 [S8, S9, V-T] | Proposed registry and home-page statement | Not enacted; state agencies only; September 2027 at the earliest |
 | Risk Meridian [S25, V-T] | Paid compliance tool with a notice generator | Internal tool; no public index |
-| GSA Site Scanning [S13, V-R] | Third-party services on federal home pages | No chat label; no state or local sites |
+| GSA Site Scanning [S13, V-R] | Third-party services on federal home pages | No chat label; no state or local sites. The federal slice is a short script, not a project |
 | HTTP Archive [S24, V-R] | Generic chat-vendor detection | No first screen; misses government vendors |
 | Stanford RegLab [S18, V-R] | 25-state manual audit of one programme | No list; no notices. Publications page shows no census [V-T] |
 | UC Irvine-led project [S26, V-R via an aggregator copy] | Evaluation protocols for city chatbots | Not a census |
@@ -135,8 +131,6 @@ A methods note gives the notice search procedure and hand-checked error rates. A
 | StateScoop 2024 snapshot; Route Fifty test [V-1] | Descriptive one-offs | Not systematic |
 | Granicus, CivicPulse, NACo surveys [V-2, search results only] | Self-reported adoption | No site-level facts |
 | Open source [V-1, V-2, V-T] | Nothing: 34 GitHub searches across three reviews; a code search for "AI System Facts" returned 0 today | |
-
-Near miss: the federal slice is "a short script over GSA's file, not a project" [S28, V-R].
 
 Changes since 2026-12-18 (V-T): none that matter. No new U.S. census, audit or notice list was found (four web searches, two Firecrawl searches, four GitHub searches, Hacker News); both Texas bills still show "Filed".
 
@@ -208,13 +202,11 @@ The DIR check (2) comes before any press contact, so that errors surface private
 - SB 1964 signed 2025-06-20, effective 2025-09-01; the second reviewer had left this open [S1, V-T].
 - Texas: 31 of 544 home pages with web-chat vendor code on 2026-12-18; today 2 of 35 with a home-page notice link, and at least 2 further hosts with a notice elsewhere [V-T].
 - National sample: 7 of 229 home pages with web-chat vendor code (3.1%, interval 1.5 to 6.2%); static recall 74% [S28, V-R].
-- The federal count depends on definition: 22 to 37 base domains [S28, V-R].
 - The December 2025 order's preemption proposal excludes state government use of AI [S23, V-2]. One search today found no enacted federal preemption; this was not checked exhaustively.
 
 **Inferences.**
 - Texas has roughly 30 to 60 government sites with an automated web assistant, counting rendering losses and non-.gov sites.
 - Most local governments with a vendor chatbot do not link a notice from the home page; the share with no notice anywhere is unknown.
-- The finding is more likely to interest Texas and trade press than national press.
 
 **Speculation.**
 - Opening a widget may start a vendor session the government pays for (raised by the second reviewer).
