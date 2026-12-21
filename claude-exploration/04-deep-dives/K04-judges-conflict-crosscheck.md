@@ -10,13 +10,13 @@ Date: 2026-12-21. Labels: **[V-me]** VERIFIED, opened or computed by this analys
 >
 > **Scores.** Impact 2, gap 3, recognition 2, adoption 3, sophistication 2, feasibility 5.
 >
-> **New today.** A 150-line probe parsed 37 reports for 2025 in an afternoon, so the parser is days of work, not weeks. A plain text search reproduced the watchdog's published single-stock list for two circuits, so the proposed success test is too easy. The same probe silently dropped 15% of rows while its own consistency check passed, so validation is the real work. Nothing in the official or competitor picture changed between 18 and 21 December.
+> **New today.** A 160-line probe parsed 37 reports for 2025 after about an hour of work, so the parser is days of work, not weeks. A plain text search reproduced the watchdog's published single-stock list for two circuits, so the proposed success test is too easy. The same probe silently dropped 15% of rows while its own consistency check passed, so validation is the real work. Nothing in the official or competitor picture changed between 18 and 21 December.
 
 ## 1. The problem
 
 The Courthouse Ethics and Transparency Act of 13 May 2022 told the judiciary to put judges' financial disclosure reports online within 90 days of filing "in a full-text searchable, sortable, and downloadable format" [S7, V-R]. What exists is a portal of PDF files. It asks for name, occupation and address at every visit, states that the request is a public record, and runs a CAPTCHA at registration [S5, V-me]. Fix the Court reports that it has full-text search [S1, V-me]. No analyst has seen its result screens, so whether they sort is unknown. No structured table of holdings for report years 2021-2025 was found by three analysts [V-1, V-2, V-R].
 
-**Example.** On 9 December 2026 Fix the Court published a count of judges who listed one technology stock in their 2025 reports. Its note says a portal search for the company returned 270 hits, many of them false (a misspelt word, shares sold mid-year), that only 2,040 of about 2,200 required reports were posted, and that the count is therefore "at least 199". The same post describes a staff member downloading 50 judges' transaction reports (160 transactions) to tabulate them by hand [S1, V-me]. That is the workflow in late 2026: search, open PDFs, type into a spreadsheet.
+**Example.** On 9 December 2026 Fix the Court published a count of judges who listed one technology stock in their 2025 reports. Its note says a portal search for the company returned 270 hits, many of them false (a misspelt word, shares sold mid-year), that only 2,040 of about 2,200 required reports were posted, and that the count of 199 is therefore a minimum. The same post describes a staff member downloading 50 judges' transaction reports (160 transactions) to tabulate them by hand [S1, V-me]. That is the workflow in late 2026.
 
 The original problem was larger: in 2021 the Wall Street Journal reported that 131 judges had heard 685 cases involving companies in which they or their families held stock, from disclosures for 2010-2018 [S10, V-1]. No comparable measurement exists for any year after 2021 [V-R].
 
@@ -33,11 +33,11 @@ The original problem was larger: in 2021 the Wall Street Journal reported that 1
 | Center for Public Integrity | Three years of reports for 255 of 258 appellate judges, searched by hand: 24 cases where a judge reported stock in a company before the court | 2014-04-28 | S11 V-me |
 | Newsrooms | Hand reviews: Louisiana coastal cases (April 2026), a Maryland case (Nov 2026), posting compliance (2023) | 2023-2026 | S25, S26, S30 V-1 |
 | GAO | One 2018 report on redaction reporting; no audit of conflict screening found | 2018 | S31 SRO |
-| ProPublica | Reported that the Administrative Office's disclosure staff was about a dozen people for 4,000-plus reports a year | undated | S32 SRO |
+| ProPublica | Reported about a dozen disclosure staff at the Administrative Office in 2022 for 4,000-plus reports a year | not checked | S32 SRO |
 
 ## 3. Existing workflow
 
-Inside the courts [S19, V-1]: each judge keeps a recusal list; case-management software compares it with party names; judges certify twice a year; chief judges report to circuit councils. None of it is public.
+Inside the courts [S19, V-1]: each judge keeps a recusal list; case-management software compares it with party names; chief judges report to circuit councils. None of it is public.
 
 Outside the courts [S1, S5 V-me; S24, S27 V-1, V-2]:
 1. Register on the portal for the session (identity fields, public-record notice, CAPTCHA).
@@ -63,7 +63,7 @@ Steps 5 and 6 are slow for a different reason, and software does not remove it. 
 
 Row-level fields: report id, judge id (CourtListener person id), court, report year, form layout, row id, parent row id, raw description, holding class (equity, fund, account, bond, insurance, other, unclassified), normalized issuer with ticker, income range, year-end value range (empty when none is reported), value method; per transaction: type, date, value range; provenance: source URL, file hash, page, parser version, hand-checked flag.
 
-The row-level table with judge identifiers goes first to the two organizations in section 11 and is opened only after their review. This is friction, not protection, since anyone can run the code on the same public files; see section 19.
+The row-level table with judge identifiers goes first to the two organizations in section 11 and is opened only after their review. This is friction, not protection: anyone can run the code on the same files (section 19).
 
 **After six months, only with a partner.** District judges if a partner supplies files; transaction reports; a private list of candidate overlaps for the partner under the replication's definitions [S29]. Cadence: once a year, in December, after the November posting date.
 
@@ -79,7 +79,7 @@ The row-level table with judge identifiers goes first to the two organizations i
 | Empirical legal scholars | Extend pre-2021 samples; need stable ids and versioned releases |
 | Congressional judiciary staff | Cite ownership shares when scoping a stock ban |
 
-None of them has asked for this [V-2].
+No request from any of them was found [V-2].
 
 ## 7. Available data
 
@@ -101,9 +101,9 @@ None of them has asked for this [V-2].
 | Judiciary screening software and policy [S19] | Prevention inside courts | No public audit |
 | Supreme Court recusal software [S21, V-1] | Nine justices since March 2026 | Lower courts |
 | Judiciary portal [S5] | Official PDFs, full-text search | Structured data; identity requirement |
-| Fix the Court [S1-S4] | Circuit PDFs, hand lists, posting tracker; says district judges are a "maybe" for next year; no new post since 14 Dec [S35, V-me] | Structured data, all-issuer counts, validation |
+| Fix the Court [S1-S4] | Circuit PDFs, hand lists, posting tracker; says district judges are only a possibility for next year [V-2, V-me]; no post after 14 Dec in its feed [S35, V-me] | Structured data, all-issuer counts, validation |
 | ThirdBranch [S15, S16] | Open mirror; a November write-up states a plan for automated cross-referencing of cases and disclosed interests [V-2] | No flags or structured data on the site today [V-me] |
-| Free Law Project [S13, S14] | Structured data to 2020, used by the Journal | 2021 onward; put disclosure pages behind login in 2026 citing threats to judges [V-2]. Three old disclosure issues were commented on 18 Dec by a contributor who commented on 55 issues that week: backlog cleanup, not a restart [V-me, INF] |
+| Free Law Project [S13, S14] | Structured data to 2020, used by the Journal | 2021 onward; put disclosure pages behind login in 2026 citing threats to judges [V-2]. Three old disclosure issues received comments on 18 Dec from one contributor account that has commented on 55 recently updated issues across the repository: backlog cleanup, not a restart [V-me, INF] |
 | Wall Street Journal 2021 [S10, S24] | The benchmark study; three reporters, about a year | One-off |
 | Center for Public Integrity 2014 [S11] | The same circuit-judge scope, by hand | One-off; twelve years old |
 | Academic [S22] | Holdings linked to case outcomes, cases to 2021 [SRO for the abstract] | No public dataset found; later years |
@@ -116,13 +116,13 @@ None of them has asked for this [V-2].
 
 - **Different in three ways.** Published error rates from a hand-labelled sample; every row linked to a page of a public file; neutral scope (what reports state, no flags).
 - **Why others have not.** Free Law Project has no funding for it and has reduced exposure of this data. Fix the Court's advocacy needs counts, which search and spreadsheets supply. The mirror's operators have announced flagging, not validation. The statute removes commercial incentive.
-- **What stops them next month.** Nothing. Today's probe shows a competent developer can reproduce the parser in a week. The only durable assets are the validation set and being first with a neutral method. This is a thin position and should be treated as one.
+- **What stops them next month.** Nothing. Today's probe shows a competent developer can reproduce the parser in a week. The only durable assets are the validation set and being first with a neutral method. The position is thin.
 
 ## 10. Technical feasibility
 
-**Architecture.** Polite fetch of public PDFs (10-second delay) to local disk with hashes; `pdftotext -layout`; layout detector (the 2025 form is produced by one PDF library; 2021-2024 uses letter codes [V-R, V-me]); row parser per layout; holding classifier; issuer normalizer; SQLite and CSV outputs; static site. Storage under 1 GB; a laptop is enough.
+**Architecture.** Polite fetch of public PDFs (10-second delay) to local disk with hashes; `pdftotext -layout`; layout detector (the 2025 form is produced by one PDF library; 2021-2024 uses letter codes [V-R, V-me]); row parser per layout; holding classifier; issuer normalizer; SQLite and CSV outputs; static site. Under 1 GB; a laptop suffices.
 
-**Probe run today [V-me].** A 150-line script on 37 reports for 2025 (10 First Circuit, 27 Second Circuit) captured 2,115 rows and 1,547 transactions, with no empty descriptions. It also missed 380 rows (15.2%) in three reports where nested rows carry letter-only identifiers, 348 of them in one report, while its row-number continuity check reported zero breaks. One of five reports holding the test issuer was lost this way at row level.
+**Probe run today [V-me].** A 160-line script on 37 reports for 2025 (10 First Circuit, 27 Second Circuit) captured 2,115 rows and 1,547 transactions, with no empty descriptions. It also missed 380 rows (15.2%) in three reports where nested rows carry letter-only identifiers, 348 of them in one report, while its row-number continuity check reported zero breaks. One of five reports holding the test issuer was lost this way at row level.
 
 **Hard parts and answers.**
 1. Silent row loss from layout variants: count identifier-like lines independently of the parser and fail the file on any difference.
@@ -157,7 +157,7 @@ Plan only; nobody has been contacted.
 4. **Authors of the 2026 accounting paper and one recusal scholar.** Artifact: codebook and versioned files.
 5. **Judiciary committee staff working on stock-ban bills.** Artifact: a one-page table of ownership shares by judge type.
 
-Order matters: 1 and 2 decide whether stage 2 exists; 3 to 5 follow only after a release.
+Organizations 1 and 2 decide whether stage 2 exists; 3 to 5 follow a release.
 
 ## 12. Public demonstration
 
@@ -176,7 +176,7 @@ Order matters: 1 and 2 decide whether stage 2 exists; 3 to 5 follow only after a
 
 ## 14. Failure conditions
 
-- By 10 January 2027: the 48-hour test fails (section 17). Stop.
+- By 10 January 2027: the technical thresholds of the 48-hour test (section 17) are missed. Stop.
 - By 31 January 2027: no reply from either organization within 14 days of seeing the artifact. Publish what exists, archive, do not start stage 2.
 - Before release: Fix the Court or Free Law Project publishes structured 2021-2025 holdings. Offer the parser upstream and stop.
 - At any time: automated conflict flags appear on a public site built from similar data and both organizations decline association. Withhold the row-level table.
@@ -187,8 +187,8 @@ Order matters: 1 and 2 decide whether stage 2 exists; 3 to 5 follow only after a
 
 **Verified.**
 - Portal terms, CAPTCHA and six-year destruction notice are unchanged [S5, V-me].
-- Fix the Court's post, sheets and feed are unchanged since 18 December; no district database announced [S1, S2, S35, V-me].
-- H.R. 11235, covering the President, Members of Congress and Supreme Court justices, passed the House 296-126 on 9 December and was received in the Senate on 10 December; H.R. 11236, which Fix the Court's post describes as reaching district and circuit judges, failed 242-177 under a two-thirds rule; no later action on either [S17, V-me].
+- Fix the Court's post and sheets are unchanged since 18 December; its feed shows nothing after 14 December and no district database [S1, S2, S35, V-me].
+- H.R. 11235, covering the President, Members of Congress and Supreme Court justices, passed the House 296-126 on 9 December and was received in the Senate on 10 December; H.R. 11236, the Banning Congressional, Presidential and Judicial Stock Trading Act, which Fix the Court's post says omits magistrate and bankruptcy judges, failed 242-177 under a two-thirds rule; no later action on either [S17, S1, V-me].
 - The Rule 7.1 amendment is still projected for 1 December 2027 [S18, V-me].
 - Free Law Project's roadmap issue was last updated 2024-09-25 [S14, V-me].
 - The mirror grew by five PDFs in three days and shows no structured data or flags [S15, V-me].
@@ -201,7 +201,7 @@ Order matters: 1 and 2 decide whether stage 2 exists; 3 to 5 follow only after a
 - Reproducing a single-issuer count does not test the parser.
 - Both House bills lapse on 3 January 2027 unless the Senate acts first.
 - Redundancy within 12 to 24 months is likely [V-2's assessment, shared].
-- Circuit-only scope limits usefulness: case matching is cleaner for district judges, whose files are not openly hosted by the watchdog.
+- Circuit-only scope limits usefulness: case matching is cleaner for district judges, whose files the watchdog does not host.
 
 **Speculation.**
 - Individual-stock ownership among circuit judges changed little between 2021 and 2025.
@@ -294,4 +294,4 @@ Order matters: 1 and 2 decide whether stage 2 exists; 3 to 5 follow only after a
 - S37 https://github.com/flooie/disclosure-extractor ; https://github.com/VolVox99/Judge-Financial-Disclosures
 - S38 https://www.quiverquant.com/ ; https://unusualwhales.com/i_am_the_senate/scotus
 
-Searches today: WebSearch 3 of 4; Firecrawl 0; GitHub 6 searches and 8 direct reads; Hacker News 3; OpenAlex, Crossref and Semantic Scholar one lookup each (no abstract returned for S22). Not checked: the portal's search and download screens; the mirror's file provenance; SEC reference files; panel coverage in opinion data; anything private at the organizations named.
+Searches today: WebSearch 3 of 4; Firecrawl 0; GitHub 6 searches and about 10 direct reads; Hacker News 3; OpenAlex, Crossref and Semantic Scholar one lookup each (no abstract returned for S22). Not checked: the portal's search and download screens; the mirror's file provenance; SEC reference files; panel coverage in opinion data; private work at the organizations named.

@@ -91,7 +91,7 @@ Hospital purchasing committees are not realistic users [INF, V-1].
 | openFDA recalls [S23] | 60,043 records, updated 2026-12-18 | CC0 | V-me |
 | openFDA classification [S21] | Summary-reporting flag per product code | CC0 | V-me: 11 codes; the five largest 2026 codes are "Ineligible" |
 | openFDA registration listing [S22] | Updated 2026-12-07 | CC0 | V-me: one registration number resolved to its site |
-| FDA warning letters [S8, S9] | One web page per letter, no interface for bulk use | Public | V-me: two letters (summary) |
+| FDA warning letters [S8, S9] | One web page per letter; no API was looked for or used | Public | V-me: two letters (summary) |
 | BMJ 2025 data and code [S3] | Stata files, version 1 | CC BY 4.0 [V-1] | V-me: no newer version |
 | Company filings (SEC full-text search) | For firms' own explanations | Refused an undeclared automated request (HTTP 403) [V-me] | Not used |
 
@@ -102,7 +102,7 @@ Where October and November 2026 records sit in the bulk export was not determine
 | Actor | Covers | Leaves open |
 |---|---|---|
 | **Government.** FDA MAUDE search, openFDA, MDR files | Raw records | No lag measure [V-1] |
-| FDA AEMS [S11] | Page unchanged since 2026-03-11; says nothing on device timing [V-me summary] | The public dashboard did not finish loading in about a minute today, so its device coverage is unchecked |
+| FDA AEMS [S11] | Page still dated 2026-03-11; says nothing on device timing [V-me summary] | The public dashboard did not finish loading in about a minute today, so its device coverage is unchecked |
 | GAO-26-107619 [S7] | Recalls | Report timeliness |
 | **Newsrooms.** The Capitol Forum "MAUDE Monthly" [S16] | Subscriber-only; its public search page lists ten pieces; the one opened is dated 2026-07-15; headlines refer to report backlogs at several named firms | Article text is locked and the site's robots file reserves its content against AI use, so only headlines and one date were read. Whether it computes awareness-to-receipt lags is unknown. No open dataset is visible |
 | ICIJ [S5]; Hunterbrook Media [S26, V-2]; ProPublica [V-1] | Single stories; ICIJ's device database last grew in 2019 [V-1] | No series |
@@ -149,11 +149,11 @@ This is ingestion, careful counting and curation. It is not hard engineering.
 
 Plan only; nobody has been contacted.
 
-1. **Corresponding author of the BMJ 2025 paper** (university health-policy group). Their series ends in 2022. Show a two-page brief and the table reproducing their published shares. Ask for a critical read.
-2. **The former FDA analyst who co-authored the 2026 study and runs the paid search tool.** Best placed to say whether unpublished exemptions explain a wave. Also the likeliest competitor.
-3. **The ICIJ reporter on the 2026-11-20 article.** Show the ledger with FDA record links.
-4. **Trade reporters who covered the 2025 paper** (MedTech Dive, RAPS). Show the 2026 update once an academic has read it.
-5. **Health staff of the two Senate offices behind the 2023 letter, then committee staff.** FDA must send its user-fee recommendations to Congress by 2027-01-15, and the current authority expires 2027-09-30 [S13, S14; V-me]. Show a one-page memo answering question 8, caveats first.
+1. **Washington University in St. Louis, corresponding author of the BMJ 2025 paper** (co-authors at Minnesota, Yale and UCSF [S2, V-me]). Why now: their series ends in 2022 and 2026 is the highest year since. Show a two-page brief and the table reproducing their published shares. Ask for a critical read.
+2. **Device Events, its founder** (former FDA analyst, co-author of the 2026 study). Why now: that study is two months old and concerns exemptions, which may explain some waves. Show the method note and artifact-day list. Also the likeliest competitor.
+3. **ICIJ, the reporter on the 2026-11-20 article.** Why now: a follow-up on individual rather than summary reports. Show the ledger with FDA record links.
+4. **MedTech Dive and RAPS, the reporters who covered the 2025 paper.** Why now: an update to a story they ran. Show it once an academic has read it.
+5. **Health staff of the two Senate offices behind the 2023 letter, then HELP and Energy and Commerce staff.** Why now: FDA must send its user-fee recommendations to Congress by 2027-01-15, and the current authority expires 2027-09-30 [S13, S14; V-me]. Show a one-page memo answering question 8, caveats first.
 
 ## 12. Public demonstration
 
@@ -187,7 +187,7 @@ Plan only; nobody has been contacted.
 - Product codes with at least 1,000 such reports in a quarter numbered 8 in 2024, 8 in 2025 and 21 in 2026; with at least 5,000, 3, 3 and 8 (lower bounds; top-100 codes per quarter) [V-me].
 - The method matches BMJ 2025 within 0.5 points on the paper's sample [V-R].
 - Yearly 181+ shares for 2019 to 2026 were 1.5, 1.0, 7.2, 10.2, 4.1, 5.8, 4.3 and 13.9% [V-R].
-- FDA's device-files page and AEMS page are unchanged since 2026-12-18; openFDA's updates page carries no notice on device events [S10, S11, S12; V-me].
+- FDA's device-files page and AEMS page carry the same dates and wording as on 2026-12-18; openFDA's updates page has no notice on device events [S10, S11, S12; V-me].
 - A warning letter dated 2026-01-23 to a glucose-sensor site cites quality-system regulations and not Part 803 [S8, V-me summary].
 - No bill on device-report timeliness appeared in two GovInfo searches of the 119th Congress [V-me].
 
@@ -241,7 +241,7 @@ Not supportable: "late reporting is rising", or any headline using "violation", 
 1. Is a six-week data release acceptable as the project, or must the project carry months of real engineering? If the second, drop K13.
 2. Two product codes are in effect two companies. Are you comfortable publishing that under your own name, and would you pay for one legal read first?
 3. Would you hand the finding to an academic group or newsroom and accept that the byline is theirs?
-4. Do you or your employer have ties to device makers or to funds that trade them? Short sellers already use this database [V-2].
+4. Do you have any professional or financial ties to device makers or to funds that trade them? Short sellers already use this database [V-2].
 5. Will you keep a quarterly refresh going for two years, including through a change of FDA feed?
 6. Would you request a trial of the paid column to see exactly what it already publishes?
 
