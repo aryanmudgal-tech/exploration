@@ -72,7 +72,7 @@ report("A or B: any self-described retrospective filing", lambda w: x[w]["A"] + 
 report("A, B, C or E: any stated origin", lambda w: n[w] - x[w]["H"], ALLW, B3)
 for s in ("complaints", "historical_data", "service_records", "unspecified"):
     report("A, material reviewed = " + s, lambda w: sub[w][s], ALLW, B3)
-report("A, flagged as following a change to the maker's own reporting process", lambda w: flag[w]["process_correction"], ALLW, B3)
+report("A, text ties the review to work on the maker's own reporting process", lambda w: flag[w]["process_correction"], ALLW, B3)
 for k in "ABCE":
     report("among reports with the word: " + k, lambda w: x[w][k], W_, {"late_with_word": WORD})
 for k in "ACEH":
