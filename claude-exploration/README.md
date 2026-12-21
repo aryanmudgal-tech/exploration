@@ -13,9 +13,11 @@ Problem-first. Start from problems that institutions have publicly acknowledged 
 | 0 | `00-mission/` | Mission brief, constraints, scoring weights, working assumptions |
 | 1 | `01-discovery/` | Domain scout notes: documented problems with evidence |
 | 2 | `02-triage/` | Long list, de-duplication, shortlist decisions |
-| 3 | `03-kill-screen/` | One adversarial competitive analysis per shortlisted idea |
+| 3 | `03-kill-screen/` | One adversarial competitive analysis per shortlisted idea, plus second opinions |
 | 4 | `04-deep-dives/` | Full 14-point analysis of the survivors |
 | 5 | `05-validation/` | Real-data viability checks (scripts and outputs) |
+| 6 | `06-stress-test/` | Judge panel ranking, and independent attempts to refute the leader |
+| 7 | `07-second-wave/` | A second discovery round that starts from written requests and hand work instead of datasets |
 | final | `REPORT.md` | Ranked report and recommendation |
 
 Working notes are committed as they are produced, so the history shows the research trail, including ideas that were killed and why.
@@ -40,4 +42,7 @@ Working notes are committed as they are produced, so the history shows the resea
 | 2026-12-18 | 1 | Discovery sweep done: 18 scouts across 16 domains and 2 cross-cutting lenses documented 161 problems (`01-discovery/`). The shared web-search budget ran out part-way, so the scouts' checks for existing solutions are thin and their scores are provisional. |
 | 2026-12-18 | 2 | Triage done: all 161 problems listed with a decision (`02-triage/longlist.md`); 28 merged ideas shortlisted (`02-triage/shortlist.md`). |
 | 2026-12-18 | 3 | Kill-screen done (`03-kill-screen/SUMMARY.md`): of 28 ideas, none survived as framed, 20 survive only as a narrower wedge, 8 were killed. |
-| 2026-12-18 | 4 | Running: for the eight strongest wedges, an independent second review, replication of the key numbers from raw public data (`05-validation/`), a 14-point deep dive (`04-deep-dives/`) and a fact-check. |
+| 2026-12-21 | 4 | Done: eight of the twenty narrowed ideas (K01, K02, K04, K08, K10, K13, K22, K27) got an independent second review and a replication of their key numbers from raw public data (`05-validation/`). All eight were narrowed again. K22 and K27 were closed. The other six have a 14-point deep dive (`04-deep-dives/`), each followed by an independent fact-check whose log is at the end of the file. |
+| 2026-12-21 | 4 | Correction: those eight were chosen by judgement, not strictly by score, and no reason was recorded for passing over four others that scored as high or higher (K20, K23, K12, K24). Those four are getting a second review now. |
+| 2026-12-21 | 6 | Judge panel done (`06-stress-test/00-panel-ranking.md`): K02 leads at 3.34 of 5, nothing else passes 2.75, and no judge calls any of the six a main project. |
+| 2026-12-21 | 6, 7 | Running: refutation attempts and a random national sample for K02, one decisive check each for K02, K10 and K13, second reviews of K20, K23, K12 and K24, first screens of two long-list problems the judges named (K29, K30), and a second discovery wave. |
