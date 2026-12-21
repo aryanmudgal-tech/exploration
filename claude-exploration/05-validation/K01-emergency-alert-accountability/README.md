@@ -21,7 +21,7 @@ the one FEMA lists for it. Sections 4 and 5 measure how often that happens.
 | 1 | Archive holds about 4,889,032 records, newest 2026-12-17 | REPRODUCED | Dataset metadata `recordCount` 4,889,102 on 2026-12-21 (4,889,032 on 2026-12-19). Sum of per-year counts 2012-2026: 4,889,064, plus 6 records sent before June 2012. The unfiltered count the API returns (4,888,880) did not change in three days and is stale. Newest `sent` today: 2026-12-20T18:33:37Z; it was 2026-12-17T21:05:34Z in the pull of 2026-12-19 |
 | 2 | Annual volume fell from 505,278 (2022) to 15,993 (2025) after the National Weather Service limited its feed | REPRODUCED | 505,278 and 15,993 exactly. NWS records: 497,060 (2022), 5,864 (2025). Records from everyone else rose every year but one: 8,218 (2022), 10,129 (2025), 11,533 (2026 to 20 December). NWS monthly records: 33,731 in July 2023, 769 in August 2023 |
 | 3 | FEMA lists 2,230 alerting authorities | REPRODUCED | 2,230 rows, 2,230 distinct IDs; page "Last updated December 7, 2026". Types: 2,087 Local, 93 State, 21 Military, 19 Tribal, 5 Federal, 4 Territory, 1 National |
-| 4 | 986 of them (44.2%) have no real (non-test) alert | PARTLY | 985 under the same rule (event code is not a test code): the National Weather Service is itself on FEMA's list and was counted as silent because the corpus used leaves it out. 1,058 (47.4%) once messages that say they are tests, sent under real event codes, are also removed. Range across eight definitions of "ever": 984 to 1,125 |
+| 4 | 986 of them (44.2%) have no real (non-test) alert | PARTLY | 985 under the same rule (event code is not a test code): the National Weather Service is itself on FEMA's list and was counted as silent because the corpus used leaves it out. 1,058 (47.4%) once messages that say they are tests, sent under real event codes, are also removed. Range across six definitions of "real alert, ever": 984 to 1,125 (984 to 1,070 if alerts about missing people are kept) |
 | 5 | 911 have no archived message at all | PARTLY | 909 on records through 2026-12-20 (910 through 2026-12-17). 911 is one too many for the same reason as in row 4, and was computed on records through 2026-12-13 |
 
 The first analyst's method (a group-by on the WarnText corpus) was re-run on WarnText v0.2.4 and
@@ -68,8 +68,8 @@ headline, description, instruction or wireless text (phrases such as "this is a 
 only a drill", "required monthly test", "test message", "exercise, exercise", "esto es una prueba";
 the exact expression is `EXPLICIT_TEST` in `scripts/c_analyze.py`). A spot check of 14 dropped
 messages found 14 tests; a spot check of 12 kept messages that contain a looser test word found 1
-test (a message reading only "test" with a feedback link), so the rule still lets a few tests
-through. Free text was cut to 400 characters (description) and 200 (instruction) when pulled; test
+test (a message reading only "test" with a feedback link; its phrase was then added to the rule), so
+the rule still lets a few tests through. Definition D bounds that error from above. Free text was cut to 400 characters (description) and 200 (instruction) when pulled; test
 wording after that point is not seen.
 
 "Real wireless alert", baseline (W2): a real alert (C) with at least one language block in which the
@@ -128,9 +128,10 @@ from a state-level sender cover its county (section 4d).
 
 ### 4c. Wireless Emergency Alerts against GAO's 2019 finding (`outputs/wea_summary.json`)
 
-GAO-20-294 (VERIFIED 2026-12-21, Internet Archive copy): "A total of 236 of the 1,372 state,
-territorial, and local alerting authorities sent a WEA message" between 1 April 2012 and 1 October
-2019 (17.2%), excluding tests and missing-person alerts.
+GAO-20-294 (VERIFIED 2026-12-21, Internet Archive copy, report pages 11-12): 236 of the 1,372 state,
+territorial and local alerting authorities sent a wireless alert between 1 April 2012 and 1 October
+2019 (17.2%; "less than 20 percent" in GAO's words), excluding tests, 155 missing-children alerts
+and 90 other missing-person alerts.
 
 | Measure, state + local + territory IDs now listed (2,184) | IDs | Share |
 |---|---|---|
@@ -166,7 +167,7 @@ Identity checks (`outputs/summary.json`, `identity_checks`):
   sent 7,270 messages.
 - 12 listed IDs with no real alert (11 Local, 1 State) have their full listed name as the
   `senderName` of a real alert sent under a different ID. The State case has no record under its
-  listed ID and 28 real alerts under an unlisted ID carrying its name.
+  listed ID and 18 real alerts (13 of them in 2025) under an unlisted ID carrying its name.
 - For 170 of the 770 silent county-level IDs, a real alert under another ID from the same state
   names that county in its `senderName` (a looser sign of relay or of another agency in the county).
 - 94 IDs sent real alerts under more than 5 different sender names.
@@ -175,10 +176,10 @@ Identity checks (`outputs/summary.json`, `identity_checks`):
 
 ### 4e. Why volume fell after 2022, and what it means
 
-VERIFIED 2026-12-21 (NWS Service Change Notice 23-82, dated 19 July 2023): "Effective on or after
-July 20, 2023, NWS will discontinue transmission of the full suite of NWS CAP version 1.2 (v1.2)
-messages to IPAWS and begin transmitting only those CAP messages to IPAWS that are intended for
-activation or deactivation of Wireless Emergency Alerts (WEA)." The archive shows it: 33,731 NWS
+VERIFIED 2026-12-21 (NWS Service Change Notice 23-82, dated 19 July 2023): effective "on or after
+July 20, 2023" the weather service stopped sending its full set of CAP messages to IPAWS and sends
+only those meant to activate or deactivate Wireless Emergency Alerts. The notice says the change
+works around a fault that followed an IPAWS system update. The archive shows it: 33,731 NWS
 records in July 2023, 769 in August 2023. The WarnText data card reports the same two figures and
 an OpenFEMA confirmation by email (VERIFIED as their statement, 2026-12-21).
 
@@ -186,10 +187,9 @@ Consequences (INFERENCE): (1) "no alert on record" for a state or local ID is no
 this change, because records from non-NWS senders did not fall (8,218 in 2022, 8,401 in 2023, 9,567
 in 2024). (2) A county timeline built from the archive alone omits most NWS watches, warnings and
 advisories after July 2023; it needs the NWS or Iowa Environmental Mesonet feeds. (3) FEMA requires
-alerting authorities to send a monthly practice message "to the IPAWS Technical Support Services
-Facility (TSSF) environment" (VERIFIED 2026-12-21, FEMA page in section 2), which is separate from
-the live system, so the 909 IDs with no archived record are not thereby shown to be inactive or
-untrained.
+alerting authorities to send a monthly practice message to its Technical Support Services Facility
+environment (VERIFIED 2026-12-21, FEMA page in section 2), which is separate from the live system,
+so the 909 IDs with no archived record are not thereby shown to be inactive or untrained.
 
 ### 4f. Hazard join pilot (`outputs/nri_join.json`)
 
@@ -233,8 +233,8 @@ September 2026, 50. Recent enrolment explains about six points of the 47.4%.
    covers only the internal point.
 5. City/county classification rests on words in names; 7 county-level IDs were not matched.
 6. The earlier copies of the list are Internet Archive captures and may be incomplete.
-7. OpenFEMA's terms and the dataset description apply: the data are raw and unedited, and FEMA
-   states the dataset "is not intended to be an official federal report".
+7. OpenFEMA's terms and the dataset description apply: FEMA describes the data as raw and unedited
+   and says the dataset is not an official federal report.
 
 ## 6. How to re-run
 
@@ -263,5 +263,5 @@ part of this folder. Counts will drift as the archive and the list are updated.
 What happened in practice: an unwindowed `cogId eq 200032` count and a whole-table sort both
 returned HTTP 503; per-year NWS counts take 30 to 60 seconds each; pages of 1,000 records sometimes
 return 503 and need a smaller page; one request to the Iowa Environmental Mesonet timed out; gao.gov
-refused a plain request with HTTP 403. No request was refused for rate (no HTTP 429); about 95
-requests were made to the OpenFEMA API today.
+refused a plain request with HTTP 403. No request was refused for rate (no HTTP 429); about 100
+requests were made to the OpenFEMA API today, spread over 75 minutes.
