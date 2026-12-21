@@ -36,11 +36,12 @@ Estimates from 270 reports read, weighted by the exact size of each group. All V
 | E. Literature or registry source | 1,800 | 0.4% (0.2 to 4.6) | 0.5% |
 | F. Change of reporting rule or interpretation | 0 of 270 as the main reason; the text of 9 reviews in group A ties them to work on the maker's own reporting process (about 5,000 reports, 1.1%) | | |
 | H. Text present, no reason stated | 73,800 | 16.1% (13.4 to 19.4) | 20.1% |
-| - of which the maker's narrative is fully redacted | 55,900 | 12.2% | 15.2% |
+| - of which the maker's narrative is fully redacted | 55,900 | 12.2% (9.6 to 15.5) | 15.2% |
 | N. No narrative text in the feed (exact count) | 90,650 | 19.8% | |
 
-Two more readings of the same table:
+Three more readings of the same table:
 
+- The brief's narrower category, a look-back at old complaints, covers 95,500 reports (20.8%), or about 119,300 (26.0%) if reviews of historical data are counted with it. More than a third of the look-back reviews (70,500 of 193,500) went through service logs or service records instead. VERIFIED, estimate [S1]
 - Among late reports whose text gives an origin (A, B, C or E: about 294,100, or 64.1% of all), about two in three (65.8%) name a look-back review by the maker. VERIFIED, estimate [S1]
 - Among late reports that have any text, the share naming a review is 52.6%, but the interval (49.3 to 56.8%) includes one half. Exact wording counts put it at 52.1%. This is too thin for the word "most". VERIFIED [S1]
 
@@ -68,7 +69,7 @@ A = look-back review, B = recall-linked reporting, C = FDA inspection or action 
 | The four codes above, other months | Jan to Nov | 2,166 | H, 5 of 6 (also C 1) | 44 to 97% |
 | All other codes | Jan to Nov | 12,956 | H, 12 of 20 (also A 6, E 2) | 39 to 78% |
 
-One code, QBJ, changed its wording three times in the year: redacted in January, recall-linked in April to June, look-back review in July to September. A ledger row therefore needs code, month and wording, not code alone. INFERENCE.
+One code, QBJ, carried three kinds of text in the year: redacted in January, recall-linked in April to June, look-back review in July to September. VERIFIED [S1]. A ledger row therefore needs code, month and wording, not code alone. INFERENCE.
 
 ### 3.3 What the search terms stand for
 
@@ -99,13 +100,14 @@ VERIFIED [S1]. The columns do not overlap, apart from 2 reports that carry both 
 | 2026-11 | 6,944 | 1,601 | 4,159 | 0 | 0 | 0 | 1,184 |
 | **Total** | **458,568** | **90,650** (19.8%) | **178,940** (39.0%) | **12,604** (2.7%) | **84,864** (18.5%) | **12,820** (2.8%) | **78,690** (17.2%) |
 
-## 4. A new problem: a fifth of the late reports have no text in the feed
+## 4. A data problem: a fifth of the late reports have no text in the feed
 
 - 404,246 of the 3,287,803 manufacturer reports received January to November 2026 (12.3%) have no narrative text at all. In 2025 it was 162 of 2,684,274 and in 2024 it was 197 of 2,449,746, about 0.01% each. VERIFIED [S1]
 - The gap covers all manufacturer reports, not only late ones. It stayed at about 1% of each day's receipts or less until 31 July 2026, then reached 18.1% of August, 43.1% of September, 27.9% of October and 32.3% of November. On 5 and 6 September it was 90%. VERIFIED [S1]
 - openFDA's published bulk file has the same gap: for 2,000 reports from August and September 2026 the API and the bulk file agree on every one. VERIFIED [S1, S3]
 - FDA's own monthly narrative file may have it too. FDA's page lists 391,857 narrative rows for 291,997 new base records in the current month (1.34 each). The archived files for December 2025 hold 460,880 rows for 261,232 records (1.76 each). VERIFIED [S4, S5]. That this drop is the same gap is INFERENCE.
 - The cause is unknown. openFDA's updates page carries no notice about it. VERIFIED [S6]. The package README records other irregularities in the feed from mid-July 2026, around FDA's move to a new reporting system. A link to this gap is SPECULATION.
+- The second reviewer's notes already gave a share "of those with any narrative text", so some missing text was known. Its size, its start in August 2026 and its reach across all manufacturer reports are new here.
 
 What the gap can do to the answer (`outputs/missing_text_scenario.csv`):
 

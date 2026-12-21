@@ -2,7 +2,7 @@
 
 Checked on 2026-12-21. All sources were opened that day unless a line says otherwise.
 
-**Answer: YES, broadly, where the two records can be compared. They do not agree exactly, and they are probably not independent of each other.**
+**Answer: YES, broadly, where the two records can be compared. They do not agree exactly, and they are probably not independent of each other (INFERENCE, explained below).**
 
 - Three states publish sexual abuse allegations by prison in a form that fits the audit report's own definition: Illinois, Georgia and South Carolina. In 75 audits of state-run prisons there, the audit reports state 710 allegations and the agencies published 749 for the matching year. The audit total is 5.2 percent lower.
 - Of those 75 pairs, 20 agree exactly, 30 are within 10 percent, 46 are within 25 percent, 16 are 25 to 50 percent apart, and 13 differ by more than half. In 10 of those 13 the audit figure is the higher one. Eight of the 13 differ by only one or two allegations.
@@ -17,7 +17,7 @@ Labels: **VERIFIED** means read or computed on 2026-12-21, with the source key i
 
 ## The question
 
-Every PREA audit report has a table in which the auditor states how many sexual abuse allegations the facility received in the 12 months before the audit. Under 28 CFR 115.89 the agency that runs the facility must also publish aggregated figures every year. If the two disagree badly, a dataset built from the audit reports would be spreading bad numbers. If they agree, the counts are usable. Nobody had checked: the parent folder's README (section 11) lists it as not done.
+Every PREA audit report has a table in which the auditor states how many sexual abuse allegations the facility received in the 12 months before the audit. Under 28 CFR 115.89 the agency that runs the facility must also publish aggregated figures every year. If the two disagree badly, a dataset built from the audit reports would be spreading bad numbers. If they agree, the counts are usable. It had not been checked in this repository: the parent folder's README (section 11) lists it as not done.
 
 ## How "agree" was judged, and when each rule was fixed
 
@@ -33,7 +33,7 @@ Fixed before any result was seen:
 
 ## Which states could be compared
 
-I looked at 25 states: the 15 named in the task and 10 more found with one web search. The published reports of 17 could be read; 8 of those 17 give PREA allegations by prison. Five states were compared.
+I looked at 25 states: the 15 named in the task and 10 more found with one web search. The published pages of 17 could be read; 8 of those 17 give PREA allegations by prison. Five states were compared.
 
 | State | What the agency publishes | Used here? | Source |
 |---|---|---|---|
@@ -51,7 +51,7 @@ I looked at 25 states: the 15 named in the task and 10 more found with one web s
 | Oregon | The statistics page lists no report | No | [OR] |
 | Ohio, Michigan, Colorado, Florida, Kentucky, Maine, Minnesota, Idaho | Not read, see "Access limits" | No | |
 
-All rows VERIFIED at the sources named.
+All rows but the last VERIFIED at the sources named.
 
 ## Definitions, read before comparing
 
@@ -91,7 +91,7 @@ All VERIFIED. Only the first three states match the audit form closely enough fo
 | South Carolina | 15 | 3 | 4 | 7 | 4 | 4 | 6 | 11 | 108 | 119 (-9.2%) |
 | *Georgia, private and county prisons (not in the total above)* | 11 | 5 | 5 | 7 | 0 | 4 | 8 | 9 | 40 | 46 (-13.0%) |
 
-Direction. The audit figure is higher in 24 of the 75 pairs, lower in 31 and equal in 20. Among the 13 pairs more than half apart it is higher in 10 and lower in 3; in 2 of the 13 the agency shows zero. The largest gap among the 13 is seven allegations. The mean gap over all 75 pairs is 1.9 allegations; the different months alone would give 0.9. Fifteen of the 75 pairs lie outside what the different months alone allow, where about four would be expected.
+Direction. The audit figure is higher in 24 of the 75 pairs, lower in 31 and equal in 20. Among the 13 pairs more than half apart it is higher in 10 and lower in 3; in 2 of the 13 the agency shows zero. The largest gap among the 13 is seven allegations. The mean gap over all 75 pairs is 1.9 allegations; the different months alone would give 0.9. Fifteen of the 75 pairs lie outside what the different months alone allow, where at most about four would be expected.
 
 The correlation is 0.97, but that partly reflects prison size: large prisons have more allegations in both records. Tests 3 and 4 below deal with that.
 
@@ -150,7 +150,7 @@ Among the 86 pairs in the three states (all operators), 12 audits state zero sex
 | Cases later classed as not PREA (Georgia) | Compare with and without them | The audits fit better with them included: summed gap 50 against 63, exact matches 13 against 10. |
 | Late entries | Compare the same year in successive agency reports | Could not be tested in Illinois, Georgia, South Carolina or Pennsylvania, which reprint earlier totals unchanged. Agencies' own figures do move: California lowered statewide totals by 1 to 2 percent in later reports, and New York changed its figure for 25 of 45 prisons for 2021 and 27 of 43 for 2022, by about one case on average. |
 | Small numbers | Split at five agency allegations | Large percentage gaps come mostly from tiny counts. With five or more, 2 of 40 pairs are more than half apart. Under five, 11 of 35 are, yet 27 of those 35 are within one allegation. |
-| Small prisons overstate and large ones understate | Group by the audit figure instead of the agency figure | Mostly an effect of grouping. For prisons under five, the audit total is 37 percent higher when grouped by the agency figure and 3 percent higher when grouped by the audit figure. For larger prisons it is 9 or 6 percent lower. |
+| Audit figures run high at small prisons and low at large ones | Group the pairs in three ways | Partly an effect of grouping. For prisons with fewer than five allegations the audit total is 37 percent higher if they are grouped by the agency figure, 3 percent higher if grouped by the audit figure, and 19 percent higher (74 against 62) if grouped by the average of the two. For larger prisons it is 9, 6 and 7 percent lower. A small tilt may be real. |
 | The report's own table does not add up | Look at the flagged reports | 6 of 86 pairs carry the flag. In all six the typed total is within two of the agency's figure, so these look like typing slips (INFERENCE). |
 | The auditor entered the number of files sampled, not the number of allegations | Compare the two numbers | Not a general cause. Where they are equal and the agency shows five or more, 6 of 21 audits are more than 25 percent low. Where they differ, 9 of 34 are. |
 | A table carried over from another report | Search 205 reports with enough numbers for repeated tables | One clear repeat: two reports on different Pennsylvania prisons, three months apart, share 21 of 24 overview cells and all 54 outcome cells. The figure is close to the agency's for one prison and far above it for the other. The cause is not known. Three other partial matches look like coincidence. |
@@ -175,7 +175,7 @@ What changes around it (all INFERENCE from the results above):
 2. **A headline saying that audit counts do not match agency counts is ruled out** by this evidence.
 3. **"One in seven reports has a table that does not add up" stays true but means less.** It should not be used to suggest that the totals are unreliable.
 4. **A stated zero can usually be taken as zero or one for a state prison.** The deep dive's figure of 62 percent zeros is for facilities holding 1 to 50 people. This check did not reach facilities of that kind.
-5. **The planned side-by-side pilot is feasible but partial.** Only 8 of the 17 states whose reports could be read publish allegations by prison, and only 5 of those keep abuse apart from harassment.
+5. **The planned side-by-side pilot is feasible but partial.** Only 8 of the 17 states whose pages could be read publish allegations by prison, and only 5 of those keep abuse apart from harassment.
 6. **The product should** show the agency's figure beside the audit's where one exists, flag repeated tables and tables that do not add up, and never rank prisons on small counts.
 7. **The result removes a risk; it does not add a selling point.** Agreement makes the dataset more trustworthy and no more newsworthy.
 
@@ -233,8 +233,10 @@ All opened 2026-12-21.
 `WORK` is an empty folder outside the repository. It will hold facility names and audit numbers, so it must not be copied into a public folder.
 
 ```
-# 1. Audit reports: export the bundles listed under [DIR], unzip each into its own folder, convert and parse
-python3 -I scripts/00_convert.py WORK/pdf/IL_Prison WORK/txt IL_Prison      # repeat for GA, SC, PA and NY
+# 1. Audit reports: export the bundles listed under [DIR], unzip each into its own folder, convert and parse.
+#    Add the 232 reports of the earlier sample (../README.md): they hold the New York prisons, and scripts 05 and 07
+#    search all 436 reports
+python3 -I scripts/00_convert.py WORK/pdf/IL_Prison WORK/txt IL_Prison      # repeat for GA, SC, PA and each earlier group
 python3 -I ../scripts/04_parse_reports.py WORK/txt WORK/parsed.jsonl
 
 # 2. Agency tables: download the yearly reports and convert them with pdftotext -layout to
