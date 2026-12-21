@@ -14,7 +14,7 @@ Date: 2026-12-21. Labels: **[V-me]** VERIFIED today by this analyst (page opened
 >
 > **Checked today.** No official change was found since 2026-12-18: FEMA's list is still dated 7 December with no usage column; both bills are where they were in September 2025; the newest filing in the FCC docket is still the ruling of 15 December on shark attacks; an FCC notice published today only seeks comment on renewing the existing carrier logging collection. WarnText shipped version 0.2.4 today, still without an authority table. Separately written code re-derived the replication's counts (909 and 985 exactly; 1,040 against 1,058 under my own test-wording rule; the 1,040 comes from scripts outside the repository and was not reproducible by the fact-check). **New today:** the regional atlas published on 2026-12-11 states that it already holds a national pull of every non-weather-service message and classifies state relays, so a national version from that source is a small step [INF].
 >
-> **Fact-check, 2026-12-21 [FC].** 71 claims were re-checked against their sources; 55 held, 7 were corrected, 1 is not supported by its source as worded, 6 have no openable source and 2 sources were unreachable. The verdict, size and scores are unchanged. Corrections a reader should know: (1) H.R. 5154 as introduced would require a per-authority report on training, testing and exercises, not on live-alert use, so its enactment is no longer listed as an automatic stop condition (section 14); (2) "nobody publishes the join" is now worded as "none found", and WarnText's manifest already publishes a national count of authorities with real alerts (1,269), so only the join to FEMA's list and the zero rows are missing; (3) the CBS story was first published 2024-10-11 and updated 2024-10-14; (4) monthly proficiency demonstrations are performed by alerting authorities, not sent by FEMA; (5) the "9 seconds" run time and the analyst's own recount figures (1,040; 1,105; 258) have no source in the repository. An independent recount on WarnText 0.2.4 by the fact-check gave 909, 985, 1,055 with no real alert, 1,077 of 2,184 (49.3%) for the GAO-like phone-alert measure, 245 IDs in GAO's window and 92 of 180 for Texas, all within 3 IDs of the replication.
+> **Fact-check, 2026-12-21 [FC].** 81 claims were re-checked against their sources; 63 held (9 of them only against the replication's own output files), 7 were corrected, 1 is not supported by its source as worded, 6 have no source that could be opened and 4 sources were unreachable. The verdict, size and scores are unchanged. Corrections a reader should know: (1) H.R. 5154 as introduced would require a per-authority report on training, testing and exercises, not on live-alert use, so its enactment is no longer listed as an automatic stop condition (section 14); (2) "nobody publishes the join" is now worded as "none found", and WarnText's manifest already publishes a national count of authorities with real alerts (1,269), so only the join to FEMA's list and the zero rows are missing; (3) the CBS story was first published 2024-10-11 and updated 2024-10-14; (4) monthly proficiency demonstrations are performed by alerting authorities, not sent by FEMA; (5) the "9 seconds" run time and the analyst's own recount figures (1,040; 1,105; 258) have no source in the repository. An independent recount on WarnText 0.2.4 by the fact-check gave 909, 985, 1,055 with no real alert, 1,077 of 2,184 (49.3%) for the GAO-like phone-alert measure, 245 IDs in GAO's window and 92 of 180 for Texas, all within 3 IDs of the replication.
 
 ## 1. The problem
 
@@ -271,3 +271,111 @@ This is a context statistic that leans towards good news. The alarming version d
 - Replication tables and scripts: `../05-validation/K01-emergency-alert-accountability/`. Today's recount scripts are kept outside the repository.
 
 Not checked today: GAO's recommendation status (403); FEMA's login-only portal; Colorado's state page (403); the contents of FCC docket comments; whether newsrooms keep private pipelines; the Iowa Environmental Mesonet (timeouts). Today's searches for a published national count or a new official report (two web searches, five GitHub searches, OpenAlex, Zenodo) returned nothing new.
+
+## Fact-check log
+
+Independent fact-check, 2026-12-21 (about 21:25 to 23:00 UTC). Every source below was opened that day with a plain request unless a refusal is recorded. Classifications: CONFIRMED; CORRECTED (the text above now carries the right value); NOT SUPPORTED BY SOURCE; SOURCE UNREACHABLE; UNSOURCED. "Package" means the replication folder `../05-validation/K01-emergency-alert-accountability/`; a claim confirmed "against the package" was read in its output files and not re-run. "Recount" means the fact-check's own group-by on WarnText 0.2.4 (`alerts/messages`, `tests/messages`, `alerts/codes`) joined to FEMA's list as downloaded that day; it is a second derivation from a different corpus build, not a re-run of the replication's raw pull.
+
+| # | Claim | Classification | Source and note |
+|---|---|---|---|
+| 1 | Archive holds 4,889,103 records; no deprecation flag | CONFIRMED | S2 metadata, read 21:26 UTC: `recordCount` 4889103, deprecation fields empty |
+| 2 | 84,880 records not from the weather service | CONFIRMED against the package | Package `summary.json`. Direct server count not obtained: the unwindowed and per-year `cogId ne 200032` counts returned 503. WarnText 0.2.4 holds 84,870 to 2026-12-20 14:00 UTC; the regional atlas reports 84,608 on 2026-12-11 |
+| 3 | All of those records have status "Actual" | CONFIRMED | Recount: 84,870 of 84,870 rows |
+| 4 | 15,993 records in 2025; 505,278 in 2022 | CONFIRMED | S1, server counts re-run |
+| 5 | Unwindowed counts return 503 | CONFIRMED | S1, observed twice |
+| 6 | Dataset is next-day | CONFIRMED | S1 dataset page: published with a 24-hour delay |
+| 7 | Terms: "solely for statistical research or as a reporting record"; FEMA "may rescind your use"; required statement | CONFIRMED | S4 terms page; the required statement is the not-endorsed-by-FEMA sentence |
+| 8 | 100 requests per 5 minutes, 2 concurrent | CONFIRMED | S4 API page names IPAWS Archived Alerts among the reduced-limit datasets |
+| 9 | FEMA list: 2,230 rows, five columns, "Last updated December 7, 2026", no usage column | CONFIRMED | S3, parsed with a separately written parser; 2,230 distinct IDs; types 2,087 Local, 93 State, 21 Military, 19 Tribal, 5 Federal, 4 Territory, 1 National |
+| 10 | Parent page answers 404 to a plain request | CONFIRMED | 404 on the `alerting-authorities` parent URL |
+| 11 | FEMA's list has no history; one HTML page | CONFIRMED | S3; the data.gov catalogue entry for the list links only to the same page |
+| 12 | Earlier copies: 1,631 IDs (January 2022), 2,177 (September 2026) | CONFIRMED | S23 captures 20220119113052 and 20260903014121 parsed; 1,618 of the 1,631 still listed, 612 added since |
+| 13 | 40 calendar months captured since 2021 | CONFIRMED | Internet Archive CDX index: 40 distinct months with a 200 capture, first 2022-01-19 |
+| 14 | GAO: 236 of 1,372 authorities (17.2%) sent a phone alert, 1 April 2012 to 1 October 2019 | CONFIRMED | S5 archived PDF, report page 12; "less than 20 percent" also in the text |
+| 15 | GAO recommendation to the FCC listed "Open" in a capture of 2026-09-26 | CONFIRMED | Capture 20260926173708 of the product page |
+| 16 | Live GAO status | SOURCE UNREACHABLE | gao.gov answered 403 to a plain request; not worked around |
+| 17 | CRS R48363 version 7, 2026-01-15, relies on GAO's 2020 report for coverage | CONFIRMED | S6 PDF: cites the 2020 GAO report for the 70% population coverage figure |
+| 18 | CRS quotation on training | CONFIRMED | S6 PDF, footnote text, word for word |
+| 19 | CBS: of 43 counties with deaths, 29 sent no IPAWS alert; some certified counties sent none | CONFIRMED | S11 article text |
+| 20 | CBS reported this "on 2024-10-14" | CORRECTED | S11 metadata: first published 2024-10-11, updated 2024-10-14 |
+| 21 | NBC 5 Dallas, 2025-09-03: about 120 of 254 Texas counties with no authorized county or city agency | CONFIRMED | S10 article text and metadata; the figure is read from a FEMA map |
+| 22 | California State Auditor 2025-114, 2026-12-01: three Palisades evacuation areas received no phone alert for evacuation orders; based on IPAWS data; county response disputes the narrowed method | CONFIRMED | S7 report text and the county's printed response |
+| 23 | Auditor recommendation: state emergency office to set, by June 2027, standards for verifying that phone alerts were sent; no usage reporting asked | CONFIRMED | S7 recommendation text |
+| 24 | ProPublica, 2025-08-28: at least 15 major disasters since 2016 | CONFIRMED | S8 article text and metadata |
+| 25 | ProPublica: "FEMA said funding for it had not been approved" | CORRECTED | S8: a FEMA spokesperson said its parent department did not approve the funding for a contract to create the programme |
+| 26 | ProPublica published no dataset | CONFIRMED as "none found" | S8 article text contains no dataset or database reference |
+| 27 | NBC News, July 2025: FEMA records showed no Kerr County alert as the flood began | CONFIRMED | S9, published 2025-07-11; the headline says the county did not alert all cellphones |
+| 28 | Kerr County re-run: 39 records, 12 naming Kerr County, all from the weather service, first at 06:14 UTC | CONFIRMED | S1 query re-run: identical |
+| 29 | H.R. 5154: last action 2025-09-05, referred to subcommittee | CONFIRMED | GovInfo bill-status file (the congress.gov demonstration key answered 429) |
+| 30 | H.R. 5154 "would require a FEMA report per authority" | CORRECTED | Bill text: the annual report covers, per authority, training, testing and exercises, operating procedures, coverage and opt-out rates; it does not require counts of live alerts |
+| 31 | H.R. 4669: ordered reported 2025-09-03; would require a GAO study | CONFIRMED | GovInfo bill-status file and bill text, section 412; no later action recorded |
+| 32 | July 2026 FCC proposal contains no originator performance reporting | CONFIRMED by keyword search only | S20 full text (published 2026-07-31) searched for reporting and performance terms; the 187,000-character text was not read in full |
+| 33 | Today's FCC notice "extends carrier logging" | CORRECTED | S20: a Paperwork Reduction Act notice asking for comment on extending approval of the existing logging collection (OMB 3060-1126); comments by 2027-02-19; logs go on request to the FCC, FEMA and emergency agencies |
+| 34 | Newest filing in the FCC docket is the 2026-12-15 ruling on shark attacks | CONFIRMED | FCC public filings API for proceeding 15-91; DA 26-1341 PDF |
+| 35 | "Nobody publishes the join" | CORRECTED | No published join found in the searches listed below; WarnText's manifest does publish a national count of authorities with real alerts (1,269), so the wording is now "none found" and the numerator is noted |
+| 36 | No testimony, letter, audit recommendation or issue asks for this table | CONFIRMED as "none found" | Searches listed below; absence only |
+| 37 | 909 listed IDs with no archived record; 985 with no non-test-coded alert | CONFIRMED | Recount: 909 and 985 exact (910 and 986 before crediting the weather service) |
+| 38 | 1,058 (47.4%) with no real alert; range 984 to 1,070 | CONFIRMED against the package | Package `definition_ladder.csv`; recount under WarnText's test coding: 1,055 |
+| 39 | 1,040 under the analyst's own wording rule | UNSOURCED | Script not in the repository |
+| 40 | 20 archive IDs not on FEMA's list; 17 with real alerts | CONFIRMED | Recount: 20 and 17 |
+| 41 | 12 listed IDs whose name appears as sender under another ID; 94 IDs with more than five sender names | CONFIRMED against the package | Package `summary.json`; not re-run (sender names are not in the WarnText tables used) |
+| 42 | 225 of 770 county IDs (29.2%) covered by another sender; 11 of 11 in Oklahoma; 1 of 60 in Iowa | CONFIRMED against the package | Package README and `coverage_test.json`; not re-run |
+| 43 | 73 IDs with only test-worded alerts under real codes | CONFIRMED against the package | Package `summary.json`; recount under WarnText's coding: 70 |
+| 44 | "Ever" 47.4%; "last 24 months" 64.2% | CONFIRMED | Package; recount 47.3% and 64.1% |
+| 45 | "FEMA sends monthly proficiency messages to a separate environment" | CORRECTED | S18: alerting authorities are required to perform monthly proficiency demonstrations in the technical-support environment |
+| 46 | WarnText 0.2.4: 35,255 alert rows, 49,615 test rows; CSV and Parquet; weekly; shipped today | CONFIRMED | S12 manifest (version 0.2.4, retrieved 2026-12-21), file list, dataset last modified 2026-12-21 17:04 UTC |
+| 47 | WarnText: data under OpenFEMA terms, code Apache-2.0 | CONFIRMED | S12 data card and repository licence |
+| 48 | WarnText: 1,208 downloads, 0 likes, 0 stars | CONFIRMED | S12 dataset API and repository API |
+| 49 | WarnText has no authority table and no rows for IDs that never sent | CONFIRMED | S12 file list and manifest; no open issue or discussion asks for one |
+| 50 | "WarnText could add the table in a day [V-R]" | NOT SUPPORTED BY SOURCE | The package shows a group-by reproduces the counts; the one-day figure is an estimate. Relabelled INFERENCE |
+| 51 | National Risk Index zip 25 MB; Census gazetteer 142 KB | CONFIRMED | S21, S22 headers: 24,966,535 and 141,679 bytes |
+| 52 | Iowa Environmental Mesonet timed out | SOURCE UNREACHABLE | S16: no answer in 45 seconds; not needed for this version |
+| 53 | Colorado state page | SOURCE UNREACHABLE | S28 answered 403; not worked around |
+| 54 | A 9News county map of IPAWS use | SOURCE UNREACHABLE | Search result only in the earlier reviews; site refused them; not retried |
+| 55 | The Warn Room offers paid evaluations | CONFIRMED in part | S29 lists training, research evaluations and consulting; prices are not on the page read |
+| 56 | Vendors publish no cross-agency figures | UNSOURCED | First analyst's search result; the fact-check's three indirect searches (Crossref twice, Hacker News) found nothing and are poorly suited to the question |
+| 57 | OK FireWarn README says local alerts are relayed through state agencies | CONFIRMED | S14 README |
+| 58 | Registered content audit; Albany group study of message content | CONFIRMED | S26 registration record; S27 Crossref record |
+| 59 | Regional atlas: nine jurisdictions; published 2026-12-11; pulled every non-weather-service message (84,608); handles state relays; lists local agencies that sent only tests | CONFIRMED | S13 page and Zenodo record |
+| 60 | Regional atlas: 5 views, 4 downloads | CONFIRMED | S13 Zenodo record statistics |
+| 61 | Phone Alert Atlas: national map since January 2025, single pull | CONFIRMED | S15 page: pulled 2026-10-28 |
+| 62 | 426 code hits for the dataset name | CORRECTED | 427 on 2026-12-21; 426 was the 2026-12-18 figure |
+| 63 | Accessibility audit of the archive exists | CONFIRMED | S25 folder listing |
+| 64 | Non-U.S.: official bodies publish activations; no independent atlas found | UNSOURCED | Search result only; no page opened. Four repository searches found no independent atlas |
+| 65 | GAO window reproduced as 246 IDs against 236 | CONFIRMED | Package `wea_summary.json`; recount 245 |
+| 66 | 258 under the analyst's looser rules; 1,105 of 2,184 (50.6%) | UNSOURCED | Scripts not in the repository |
+| 67 | 1,076 of 2,184 (49.3%) with a real non-missing-person phone alert | CONFIRMED | Package; recount 1,077 (49.3%) |
+| 68 | About 140 requests; 17 MB stored; 370 MB transferred | CONFIRMED against the package | Package README |
+| 69 | "The full analysis runs in 9 seconds on a laptop [V-R]" | UNSOURCED | Not stated in the package |
+| 70 | Yearly record counts equal the server's for all 15 years | CONFIRMED against the package | Package README and `server_counts.json`; two years re-checked on the server |
+| 71 | Agreement with WarnText on all 1,244 IDs | CONFIRMED | Recount: 1,244 listed IDs with a real Alert row |
+| 72 | Texas: 180 listed IDs, 92 with no real alert | CONFIRMED | S3 parse: 180; recount: 92; package `by_state.csv` |
+| 73 | Texas session convenes 2027-01-12 | CONFIRMED | S24 |
+| 74 | Second reviewer put "nobody used it" at about 45% | CONFIRMED | `../03-kill-screen/K01-second-opinion.md` |
+| 75 | 177 IDs sending a real alert in 2019; 598 in 2026 | CONFIRMED against the package | Package `summary.json` (all IDs, listed or not); recount 176 and 601 (598 of them listed) |
+| 76 | Median county population 33,448 against 58,532; 34 of 789 in high-risk counties, 26 covered, 8 remain | CONFIRMED against the package | Package `nri_join.json`; not re-run |
+| 77 | Of 1,618 IDs listed since January 2022, 674 (41.7%) have no real alert | CONFIRMED | 1,618 from the archived copy; recount 673 (41.6%) |
+| 78 | Weather service limited its feed from July 2023 | CONFIRMED | S17 notice dated 19 July 2023, effective on or after 20 July 2023 |
+| 79 | Score 2.75 on the mission weights | CONFIRMED | `../00-mission/brief.md` weights: 0.25, 0.25, 0.25, 0.10, 0.10, 0.05 |
+| 80 | FEMA recertification not launched; no launch found since | CONFIRMED as "none found" | S8; one web search found plans but no launch |
+| 81 | "FEMA has no mandate to report use"; "GAO has not been asked again" | UNSOURCED | No source given; relabelled INFERENCE and reworded as "none found" |
+
+Totals: 81 rows. 63 CONFIRMED (of which 9 against the package only, 3 as "none found", 1 by keyword search only and 1 in part); 7 CORRECTED; 1 NOT SUPPORTED BY SOURCE; 4 SOURCE UNREACHABLE; 6 UNSOURCED (rows 39, 56, 64, 66, 69, 81).
+
+Searches for counterexamples to the "nobody" claims, all on 2026-12-21:
+
+- **A published national count or join.** OpenAlex, three queries (alerting-authority usage; never sent; adoption analysis): nothing relevant. Zenodo, "IPAWS": 8 records, of which WarnText and the regional atlas are the only relevant ones. GitHub: repositories matching "IPAWS" (60), "alerting authorities" (175, unrelated) and archive-analysis terms (61); code search for the list page's URL (12 hits, none an analysis) and for the dataset name with "alerting authorities" (5 hits, all in the accessibility audit). Hacker News, three queries: nothing. One web search: the newest figure returned was GAO's; it also surfaced a 2014 Georgia Tech survey of alert authorities, which is older. One Firecrawl search: nothing relevant. Partial counterexample: WarnText's manifest field `authorities_with_real_alerts` (1,269).
+- **Someone asking for the table.** One web search (testimony, letter, recommendation): none. Federal Register API, "alerting authorities" with IPAWS since June 2026: one document, the July proposal. GovInfo search of hearings, committee reports and GAO reports for 2026: two committee reports on other alerting bills. GitHub issue search: 4 hits, none a request. WarnText's 18 repository issues and 5 dataset discussions: none asks for an authority table.
+- **Non-U.S. independent atlas.** Four GitHub repository searches (FR-Alert, NL-Alert, ES-Alert, cell-broadcast archive terms): home-automation integrations only.
+- **Vendors publishing cross-agency figures.** Two Crossref queries and one Hacker News query: nothing; these channels are a weak test.
+
+Residual concerns:
+
+1. The county-coverage, identity, sender-name and hazard-join figures (rows 41, 42, 76) rest on the replication's output files alone. The fact-check did not repeat the 370 MB raw pull, so an error in the replication's coverage or polygon logic would not have been caught.
+2. The analyst's own recount figures (1,040; 1,105; 258; 50.6%) have no script in the repository. They should be dropped or the scripts added before anything is published.
+3. The 2019 and 2026 phone-alert shares are not like for like: GAO counted 1,372 authorities as of 2019, the new figure counts 2,184 currently listed IDs that have ever sent, and IDs are not agencies. "Up from 17.2% to 49.3%" is a comparison of two differently built ratios.
+4. Every "none found" claim is an absence in a limited set of searches (three web searches in total for the fact-check). Private newsroom pipelines, FEMA's login-only tools and vendor reports were not examined.
+5. The test-versus-real rule moves the headline by about four points, and the replication truncated message text when pulling; WarnText's independent coding agrees within 3 IDs, which limits but does not remove that risk.
+6. Whether the July 2026 FCC proposal contains any originator reporting was tested by keyword only.
+7. OpenFEMA's terms restrict use to "statistical research or as a reporting record" and let FEMA rescind use; a per-ID public table that names agencies sits closer to the edge of those terms than aggregates do. This is a reading of the terms, not legal advice.
+8. Access limits recorded and not worked around: gao.gov 403; Colorado state page 403; congress.gov demonstration key 429 (bulk files used instead); Iowa Environmental Mesonet timeout; OpenFEMA 503 on unwindowed and per-year non-weather counts.
