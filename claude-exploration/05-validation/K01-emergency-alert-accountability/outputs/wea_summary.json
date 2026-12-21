@@ -1,0 +1,72 @@
+{
+ "gao_20_294": {
+  "authorities_that_sent_wea": 236,
+  "state_territorial_local_authorities": 1372,
+  "pct": 17.2,
+  "window": "2012-04-01 to 2019-10-01",
+  "exclusions": "tests, 155 missing-children alerts, 90 other missing-person alerts"
+ },
+ "W0": {
+  "listed_all_types": 1266,
+  "pct_of_listed": 56.8,
+  "listed_state_local_territory": 1249,
+  "state_local_territory_listed": 2184,
+  "pct_state_local_territory": 57.2
+ },
+ "W1": {
+  "listed_all_types": 1151,
+  "pct_of_listed": 51.6,
+  "listed_state_local_territory": 1138,
+  "state_local_territory_listed": 2184,
+  "pct_state_local_territory": 52.1
+ },
+ "W2": {
+  "listed_all_types": 1148,
+  "pct_of_listed": 51.5,
+  "listed_state_local_territory": 1136,
+  "state_local_territory_listed": 2184,
+  "pct_state_local_territory": 52.0
+ },
+ "W3": {
+  "listed_all_types": 1147,
+  "pct_of_listed": 51.4,
+  "listed_state_local_territory": 1135,
+  "state_local_territory_listed": 2184,
+  "pct_state_local_territory": 52.0
+ },
+ "W4": {
+  "listed_all_types": 1086,
+  "pct_of_listed": 48.7,
+  "listed_state_local_territory": 1076,
+  "state_local_territory_listed": 2184,
+  "pct_state_local_territory": 49.3
+ },
+ "gao_window_replication": {
+  "note": "distinct non-NWS authority IDs with a real WEA in 2012-04-01..2019-09-30, from today's archive",
+  "W4_ids_any": 246,
+  "W4_ids_currently_listed_state_local_territory": 239,
+  "W2_ids_any_incl_missing_persons": 275,
+  "W4_messages": 1537,
+  "ids_accounting_for_80pct_of_messages": 73
+ },
+ "W4_whole_period": {
+  "messages": 17037,
+  "ids": 1096,
+  "ids_accounting_for_80pct": 268
+ },
+ "W2_listed_last_real_wea_by_year": {
+  "2014": 1,
+  "2015": 7,
+  "2016": 6,
+  "2017": 3,
+  "2018": 6,
+  "2019": 11,
+  "2020": 50,
+  "2021": 35,
+  "2022": 46,
+  "2023": 73,
+  "2024": 130,
+  "2025": 194,
+  "2026": 585
+ }
+}

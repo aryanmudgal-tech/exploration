@@ -1,0 +1,17 @@
+definition,meaning,non_nws_messages,distinct_ids_in_archive,listed_authorities_with,listed_authorities_without,pct_of_listed_without
+A0,"any archived record (any message type, tests included)",84880,1340,1321,909,40.8
+A1,message type Alert (tests included),76146,1340,1321,909,40.8
+L1,any message type (Alert/Update/Cancel) with no test/demo event code,31136,1263,1246,984,44.1
+B,"Alert with an event code that is not a test/demo code (RWT, RMT, DMO, NPT)",26856,1262,1245,985,44.2
+C,"BASELINE 'real alert': B, and no WEAHandling 'WEA Test', and no explicit test wording",25912,1188,1172,1058,47.4
+D,"C and no loose test word anywhere (test, drill, exercise, demo, practice, prueba)",25019,1174,1160,1070,48.0
+E,C and event code is not ADR (administrative message),24369,1184,1168,1062,47.6
+F,C and not an alert about a missing/abducted person,18086,1117,1105,1125,50.4
+G,C and sent on or after 2022-01-01,17768,1048,1040,1190,53.4
+H,C and sent on or after 2024-12-21 (last 24 months of the pull),9513,803,798,1432,64.2
+W0,any Alert (tests included) not blocked from WEA and carrying WEA text,30083,1281,1266,964,43.2
+W1,C and WEA channel not blocked,22754,1165,1151,1079,48.4
+W2,"BASELINE 'real WEA': C, WEA channel not blocked, and a WEA text parameter present",22657,1161,1148,1082,48.5
+W3,"W2 and (WEAHandling set, or CAE, or urgency/severity/certainty meet the WEA thresholds)",22617,1160,1147,1083,48.6
+W4,W2 and not about a missing/abducted person (closest to GAO-20-294's exclusions),17037,1096,1086,1144,51.3
+S,C and a Spanish-language info block,4352,365,359,1871,83.9

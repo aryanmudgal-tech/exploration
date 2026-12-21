@@ -1,0 +1,405 @@
+{
+ "seed": 20261221,
+ "definition_of_silent": "county-level listed authority resolved to exactly one county, with no real alert (C)",
+ "n_silent_county_authorities": 770,
+ "sample_size": 20,
+ "columns": "authorities for which at least one REAL alert (C) from another sender covered the county, by content/target and sender group",
+ "targeted_means": "polygon contains the county's Census internal point, or the alert lists this county's code among at most 5 county codes",
+ "sample_20": {
+  "any|state_level": 20,
+  "any|other_local_tribal_military": 4,
+  "any|federal_national": 2,
+  "any|unlisted": 20,
+  "any|anyone": 20,
+  "hazard|state_level": 15,
+  "hazard|other_local_tribal_military": 2,
+  "hazard|federal_national": 0,
+  "hazard|unlisted": 2,
+  "hazard|anyone": 16,
+  "hazard_targeted|state_level": 5,
+  "hazard_targeted|other_local_tribal_military": 1,
+  "hazard_targeted|federal_national": 0,
+  "hazard_targeted|unlisted": 0,
+  "hazard_targeted|anyone": 6,
+  "hazard_targeted_wea|state_level": 5,
+  "hazard_targeted_wea|other_local_tribal_military": 1,
+  "hazard_targeted_wea|federal_national": 0,
+  "hazard_targeted_wea|unlisted": 0,
+  "hazard_targeted_wea|anyone": 6,
+  "hazard_targeted_since_2022|state_level": 5,
+  "hazard_targeted_since_2022|other_local_tribal_military": 0,
+  "hazard_targeted_since_2022|federal_national": 0,
+  "hazard_targeted_since_2022|unlisted": 0,
+  "hazard_targeted_since_2022|anyone": 5,
+  "relay_sender_name|state_level": 0
+ },
+ "all_silent": {
+  "any|state_level": 770,
+  "any|other_local_tribal_military": 112,
+  "any|federal_national": 96,
+  "any|unlisted": 770,
+  "any|anyone": 770,
+  "hazard|state_level": 656,
+  "hazard|other_local_tribal_military": 71,
+  "hazard|federal_national": 6,
+  "hazard|unlisted": 202,
+  "hazard|anyone": 667,
+  "hazard_targeted|state_level": 190,
+  "hazard_targeted|other_local_tribal_military": 42,
+  "hazard_targeted|federal_national": 5,
+  "hazard_targeted|unlisted": 3,
+  "hazard_targeted|anyone": 225,
+  "hazard_targeted_wea|state_level": 189,
+  "hazard_targeted_wea|other_local_tribal_military": 41,
+  "hazard_targeted_wea|federal_national": 5,
+  "hazard_targeted_wea|unlisted": 3,
+  "hazard_targeted_wea|anyone": 223,
+  "hazard_targeted_since_2022|state_level": 137,
+  "hazard_targeted_since_2022|other_local_tribal_military": 35,
+  "hazard_targeted_since_2022|federal_national": 5,
+  "hazard_targeted_since_2022|unlisted": 1,
+  "hazard_targeted_since_2022|anyone": 168,
+  "relay_sender_name|state_level": 8
+ },
+ "sample_rows_anonymised": [
+  {
+   "row": 1,
+   "any": 1,
+   "hazard": 0,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 2,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 3,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 4,
+   "any": 1,
+   "hazard": 0,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 5,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 1,
+   "hazard_targeted_wea": 1,
+   "hazard_targeted_since_2022": 1,
+   "hazard_targeted_by_state_level": 1,
+   "n_hazard_targeted_alerts": 1
+  },
+  {
+   "row": 6,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 1,
+   "hazard_targeted_wea": 1,
+   "hazard_targeted_since_2022": 1,
+   "hazard_targeted_by_state_level": 1,
+   "n_hazard_targeted_alerts": 6
+  },
+  {
+   "row": 7,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 8,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 9,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 10,
+   "any": 1,
+   "hazard": 0,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 11,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 1,
+   "hazard_targeted_wea": 1,
+   "hazard_targeted_since_2022": 1,
+   "hazard_targeted_by_state_level": 1,
+   "n_hazard_targeted_alerts": 3
+  },
+  {
+   "row": 12,
+   "any": 1,
+   "hazard": 0,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 13,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 1,
+   "hazard_targeted_wea": 1,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 1
+  },
+  {
+   "row": 14,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 15,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 16,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 17,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 1,
+   "hazard_targeted_wea": 1,
+   "hazard_targeted_since_2022": 1,
+   "hazard_targeted_by_state_level": 1,
+   "n_hazard_targeted_alerts": 4
+  },
+  {
+   "row": 18,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 19,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 0,
+   "hazard_targeted_wea": 0,
+   "hazard_targeted_since_2022": 0,
+   "hazard_targeted_by_state_level": 0,
+   "n_hazard_targeted_alerts": 0
+  },
+  {
+   "row": 20,
+   "any": 1,
+   "hazard": 1,
+   "hazard_targeted": 1,
+   "hazard_targeted_wea": 1,
+   "hazard_targeted_since_2022": 1,
+   "hazard_targeted_by_state_level": 1,
+   "n_hazard_targeted_alerts": 2
+  }
+ ],
+ "silent_with_another_listed_county_level_authority_in_same_county": 14,
+ "of_which_that_other_authority_has_a_real_alert": 8,
+ "by_state_where_at_least_10_silent": {
+  "AL": {
+   "silent_county_authorities": 24,
+   "with_targeted_hazard_alert_from_state_level_sender": 11,
+   "with_targeted_hazard_alert_from_anyone_else": 12
+  },
+  "FL": {
+   "silent_county_authorities": 28,
+   "with_targeted_hazard_alert_from_state_level_sender": 14,
+   "with_targeted_hazard_alert_from_anyone_else": 15
+  },
+  "GA": {
+   "silent_county_authorities": 38,
+   "with_targeted_hazard_alert_from_state_level_sender": 24,
+   "with_targeted_hazard_alert_from_anyone_else": 24
+  },
+  "IA": {
+   "silent_county_authorities": 60,
+   "with_targeted_hazard_alert_from_state_level_sender": 1,
+   "with_targeted_hazard_alert_from_anyone_else": 2
+  },
+  "IL": {
+   "silent_county_authorities": 25,
+   "with_targeted_hazard_alert_from_state_level_sender": 1,
+   "with_targeted_hazard_alert_from_anyone_else": 1
+  },
+  "IN": {
+   "silent_county_authorities": 27,
+   "with_targeted_hazard_alert_from_state_level_sender": 3,
+   "with_targeted_hazard_alert_from_anyone_else": 3
+  },
+  "KS": {
+   "silent_county_authorities": 18,
+   "with_targeted_hazard_alert_from_state_level_sender": 0,
+   "with_targeted_hazard_alert_from_anyone_else": 0
+  },
+  "KY": {
+   "silent_county_authorities": 29,
+   "with_targeted_hazard_alert_from_state_level_sender": 2,
+   "with_targeted_hazard_alert_from_anyone_else": 3
+  },
+  "LA": {
+   "silent_county_authorities": 21,
+   "with_targeted_hazard_alert_from_state_level_sender": 12,
+   "with_targeted_hazard_alert_from_anyone_else": 13
+  },
+  "MD": {
+   "silent_county_authorities": 11,
+   "with_targeted_hazard_alert_from_state_level_sender": 3,
+   "with_targeted_hazard_alert_from_anyone_else": 3
+  },
+  "MI": {
+   "silent_county_authorities": 39,
+   "with_targeted_hazard_alert_from_state_level_sender": 3,
+   "with_targeted_hazard_alert_from_anyone_else": 4
+  },
+  "MN": {
+   "silent_county_authorities": 26,
+   "with_targeted_hazard_alert_from_state_level_sender": 0,
+   "with_targeted_hazard_alert_from_anyone_else": 5
+  },
+  "MO": {
+   "silent_county_authorities": 26,
+   "with_targeted_hazard_alert_from_state_level_sender": 0,
+   "with_targeted_hazard_alert_from_anyone_else": 2
+  },
+  "MT": {
+   "silent_county_authorities": 12,
+   "with_targeted_hazard_alert_from_state_level_sender": 0,
+   "with_targeted_hazard_alert_from_anyone_else": 0
+  },
+  "NC": {
+   "silent_county_authorities": 32,
+   "with_targeted_hazard_alert_from_state_level_sender": 10,
+   "with_targeted_hazard_alert_from_anyone_else": 10
+  },
+  "ND": {
+   "silent_county_authorities": 16,
+   "with_targeted_hazard_alert_from_state_level_sender": 0,
+   "with_targeted_hazard_alert_from_anyone_else": 2
+  },
+  "NE": {
+   "silent_county_authorities": 11,
+   "with_targeted_hazard_alert_from_state_level_sender": 1,
+   "with_targeted_hazard_alert_from_anyone_else": 1
+  },
+  "NY": {
+   "silent_county_authorities": 17,
+   "with_targeted_hazard_alert_from_state_level_sender": 6,
+   "with_targeted_hazard_alert_from_anyone_else": 7
+  },
+  "OH": {
+   "silent_county_authorities": 36,
+   "with_targeted_hazard_alert_from_state_level_sender": 14,
+   "with_targeted_hazard_alert_from_anyone_else": 14
+  },
+  "OK": {
+   "silent_county_authorities": 11,
+   "with_targeted_hazard_alert_from_state_level_sender": 11,
+   "with_targeted_hazard_alert_from_anyone_else": 11
+  },
+  "PA": {
+   "silent_county_authorities": 36,
+   "with_targeted_hazard_alert_from_state_level_sender": 22,
+   "with_targeted_hazard_alert_from_anyone_else": 23
+  },
+  "SC": {
+   "silent_county_authorities": 12,
+   "with_targeted_hazard_alert_from_state_level_sender": 3,
+   "with_targeted_hazard_alert_from_anyone_else": 3
+  },
+  "TN": {
+   "silent_county_authorities": 11,
+   "with_targeted_hazard_alert_from_state_level_sender": 4,
+   "with_targeted_hazard_alert_from_anyone_else": 4
+  },
+  "TX": {
+   "silent_county_authorities": 42,
+   "with_targeted_hazard_alert_from_state_level_sender": 18,
+   "with_targeted_hazard_alert_from_anyone_else": 22
+  },
+  "VA": {
+   "silent_county_authorities": 23,
+   "with_targeted_hazard_alert_from_state_level_sender": 2,
+   "with_targeted_hazard_alert_from_anyone_else": 3
+  },
+  "WI": {
+   "silent_county_authorities": 19,
+   "with_targeted_hazard_alert_from_state_level_sender": 5,
+   "with_targeted_hazard_alert_from_anyone_else": 5
+  },
+  "WV": {
+   "silent_county_authorities": 37,
+   "with_targeted_hazard_alert_from_state_level_sender": 2,
+   "with_targeted_hazard_alert_from_anyone_else": 2
+  }
+ }
+}

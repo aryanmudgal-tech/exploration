@@ -1,0 +1,170 @@
+{
+ "pull": {
+  "non_nws_records_read": 84880,
+  "newest_sent_in_pull": "2026-12-20T18:33:37.000Z",
+  "by_year_all_non_nws": {
+   "2011": 5,
+   "2012": 426,
+   "2013": 1198,
+   "2014": 1595,
+   "2015": 2030,
+   "2016": 2423,
+   "2017": 2879,
+   "2018": 4024,
+   "2019": 6329,
+   "2020": 7823,
+   "2021": 8300,
+   "2022": 8218,
+   "2023": 8401,
+   "2024": 9567,
+   "2025": 10129,
+   "2026": 11533
+  },
+  "by_year_real_alerts_C": {
+   "2012": 11,
+   "2013": 127,
+   "2014": 285,
+   "2015": 411,
+   "2016": 516,
+   "2017": 596,
+   "2018": 778,
+   "2019": 910,
+   "2020": 2375,
+   "2021": 2135,
+   "2022": 2129,
+   "2023": 2476,
+   "2024": 3695,
+   "2025": 4167,
+   "2026": 5301
+  },
+  "by_year_distinct_ids_with_real_alert_C": {
+   "2012": 4,
+   "2013": 16,
+   "2014": 30,
+   "2015": 50,
+   "2016": 73,
+   "2017": 114,
+   "2018": 125,
+   "2019": 177,
+   "2020": 349,
+   "2021": 324,
+   "2022": 346,
+   "2023": 384,
+   "2024": 503,
+   "2025": 555,
+   "2026": 598
+  },
+  "alerts_with_no_info_block": 0
+ },
+ "listed_authorities": 2230,
+ "nws_is_on_the_list": true,
+ "listed_ids_with_any_non_nws_record": 1320,
+ "no_archived_record_A0": 909,
+ "no_real_alert_B_codes_only": 985,
+ "no_real_alert_C_baseline": 1058,
+ "records_but_none_real_C": 149,
+ "tests_only_under_B": 76,
+ "if_nws_wrongly_treated_as_silent": {
+  "no_archived_record": 910,
+  "no_real_alert_B": 986
+ },
+ "B_alerts_dropped_as_tests_by_wording": {
+  "B_dropped_test_wording": 925,
+  "B_dropped_wea_test": 19
+ },
+ "listed_ids_whose_only_B_alerts_are_test_worded": 73,
+ "real_alerts_C": 25912,
+ "real_alerts_C_about_missing_persons": 7826,
+ "pct_people": 30.2,
+ "real_alerts_C_with_spanish_block": 4352,
+ "listed_with_spanish_block_in_real_alert": 359,
+ "ids_in_archive_not_on_list": 20,
+ "of_which_with_real_alert_C": 17,
+ "messages_from_ids_not_on_list": 7270,
+ "identity_checks": {
+  "listed_no_real_alert_whose_full_name_is_the_senderName_of_a_real_alert_under_another_id": 12,
+  "of_which_by_fema_type": {
+   "Local": 11,
+   "State": 1
+  },
+  "silent_county_authorities_whose_county_is_named_in_a_senderName_under_another_id_same_state": 170,
+  "ids_with_more_than_5_distinct_sender_names_in_real_alerts": 94
+ },
+ "cohorts_from_earlier_copies_of_the_list": [
+  {
+   "snapshot": "20220119113052",
+   "ids_in_snapshot": 1631,
+   "still_listed": 1618,
+   "dropped_since": 13,
+   "still_listed_no_real_alert_C": 674,
+   "pct": 41.7,
+   "still_listed_no_real_alert_since_2022_G": 804,
+   "still_listed_no_real_wea_W2": 696,
+   "added_since": 612,
+   "added_since_no_real_alert_C": 384,
+   "pct_added_since_no_real_alert": 62.7
+  },
+  {
+   "snapshot": "20230322175834",
+   "ids_in_snapshot": 1729,
+   "still_listed": 1717,
+   "dropped_since": 12,
+   "still_listed_no_real_alert_C": 720,
+   "pct": 41.9,
+   "still_listed_no_real_alert_since_2022_G": 851,
+   "still_listed_no_real_wea_W2": 743,
+   "added_since": 513,
+   "added_since_no_real_alert_C": 338,
+   "pct_added_since_no_real_alert": 65.9
+  },
+  {
+   "snapshot": "202412",
+   "ids_in_snapshot": 1917,
+   "still_listed": 1903,
+   "dropped_since": 14,
+   "still_listed_no_real_alert_C": 820,
+   "pct": 43.1,
+   "still_listed_no_real_alert_since_2022_G": 951,
+   "still_listed_no_real_wea_W2": 843,
+   "added_since": 327,
+   "added_since_no_real_alert_C": 238,
+   "pct_added_since_no_real_alert": 72.8
+  },
+  {
+   "snapshot": "20260604",
+   "ids_in_snapshot": 2104,
+   "still_listed": 2101,
+   "dropped_since": 3,
+   "still_listed_no_real_alert_C": 944,
+   "pct": 44.9,
+   "still_listed_no_real_alert_since_2022_G": 1076,
+   "still_listed_no_real_wea_W2": 968,
+   "added_since": 129,
+   "added_since_no_real_alert_C": 114,
+   "pct_added_since_no_real_alert": 88.4
+  },
+  {
+   "snapshot": "20260903014121",
+   "ids_in_snapshot": 2177,
+   "still_listed": 2177,
+   "dropped_since": 0,
+   "still_listed_no_real_alert_C": 1008,
+   "pct": 46.3,
+   "still_listed_no_real_alert_since_2022_G": 1140,
+   "still_listed_no_real_wea_W2": 1032,
+   "added_since": 53,
+   "added_since_no_real_alert_C": 50,
+   "pct_added_since_no_real_alert": 94.3
+  }
+ ],
+ "class_counts": {
+  "city_town": 316,
+  "county": 1663,
+  "state": 93,
+  "university_school": 10,
+  "federal_national_territory": 10,
+  "other_local": 98,
+  "military": 21,
+  "tribal": 19
+ }
+}

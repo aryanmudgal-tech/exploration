@@ -1,0 +1,60 @@
+{
+ "source": "FEMA National Risk Index v1.20 (December 2025), NRI_Table_Counties.csv, fields RISK_RATNG and POPULATION",
+ "high_risk_means": "RISK_RATNG is 'Relatively High' or 'Very High' (composite natural-hazard risk, which scales with population and building value)",
+ "nri_counties_by_rating": {
+  "Relatively Low": 1200,
+  "Relatively High": 162,
+  "Very Low": 1345,
+  "Relatively Moderate": 420,
+  "Very High": 17,
+  "Insufficient Data": 88
+ },
+ "county_level_authorities": 1663,
+ "resolved_to_one_county": 1652,
+ "resolved_to_several": 4,
+ "unresolved": 7,
+ "authorities_no_real_wea_W2": {
+  "n": 789,
+  "by_rating": {
+   "Relatively Moderate": 110,
+   "Relatively Low": 349,
+   "Relatively High": 33,
+   "Very Low": 296,
+   "Very High": 1
+  },
+  "high_risk": 34,
+  "median_county_population": 33448.0
+ },
+ "authorities_with_real_wea_W2": {
+  "n": 863,
+  "by_rating": {
+   "Relatively Low": 338,
+   "Relatively Moderate": 198,
+   "Relatively High": 103,
+   "Very Low": 212,
+   "Very High": 12
+  },
+  "high_risk": 115,
+  "median_county_population": 58532.0
+ },
+ "authorities_no_real_alert_C": {
+  "n": 770,
+  "by_rating": {
+   "Relatively Moderate": 108,
+   "Very Low": 288,
+   "Relatively High": 33,
+   "Relatively Low": 340,
+   "Very High": 1
+  },
+  "high_risk": 34,
+  "median_county_population": 33326.5
+ },
+ "county_as_unit": {
+  "nri_high_risk_counties": 179,
+  "with_a_listed_county_level_authority": 141,
+  "of_which_no_listed_county_level_authority_has_a_real_wea_W2": 30,
+  "with_no_listed_county_level_authority_resolved": 38
+ },
+ "high_risk_no_real_wea_covered_by_someone_elses_targeted_hazard_wea": 26,
+ "high_risk_no_real_wea_covered_by_state_level_targeted_hazard_wea": 22
+}

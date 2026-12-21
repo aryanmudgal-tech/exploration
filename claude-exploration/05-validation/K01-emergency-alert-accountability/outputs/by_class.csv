@@ -1,0 +1,9 @@
+group,listed,no_archived_record_A0,no_real_alert_C,pct_no_real_alert_C,no_real_alert_since_2022_G,no_real_alert_last_24_months_H,no_real_wea_W2,pct_no_real_wea_W2,no_real_wea_excl_missing_persons_W4
+city_town,316,160,191,60.4,213,241,193,61.1,199
+county,1663,672,774,46.5,875,1068,793,47.7,823
+federal_national_territory,10,2,3,30.0,3,3,3,30.0,4
+military,21,17,18,85.7,19,20,19,90.5,19
+other_local,98,37,44,44.9,49,60,44,44.9,47
+state,93,6,7,7.5,10,17,9,9.7,30
+tribal,19,9,13,68.4,13,15,13,68.4,14
+university_school,10,6,8,80.0,8,8,8,80.0,8

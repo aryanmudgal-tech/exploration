@@ -1,0 +1,6 @@
+group,listed,no_archived_record_A0,no_real_alert_C,pct_no_real_alert_C,no_real_alert_since_2022_G,no_real_alert_last_24_months_H,no_real_wea_W2,pct_no_real_wea_W2,no_real_wea_excl_missing_persons_W4
+Federal/National/Territory (pooled),10,2,3,30.0,3,3,3,30.0,4
+Local,2087,875,1017,48.7,1145,1377,1038,49.7,1077
+Military,21,17,18,85.7,19,20,19,90.5,19
+State,93,6,7,7.5,10,17,9,9.7,30
+Tribal,19,9,13,68.4,13,15,13,68.4,14

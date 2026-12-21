@@ -1,0 +1,58 @@
+{
+ "warntext_version": "0.2.4",
+ "records_sent_before": "2026-12-20T14:00:00.000Z",
+ "retrieved": "2026-12-21",
+ "rows": {
+  "alerts_messages": 35255,
+  "tests_messages": 49615,
+  "alerts_codes": 86050
+ },
+ "per_message_fields_that_an_authority_table_needs": [
+  "cog_id",
+  "organization",
+  "authority_type",
+  "sent_utc",
+  "msg_type",
+  "event_code",
+  "channel_wea",
+  "wea_handling",
+  "languages",
+  "counties",
+  "about_missing_person",
+  "codes.about_test"
+ ],
+ "ships_per_authority_usage_table": false,
+ "ships_list_of_authorities_with_no_message": false,
+ "listed_authorities": 2230,
+ "group_by_on_warntext": {
+  "listed_with_a_real_Alert_row": 1244,
+  "listed_without": 986,
+  "listed_without_if_nws_credited": 985,
+  "listed_without_any_row_in_either_table": 910,
+  "listed_with_only_test_rows": 69,
+  "listed_with_a_real_Alert_row_flagged_channel_wea": 1217,
+  "listed_with_a_real_Alert_row_not_coded_about_test": 1174,
+  "listed_without_after_about_test_filter_nws_credited": 1055,
+  "listed_with_spanish_in_a_real_Alert_row": 402,
+  "real_Alert_rows": 26850,
+  "real_Alert_rows_with_a_unit_coded_about_test": 1346
+ },
+ "agreement_with_independent_openfema_computation": {
+  "note": "both pulls end on 2026-12-20 (WarnText: records sent before 14:00Z; this replication: newest record 18:33Z)",
+  "B_event_code_rule": {
+   "both": 1244,
+   "warntext_only": 0,
+   "replication_only": 0
+  },
+  "C_with_test_wording_rule_vs_about_test_filter": {
+   "both": 1168,
+   "warntext_only": 6,
+   "replication_only": 3
+  },
+  "WEA_W1_vs_channel_wea": {
+   "both": 1148,
+   "warntext_only": 69,
+   "replication_only": 2
+  }
+ }
+}
