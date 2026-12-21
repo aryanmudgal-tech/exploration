@@ -75,7 +75,7 @@ Give one North Carolina county's public voter file, address points and precinct 
 
 - WebSearch: 6 of 7, all standard. Topics: free audit tools; Esri templates; Louisville award; vendor modules; Kentucky follow-up; Blue Raster deployments.
 - Firecrawl: 1 of 2, no scraping. It surfaced the Caliper product.
-- GitHub: 12 of 12 (repositories and code). One replication-style repository on another topic, no maintained tool.
+- GitHub: 12 of 12 (repositories and code). Several queries returned nothing; no maintained tool found.
 - Also: ArcGIS Online public search, Harvard Dataverse, Zenodo and Hacker News (nothing relevant). An OpenAlex query failed, so its silence means nothing.
 - Not opened because robots rules name AI crawlers: lpm.org, npr.org, spectrumnews1.com, spectrumlocalnews.com.
 - Not established: who won the Louisville contract; any 2027 bill; how many counties use the Caliper product; whether major voter-registration vendors include this check.

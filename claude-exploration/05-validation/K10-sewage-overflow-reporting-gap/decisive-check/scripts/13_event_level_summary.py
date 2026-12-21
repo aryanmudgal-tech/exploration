@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Event-level tally: is a size given in EPA's overflow file, in the event's own description, or in the comment of a
 single-event violation in EPA's ICIS-NPDES data set (same permit, same start date, each violation used once)?
-Extreme-event reports (G9B) and anticipated-bypass notices (G9C) are counted apart: EPA's guide omits their volume.
+Only extreme-event reports (G9B) are set apart: EPA's guide omits the volume there, while its example for an
+anticipated-bypass notice (G9C) includes one.
 Usage: python3 -I 13_event_level_summary.py EPA_CURRENT_DIR NPDES_DIR OUT_DIR"""
 import sys, csv, re, os, collections, datetime as dt
 csv.field_size_limit(10**9); C,N,O=sys.argv[1:4]; os.makedirs(O,exist_ok=True)
@@ -19,12 +20,12 @@ for r in rows(N+'/NPDES_SE_VIOLATIONS.csv'):
 E=list(rows(C+'/sewer_overflow_bypass_report_events.csv'))
 key=lambda r:(r['permit_identifier'],dt.date.fromisoformat(r['sewer_overflow_bypass_start_datetime'][:10]))
 own=lambda r:bool(r['sewer_overflow_bypass_discharge_volume_gallons'].strip() or r['sewer_overflow_bypass_discharge_rate_gph'].strip())
-exempt=lambda r:r['program_report_npdes_data_group_number_code'] in ('G9B','G9C')
+exempt=lambda r:r['program_report_npdes_data_group_number_code']=='G9B'
 out=[]; per=collections.defaultdict(lambda:[0,0,0])
 for s in ('Georgia','Arizona','Kentucky','EPA tool, all jurisdictions'):
     ab={'Georgia':'GA','Arizona':'AZ','Kentucky':'KY'}.get(s)
     X=[r for r in E if (r['electronic_submission_type_code']=='ES2' and r['permit_identifier'][:2]==ab) or (ab is None and r['electronic_submission_type_code']=='ES1')]
-    U=[r for r in X if not exempt(r)]; o=dict(source=s,events=len(X),permits=len({r['permit_identifier'] for r in X}),extreme_event_or_anticipated=len(X)-len(U),events_where_a_volume_is_expected=len(U),of_those_with_volume_or_rate=sum(map(own,U)))
+    U=[r for r in X if not exempt(r)]; o=dict(source=s,events=len(X),permits=len({r['permit_identifier'] for r in X}),extreme_event_reports=len(X)-len(U),events_where_a_volume_is_expected=len(U),of_those_with_volume_or_rate=sum(map(own,U)))
     if ab:
         K=collections.defaultdict(list)
         for r in U: K[key(r)].append(r)
