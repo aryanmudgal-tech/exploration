@@ -42,7 +42,7 @@ FEMA publishes which agencies are authorized to send alerts through its national
 3. Remove tests by reading messages; read sender names to guess who sent what.
 4. Telephone the state to learn whether it relays alerts for counties.
 5. Request vendor logs and local records for channels outside IPAWS.
-6. Publish one event or one state. No reusable table results [S8, S10, S11].
+6. Publish one event or one state. No reusable table was found published with these three stories [S8, S10, S11].
 
 The steps are inferred from the methods those reports and the auditor describe [INF].
 
@@ -116,7 +116,7 @@ Not public: messages on opt-in vendor systems, carrier logs, practice messages, 
 | Phone Alert Atlas [S15] | National map of phone alerts since January 2025 | Per-authority use; single pull dated 2026-10-28 [V-2; live V-me, FC] |
 | Viewers and pullers (426 code hits for the dataset name on 2026-12-18; 427 today [FC]) | Display | Analysis [V-1]; no new entrant in today's searches [V-me]; none found by the fact-check (a repository created 2026-11-28 describes itself as a national alert dashboard with maps and email subscriptions; its description mentions no per-authority usage figures) [FC] |
 | **Newsrooms, nonprofits.** NBC, CBS, ProPublica; an accessibility audit [S25] | One event, state or theme | Reusable national table [V-me, V-2] |
-| **Non-U.S.** France, Spain, Netherlands | Official bodies publish activations or reach themselves | No independent atlas found [SRO, V-1, V-2] |
+| **Non-U.S.** France, Spain, Netherlands | Official bodies are said to publish activations or reach themselves [SRO; no page opened, so unverified, FC] | No independent atlas found [SRO, V-1, V-2; none in four repository searches by the fact-check, which found only home-automation integrations, FC] |
 
 ## 9. Differentiation
 
@@ -204,7 +204,7 @@ This is a context statistic that leans towards good news. The alarming version d
 ## 16. Scores on the rubric
 
 - **Impact 3.** A denominator a professional niche lacks; the path to better alerting is indirect and the high-risk subset is 8 IDs.
-- **Gap 2.** The national table is unpublished, but every ingredient is public, a corpus reproduces the headline in a few lines, and a regional atlas exists.
+- **Gap 2.** No published national table was found, but every ingredient is public, a corpus reproduces the headline in a few lines and already states one national count of authorities with real alerts, and a regional atlas exists.
 - **Recognition 3.** Trade or local press, or a line in someone else's story; the supportable finding is good news with caveats.
 - **Adoption 3.** Usable tomorrow without permission; no stated demand; users will re-derive.
 - **Sophistication 2.** Joins and a clerical resolution of about 2,200 names.
