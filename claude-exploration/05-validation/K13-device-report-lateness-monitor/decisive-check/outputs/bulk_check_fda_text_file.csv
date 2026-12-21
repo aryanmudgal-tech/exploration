@@ -1,0 +1,7 @@
+receipt_month,measure,fda_file_january_2026_copy,api,difference
+202512,all manufacturer reports,241688,241903,215
+202512,all manufacturer reports without narrative text,4,4,0
+202512,late (181+ days),5147,5150,3
+202512,"late, word retrospective",1105,1112,7
+202512,"late, phrase retrospective review",1093,1094,1
+202512,"late, no narrative text",0,0,0

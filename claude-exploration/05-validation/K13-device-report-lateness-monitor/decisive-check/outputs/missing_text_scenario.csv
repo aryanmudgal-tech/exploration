@@ -1,0 +1,5 @@
+case,look_back_review_reports,all_late_reports,share_pct
+look-back review as published: lower bound (no missing text describes one),193524,458568,42.2
+scenario: missing texts like the readable ones of the same code and month,278825,458568,60.8
+upper bound (every missing text describes one),284174,458568,62.0
+missing texts that would have to describe a look-back review for a majority,35760,90650,39.4

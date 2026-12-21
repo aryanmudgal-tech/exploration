@@ -1,0 +1,5 @@
+receipt_month,class_in_bulk_file,partition_manufacturer_reports,partition_class_size,keys_checked,found_by_api,late_in_bulk,late_by_api,word_in_bulk,word_by_api,no_text_in_bulk,no_text_by_api
+202608,late,16410,3360,500,500,500,500,371,371,128,128
+202608,not_late,16410,13050,500,500,0,0,58,58,67,67
+202609,late,16035,3564,500,500,500,500,168,168,328,328
+202609,not_late,16035,12471,500,500,0,0,17,17,204,204

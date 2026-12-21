@@ -1,0 +1,5 @@
+term,sampled_reports_with_term,A,B,C,E,H,share_A_in_sample,low95,high95,share_A_weighted
+retrospective,204,166,35,2,1,0,0.814,0.755,0.861,0.674
+retrospective review,168,166,0,1,1,0,0.988,0.958,0.997,0.995
+retrospective reporting,35,0,35,0,0,0,0.0,0,0.099,0.0
+form 483 (text without the word retrospective),11,0,0,11,0,0,0.0,0,0.259,0.0

@@ -1,0 +1,20 @@
+group,product_code,receipt_months,late_reports_in_wave,reports_read,label_A,label_B,label_C,label_E,label_H,main_label,main_label_share,low95,high95
+with the word,QBJ,2026-04 to 2026-06,84794,35,0,35,0,0,0,B,1.0,0.901,1.0
+with the word,QBJ,2026-07 to 2026-09,46720,19,19,0,0,0,0,A,1.0,0.832,1.0
+with the word,OSR,2026-01 to 2026-10,55464,40,40,0,0,0,0,A,1.0,0.912,1.0
+with the word,QLG,2026-07 to 2026-09,31712,20,20,0,0,0,0,A,1.0,0.839,1.0
+with the word,PZE,2026-07 to 2026-09,8991,12,12,0,0,0,0,A,1.0,0.758,1.0
+with the word,ITJ,2026-07 to 2026-10,4285,6,6,0,0,0,0,A,1.0,0.61,1.0
+with the word,OZP,2026-09 to 2026-11,3497,6,6,0,0,0,0,A,1.0,0.61,1.0
+with the word,HBE,2026-05 to 2026-08,2609,6,6,0,0,0,0,A,1.0,0.61,1.0
+with the word,IOR,2026-07 to 2026-10,2507,6,6,0,0,0,0,A,1.0,0.61,1.0
+with the word,LLI,2026-06 to 2026-10,2496,6,6,0,0,0,0,A,1.0,0.61,1.0
+with the word,DXN,2026-07 to 2026-10,2118,6,6,0,0,0,0,A,1.0,0.61,1.0
+with the word,INM,2026-07 to 2026-10,2023,6,6,0,0,0,0,A,1.0,0.61,1.0
+with the word,REST,2026-01 to 2026-11,17778,36,33,0,2,1,0,A,0.917,0.782,0.971
+text without the word,QBJ,2026-01 to 2026-01,54785,14,0,0,0,0,14,H,1.0,0.785,1.0
+text without the word,QFG,2026-01 to 2026-04,12677,10,0,0,10,0,0,C,1.0,0.722,1.0
+text without the word,BZD,2026-02 to 2026-03,10919,8,8,0,0,0,0,A,1.0,0.676,1.0
+text without the word,NAY,2026-02 to 2026-03,9412,8,0,0,0,0,8,H,1.0,0.676,1.0
+text without the word,REST,2026-01 to 2026-11,12956,20,6,0,0,2,12,H,0.6,0.387,0.781
+text without the word,NAMED_OTHER_MONTHS,2026-01 to 2026-11,2166,6,0,0,1,0,5,H,0.833,0.436,0.97

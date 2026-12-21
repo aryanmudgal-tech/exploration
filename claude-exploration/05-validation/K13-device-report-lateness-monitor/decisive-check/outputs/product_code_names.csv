@@ -1,0 +1,19 @@
+product_code,device_name,device_class,medical_specialty
+QBJ,"Integrated Continuous Glucose Monitoring System, Factory Calibrated",2,Clinical Chemistry
+OSR,Pacemaker/Icd/Crt Non-Implanted Components,3,Unknown
+QLG,"Integrated Continuous Glucose Monitoring System, Factory Calibrated, Not For Use With Automated Insulin Delivery Systems",2,Clinical Chemistry
+PZE,"Sensor, Glucose, Invasive, Non-Adjunctive, Factory-Calibrated, User-Initiated",3,Unknown
+ITJ,"Walker, Mechanical",1,Physical Medicine
+OZP,"Automated Insulin Dosing Device System, Single Hormonal Control",3,Unknown
+HBE,"Drills, Burrs, Trephines & Accessories (Simple, Powered)",2,Neurology
+IOR,"Wheelchair, Mechanical",1,Physical Medicine
+LLI,"Bed, Therapeutic, Ac-Powered, Adjustable Home-Use",2,General Hospital
+DXN,"System, Measurement, Blood-Pressure, Non-Invasive",2,Cardiovascular
+INM,"Chair, With Casters",1,Physical Medicine
+QFG,Alternate Controller Enabled Insulin Infusion Pump,2,Clinical Chemistry
+BZD,"Ventilator, Non-Continuous (Respirator)",2,Anesthesiology
+NAY,"System, Surgical, Computer Controlled Instrument",2,"Gastroenterology, Urology"
+CBK,"Ventilator, Continuous, Facility Use",2,Anesthesiology
+MNS,"Ventilator, Continuous, Non-Life-Supporting",2,Anesthesiology
+MNT,"Continuous, Minimal Ventilatory Support, Facility Use Ventilator",2,Anesthesiology
+DSP,"System, Balloon, Intra-Aortic And Control",2,Cardiovascular
