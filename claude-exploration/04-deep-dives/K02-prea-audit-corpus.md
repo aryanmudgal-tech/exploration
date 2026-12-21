@@ -6,7 +6,7 @@ Date: 2026-12-21. Labels: **[V-today]** opened or computed by this analyst on 20
 >
 > **What it is.** A one-time archive and an open, versioned dataset built from the roughly 3,400 final PREA audit reports (an estimate [INF]: 3,539 completed audits, of which about 95 percent had a downloadable report in the replication sample) that a DOJ-funded directory lets anyone download. It records what each report states (standards exceeded, met and not met; whether corrective action came first; population; interview counts; the 12-month allegation tables with data-quality flags), with a facility lookup and a method note. It ranks nobody.
 >
-> **Verdict.** Worth a 48-hour test first, and only as a short data release: access and parsing are proven, but the headline findings are already public, the engineering is modest, and three sweeps found no professional asking for it.
+> **Verdict.** Worth a 48-hour test first, and only as a short data release: access works and parsing works on a 232-report sample, but the headline findings are already public, the engineering is modest, and three sweeps found no professional asking for it.
 >
 > **Size.** About ten weeks of evenings to a validated first release, then a few hours a quarter. It is not a six-month build. If technical credibility is the main goal, pick another candidate.
 >
