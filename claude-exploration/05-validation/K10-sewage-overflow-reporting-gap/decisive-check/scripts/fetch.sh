@@ -1,5 +1,5 @@
 #!/bin/sh
-# Fetch every public file used by this check (about 35 MB).  Usage: sh fetch.sh DL_DIR
+# Fetch every public file used by this check (about 23 MB).  Usage: sh fetch.sh DL_DIR
 # Plain requests only.  echo.epa.gov asks for a 10 s crawl delay in robots.txt; the other pauses are courtesy.
 set -eu
 DL=$1; HERE=$(cd "$(dirname "$0")" && pwd); mkdir -p "$DL"/echo_all "$DL"/echo_cur "$DL"/npdes "$DL"/ga "$DL"/hist "$DL"/exnet
