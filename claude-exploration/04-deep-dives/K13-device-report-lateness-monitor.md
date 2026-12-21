@@ -1,5 +1,8 @@
 # K13 deep dive: age-on-arrival series and retrospective-filing ledger for FDA device reports
 
+> **Correction, 2026-12-21.** A later check of 270 randomly drawn reports ([decisive check](../05-validation/K13-device-report-lateness-monitor/decisive-check/README.md)) confirmed the count of late reports but not the explanation given here. About 42% (95% interval 39.6% to 45.6%) describe a look-back review by the manufacturer, which is not most of them. About 18% are back-reporting tied to a recall, and about 20% have no text in the public feed. Any wording here that says most late reports come from retrospective reviews is withdrawn.
+
+
 Date: 2026-12-21. Labels: **[V-me]** opened or computed by this analyst on 2026-12-21; **[V-1]**, **[V-2]**, **[V-R]** opened or computed on 2026-12-18 by the first analyst, the second reviewer or the replication analyst; **[INF]** inference; **[SPEC]** speculation; **[FC]** opened or re-computed on 2026-12-21 by an independent fact-checker (details in the fact-check log at the end). "Summary" after V-me means the page was read through a summarising fetch tool. S-numbers resolve to URLs in the source key. All counts are unvalidated openFDA counts of reports (not events or patients) built on awareness dates that manufacturers supply. Nothing here says that any firm broke a reporting rule. Device makers are not named in the text; their names appear only inside source titles and URLs.
 
 > **Summary**

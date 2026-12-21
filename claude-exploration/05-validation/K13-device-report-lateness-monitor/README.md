@@ -1,5 +1,8 @@
 # K13 validation: monitor of late-arriving manufacturer reports of medical-device problems
 
+> **Correction, 2026-12-21.** A later check of 270 randomly drawn reports ([decisive check](decisive-check/README.md)) confirmed the count of late reports but not the explanation given here. About 42% (95% interval 39.6% to 45.6%) describe a look-back review by the manufacturer, which is not most of them. About 18% are back-reporting tied to a recall, and about 20% have no text in the public feed. Any wording here that says most late reports come from retrospective reviews is withdrawn.
+
+
 Independent replication and stress test of the first analyst's numbers. All data were fetched on 2026-12-18 with new code (the first analyst's scripts were not read or reused).
 
 Evidence labels: **VERIFIED** = source opened or computed today (URL given); **INFERENCE** = reasoned from verified facts; **SPECULATION** = guess.

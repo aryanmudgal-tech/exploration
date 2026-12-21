@@ -1,5 +1,8 @@
 # K10 deep dive: sewage-overflow reporting-gap audit (state records against EPA's national file)
 
+> **Correction, 2026-12-21.** The lead finding here, that Georgia's spills reach EPA's national file without their size, is withdrawn as worded. A later check ([decisive check](../05-validation/K10-sewage-overflow-reporting-gap/decisive-check/README.md)) found the amount in a different EPA download (ICIS-NPDES), in a comment field, for 1,020 of the 1,357 Georgia events (75%). The overflow file itself still shows no size for any of them. Two other figures are corrected: Arizona is 0 of 228 events with a size, not 0 of 33, and the combined count is 19 of 1,628, not 19 of 1,433.
+
+
 Date: 2026-12-21. Labels: **[V-me]** VERIFIED today by this analyst (opened or computed); **[V-1]**, **[V-2]**, **[V-R]** VERIFIED on 2026-12-18 by the first analyst, the second reviewer or the replication analyst; **[INF]** INFERENCE; **[SPEC]** SPECULATION; **[SRO]** search result only. S-numbers resolve to URLs in the source key. Every count is a count of reports filed under one jurisdiction's own rules; nothing here says that a utility, a state or EPA broke a rule. **[FC]** marks a claim re-checked on 2026-12-21 by an independent fact-check; classifications and sources are in the Fact-check log at the end.
 
 > **Summary**
