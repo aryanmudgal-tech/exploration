@@ -33,7 +33,7 @@ x, sub, flag = (collections.defaultdict(collections.Counter) for _ in range(3))
 for r in rd("labels_by_wave_month.csv"):
     w, k = wave(r["group"], r["product_code"], r["receipt_month"]), int(r["reports_read"])
     x[w][r["label"]] += k
-    if r["label"] == "A":
+    if r["label"] in "AH":
         sub[w][r["detail"]] += k
     if r["flag"]:
         flag[w][r["flag"]] += k
@@ -72,6 +72,7 @@ report("A or B: any self-described retrospective filing", lambda w: x[w]["A"] + 
 report("A, B, C or E: any stated origin", lambda w: n[w] - x[w]["H"], ALLW, B3)
 for s in ("complaints", "historical_data", "service_records", "unspecified"):
     report("A, material reviewed = " + s, lambda w: sub[w][s], ALLW, B3)
+report("H, maker's narrative fully redacted", lambda w: sub[w]["manufacturer_text_redacted"], ALLW, B3)
 report("A, text ties the review to work on the maker's own reporting process", lambda w: flag[w]["process_correction"], ALLW, B3)
 for k in "ABCE":
     report("among reports with the word: " + k, lambda w: x[w][k], W_, {"late_with_word": WORD})

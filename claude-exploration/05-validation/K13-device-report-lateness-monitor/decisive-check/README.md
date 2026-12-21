@@ -65,7 +65,7 @@ A = look-back review, B = recall-linked reporting, C = FDA inspection or action 
 | QFG, insulin pump | Jan to Apr | 12,677 | C, 10 of 10 | 72 to 100% |
 | BZD, non-continuous ventilator | Feb to Mar | 10,919 | A, 8 of 8 (service records) | 68 to 100% |
 | NAY, computer-controlled surgical system | Feb to Mar | 9,412 | H, 8 of 8 | 68 to 100% |
-| The four codes above, other months | Feb to Aug | 2,166 | H, 5 of 6 (also C 1) | 44 to 97% |
+| The four codes above, other months | Jan to Nov | 2,166 | H, 5 of 6 (also C 1) | 44 to 97% |
 | All other codes | Jan to Nov | 12,956 | H, 12 of 20 (also A 6, E 2) | 39 to 78% |
 
 One code, QBJ, changed its wording three times in the year: redacted in January, recall-linked in April to June, look-back review in July to September. A ledger row therefore needs code, month and wording, not code alone. INFERENCE.

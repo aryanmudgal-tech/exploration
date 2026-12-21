@@ -5,7 +5,7 @@
 set -e
 S="$(cd "$(dirname "$0")" && pwd)"; OUT="$1"; WORK="$2"; DL="$3"
 mkdir -p "$OUT" "$WORK" "$DL/cache"; export K13_CHECK_CACHE="$DL/cache"
-py() { n="$1"; shift; echo "== $n"; python3 -I "$S/$n" "$@"; }
+py() { n="$1"; shift; echo "== $n"; python3 -I -B "$S/$n" "$@"; }
 py frame.py "$S" "$OUT"                          # 1  late reports by month and product code, with and without the word
 py notext.py "$S" "$OUT"                         # 1b late reports with no narrative text in the feed
 py textgap.py "$S" "$OUT"                        # 1c the same gap for all manufacturer reports
