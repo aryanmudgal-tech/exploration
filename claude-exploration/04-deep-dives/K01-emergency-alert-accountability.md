@@ -26,7 +26,7 @@ FEMA publishes which agencies are authorized to send alerts through its national
 
 ## 2. Evidence
 
-- **GAO-20-294** (February 2020): the 17.2% figure; recommendation to the FCC on goals and measures listed "Open" in an Internet Archive capture of 2026-09-26 [S5; V-R, V-1]. gao.gov answered HTTP 403 today, so the status could not be re-read [V-me].
+- **GAO-20-294** (February 2020): the 17.2% figure; recommendation to the FCC on goals and measures listed "Open" in an Internet Archive capture of 2026-09-26 [S5; V-R, V-1; capture re-read, FC]. gao.gov answered HTTP 403 today, so the live status could not be re-read [V-me, FC].
 - **CRS R48363, version 7** (2026-01-15): "It is unclear, given the available data, how many alerting authorities are trained in writing effective alerts and how many undergo regular training or exercises" [S6, V-me]. This is a footnote about training, not a request for usage counts.
 - **California State Auditor 2025-114** (2026-12-01): its alert recommendation asks the state emergency office to set, by June 2027, standards for verifying that phone alerts were sent. It does not ask for usage reporting [S7, V-me].
 - **ProPublica** (2025-08-28): at least 15 federally declared major disasters since 2016 with missing or late IPAWS alerts; the annual training and recertification process Congress required in late 2019 "remains in the works", and a FEMA spokesperson said its parent department did not approve the funding for a contract to create it [S8; article text read directly, FC]. No dataset is linked from the article as read [FC; absence, not proof].
@@ -136,7 +136,7 @@ What would stop them next month: nothing known [INF]. WarnText could probably ad
 - *Cohorts.* Report "first seen by" dates, since captures are irregular.
 - *Wording and privacy.* Drop sender addresses; no text of alerts about people.
 
-**Validation.** Yearly record counts equal the server's for all 15 years [V-R]. Agreement with WarnText on all 1,244 IDs under the event-code rule [V-R]. GAO's window reproduced within 5% (246 against 236) [V-R]. Separately written recount today: 909 with no record and 985 with no non-test-coded alert, both exact; 1,040 (46.6%) with no real alert and 1,105 of 2,184 (50.6%) with a non-missing-person phone alert under my own wording rules, against 1,058 and 1,076 [V-me; the scripts are outside the repository, so the 1,040, 1,105 and 258 could not be reproduced, FC]. Fact-check recount from WarnText 0.2.4 and FEMA's list as downloaded 2026-12-21: 909 and 985 exact; 1,055 with no Alert that WarnText does not code as a test; 1,077 of 2,184 (49.3%) with a non-test, non-missing-person phone alert; 245 IDs in GAO's window; 673 of 1,618 in the January 2022 cohort [FC]. The yearly counts for 2022 and 2025 match the server; the "15 of 15" claim rests on the replication's own output file [V-R]. Still missing: the hand audit.
+**Validation.** Yearly record counts equal the server's for all 15 years [V-R]. Agreement with WarnText on all 1,244 IDs under the event-code rule [V-R]. GAO's window reproduced within 5% (246 against 236) [V-R]. Separately written recount today: 909 with no record and 985 with no non-test-coded alert, both exact; 1,040 (46.6%) with no real alert and 1,105 of 2,184 (50.6%) with a non-missing-person phone alert under my own wording rules, against 1,058 and 1,076 [V-me; the scripts are outside the repository, so the 1,040, 1,105 and 258 could not be reproduced, FC]. Fact-check recount from WarnText 0.2.4 and FEMA's list as downloaded 2026-12-21: 909 and 985 exact; 1,055 listed IDs with no Alert left once messages WarnText codes as tests are dropped; 1,077 of 2,184 (49.3%) with a non-test, non-missing-person phone alert; 245 IDs in GAO's window; 673 of 1,618 in the January 2022 cohort [FC]. The yearly counts for 2022 and 2025 match the server; the "15 of 15" claim rests on the replication's own output file [V-R]. Still missing: the hand audit.
 
 **Timeline at 10 to 15 hours a week.** The counting is done. Week 1: the 48-hour test. Week 2: full-text re-pull, relay register for ten states, county coverage table. Week 3: per-ID table, methods note, privacy pass. Week 4: upstream offer, two outside readers, release. Week 5: buffer. Then two to three hours a quarter.
 
@@ -147,7 +147,7 @@ What would stop them next month: nothing known [INF]. WarnText could probably ad
 Plan only; nobody has been contacted.
 
 1. **WarnText's maintainer:** an issue proposing an `authorities` table with tests and the methods note. The corpus already carries every input, and a table inside it would outlive this project.
-2. **NBC 5 Investigates data reporter:** the Texas cut (180 listed IDs, 92 with no real alert under their own ID [V-R]) with the covered share and the script. Their series stopped at authorization, and the Texas session convenes 2027-01-12 [S24, V-me].
+2. **NBC 5 Investigates data reporter:** the Texas cut (180 listed IDs, 92 with no real alert under their own ID [V-R; both reproduced, FC]) with the covered share and the script. The one story read from their series stopped at authorization [S10], and the Texas session convenes 2027-01-12 [S24, V-me, FC].
 3. **ProPublica's reporters on the 2025 story:** the cohort table and GAO comparison, as a denominator.
 4. **The CRS analyst for R48363:** the DOI and two neutral paragraphs; version 7 still cites 2020 figures.
 5. **One state alert-and-warning coordinator** (California, given the auditor's June 2027 deadline [S7]): the state table, with a request to correct relay handling.
@@ -173,22 +173,22 @@ This is a context statistic that leans towards good news. The alarming version d
 - The hand audit finds 3 or more of 50 unflagged rows wrong, or more than 10 unresolvable: publish no per-ID table (end of the 48-hour test).
 - No substantive reply within four weeks of the offers (by 2027-02-15): stop; the validation folder stays as the only output.
 - WarnText, FEMA, the regional atlas's maker or a newsroom publishes a national per-authority usage table first: stop and contribute the caveats.
-- FEMA adds a last-alert column, or H.R. 5154 is enacted: stop.
+- FEMA adds a last-alert column, or any official per-authority report of live-alert use appears: stop. Enactment of H.R. 5154 alone is no longer a stop condition, because the report it requires as introduced covers training, testing and exercises per authority and not live-alert use; if it is enacted, re-assess [changed by the fact-check, FC].
 - OpenFEMA sets a deprecation date or rescinds use: stop.
 - More than 60 hours spent without a release by 2027-03-01: stop.
 
 ## 15. Verified facts, reasonable inferences, speculation
 
 **Verified**
-- 2,230 listed IDs on a page dated 2026-12-07, with no usage column [S3, V-me].
-- 84,880 non-weather records, all with status "Actual" [S1, V-R, V-me].
-- 909 listed IDs (40.8%) have no archived record; 985 no non-test-coded alert; 1,058 (47.4%) no real alert, range 984 to 1,070 [V-R; first two exact V-me].
-- 1,076 of 2,184 (49.3%) have sent a real non-missing-person phone alert; GAO found 236 of 1,372 in 2019 [V-R].
-- Of 1,618 IDs listed since January 2022, 674 (41.7%) have no real alert ever [V-R].
-- 225 of 770 such county IDs were covered by another sender's targeted alert [V-R].
-- Archive volume fell from 505,278 (2022) to 15,993 (2025) because the weather service limited its feed from July 2023; other senders' records rose [S17, V-R; counts V-me].
-- WarnText 0.2.4 has no authority table [S12, V-me].
-- Neither bill has moved since September 2025 [S19, V-me].
+- 2,230 listed IDs on a page dated 2026-12-07, with no usage column [S3, V-me, FC].
+- 84,880 non-weather records, all with status "Actual" [S1, V-R, V-me; the total was not re-counted on the server by the fact-check (503); the 84,870 rows in WarnText 0.2.4 all have status "Actual", FC].
+- 909 listed IDs (40.8%) have no archived record; 985 no non-test-coded alert; 1,058 (47.4%) no real alert, range 984 to 1,070 [V-R; first two exact V-me and FC; 1,055 under WarnText's test coding, FC].
+- 1,076 of 2,184 (49.3%) have sent a real non-missing-person phone alert; GAO found 236 of 1,372 in 2019 [V-R; 1,077 in the fact-check's recount; GAO figure read in the archived PDF, FC]. The two shares have different denominators (1,372 authorities in 2019; 2,184 listed IDs today) and IDs are not agencies.
+- Of 1,618 IDs listed since January 2022, 674 (41.7%) have no real alert ever [V-R; 1,618 reproduced from the archived list copy, 673 under WarnText's test coding, FC].
+- 225 of 770 such county IDs were covered by another sender's targeted alert [V-R; taken from the replication's output, not re-run, FC].
+- Archive volume fell from 505,278 (2022) to 15,993 (2025); the weather service's notice of 19 July 2023 says it stopped sending its full message set to IPAWS on or after 20 July 2023; other senders' records rose [S17, V-R; counts V-me, FC]. That the notice explains the fall is an inference from timing [INF].
+- WarnText 0.2.4 has no authority table [S12, V-me, FC].
+- Neither bill shows a recorded action after September 2025 [S19, V-me; GovInfo bill-status files, FC].
 
 **Reasonable inferences**
 - Recent enrolment explains about six points of the 47.4% [V-R figures].
@@ -223,7 +223,7 @@ This is a context statistic that leans towards good news. The alarming version d
 
 ## 18. Candidate launch headlines
 
-1. **"Half of the agencies cleared to send phone alerts through FEMA's system have now sent one, up from fewer than one in five in 2019."** Must be true: same definition as GAO; IDs stand in fairly for agencies. Verified: 49.3% against 17.2%, and the method reproduces GAO's window as 246 against 236 [V-R]; 50.6% under my rules [V-me]. Not verified: the ID-to-agency audit.
+1. **"Half of the agencies cleared to send phone alerts through FEMA's system have now sent one, up from fewer than one in five in 2019."** Must be true: same definition as GAO; IDs stand in fairly for agencies. Verified: 49.3% against 17.2%, and the method reproduces GAO's window as 246 against 236 [V-R; 49.3% and 245 in the fact-check's recount, FC]; 50.6% under my rules [V-me; not reproducible, FC]. Not verified: the ID-to-agency audit. As worded the headline overstates what is verified: the count is of IDs, not agencies, and 49.3% is "about half" [FC].
 2. **"Joining is not using: four in ten alerting IDs listed since January 2022 have never sent a real alert under their own ID."** Must be true: the 2022 archive capture is complete. Verified: 674 of 1,618 [V-R].
 3. **"Nearly half of listed IDs show no real alert of their own; for three in ten such county IDs, another agency's targeted alert covered the county."** Verified: 1,058 of 2,230; 225 of 770 [V-R].
 4. **Not supportable:** "Millions live in high-risk counties whose officials have never sent a phone alert." The verified residue is 8 county IDs [V-R].
@@ -243,7 +243,7 @@ This is a context statistic that leans towards good news. The alarming version d
 - S2 https://www.fema.gov/api/open/v1/OpenFemaDataSets
 - S3 https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/alerting-authorities/agencies-organizations
 - S4 https://www.fema.gov/about/openfema/terms-conditions and https://www.fema.gov/about/openfema/api
-- S5 https://www.gao.gov/products/gao-20-294 (403 today); https://web.archive.org/web/20260922045340/https://www.gao.gov/assets/gao-20-294.pdf
+- S5 https://www.gao.gov/products/gao-20-294 (403 today); https://web.archive.org/web/20260922045340/https://www.gao.gov/assets/gao-20-294.pdf ; recommendation status from https://web.archive.org/web/20260926173708/https://www.gao.gov/products/gao-20-294 [FC]
 - S6 https://www.congress.gov/crs_external_products/R/PDF/R48363/R48363.7.pdf
 - S7 https://www.auditor.ca.gov/reports/2025-114/
 - S8 https://www.propublica.org/article/ipaws-emergency-alerts-local-official-failures
@@ -257,8 +257,8 @@ This is a context statistic that leans towards good news. The alarming version d
 - S16 https://mesonet.agron.iastate.edu/json/vtec_events_byugc.py?ugc=TXC265&sdate=2025-07-03&edate=2025-07-06
 - S17 https://www.weather.gov/media/notification/pdf_2023_24/scn23-82_cap_change_for_ipaws.pdf
 - S18 https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/ipaws-technical-support-services-facility/monthly-proficiency-demonstration-scenarios
-- S19 https://api.congress.gov/v3/bill/119/hr/5154 and https://api.congress.gov/v3/bill/119/hr/4669
-- S20 https://www.federalregister.gov/documents/2026/07/31/2026-15600/ ; https://www.federalregister.gov/documents/2026/12/21/2026-25867/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated ; https://docs.fcc.gov/public/attachments/DA-26-1341A1.pdf
+- S19 https://api.congress.gov/v3/bill/119/hr/5154 and https://api.congress.gov/v3/bill/119/hr/4669 (the demonstration key answered 429 to the fact-check; it used the published bulk files https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5154.xml and https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4669.xml, and the bill texts https://www.govinfo.gov/content/pkg/BILLS-119hr5154ih/xml/BILLS-119hr5154ih.xml and https://www.govinfo.gov/content/pkg/BILLS-119hr4669ih/xml/BILLS-119hr4669ih.xml) [FC]
+- S20 https://www.federalregister.gov/documents/2026/07/31/2026-15600/ ; https://www.federalregister.gov/documents/2026/12/21/2026-25867/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated ; https://docs.fcc.gov/public/attachments/DA-26-1341A1.pdf ; docket filings list from the FCC's public filings API, https://publicapi.fcc.gov/ecfs/filings (proceeding 15-91, newest first) [FC]
 - S21 https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Counties.zip
 - S22 https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip
 - S23 https://web.archive.org/web/20220119113052/https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/alerting-authorities/agencies-organizations (and later captures)
