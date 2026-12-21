@@ -1,0 +1,100 @@
+{
+ "questionnaire": {
+  "all": {
+   "reports_quoting_the_questionnaire": 56,
+   "of_fair_pairs": 105,
+   "table_equals_questionnaire": 28,
+   "table_differs": 28,
+   "sum_questionnaire": 1081,
+   "sum_table": 1139,
+   "sum_agency": 1047,
+   "gap_questionnaire_to_agency": 294,
+   "gap_table_to_agency": 302,
+   "where_they_differ": {
+    "table_closer_to_agency": 15,
+    "questionnaire_closer": 11,
+    "equally_far": 2,
+    "gap_questionnaire": 237,
+    "gap_table": 245
+   }
+  },
+  "IL": {
+   "reports_quoting_the_questionnaire": 26,
+   "of_fair_pairs": 26,
+   "table_equals_questionnaire": 9,
+   "table_differs": 17,
+   "sum_questionnaire": 554,
+   "sum_table": 568,
+   "sum_agency": 593,
+   "gap_questionnaire_to_agency": 85,
+   "gap_table_to_agency": 51,
+   "where_they_differ": {
+    "table_closer_to_agency": 11,
+    "questionnaire_closer": 5,
+    "equally_far": 1,
+    "gap_questionnaire": 65,
+    "gap_table": 31
+   }
+  },
+  "GA": {
+   "reports_quoting_the_questionnaire": 20,
+   "of_fair_pairs": 45,
+   "table_equals_questionnaire": 18,
+   "table_differs": 2,
+   "sum_questionnaire": 197,
+   "sum_table": 197,
+   "sum_agency": 229,
+   "gap_questionnaire_to_agency": 38,
+   "gap_table_to_agency": 38,
+   "where_they_differ": {
+    "table_closer_to_agency": 1,
+    "questionnaire_closer": 1,
+    "equally_far": 0,
+    "gap_questionnaire": 3,
+    "gap_table": 3
+   }
+  },
+  "SC": {
+   "reports_quoting_the_questionnaire": 8,
+   "of_fair_pairs": 15,
+   "table_equals_questionnaire": 1,
+   "table_differs": 7,
+   "sum_questionnaire": 118,
+   "sum_table": 114,
+   "sum_agency": 105,
+   "gap_questionnaire_to_agency": 39,
+   "gap_table_to_agency": 37,
+   "where_they_differ": {
+    "table_closer_to_agency": 2,
+    "questionnaire_closer": 4,
+    "equally_far": 1,
+    "gap_questionnaire": 37,
+    "gap_table": 35
+   }
+  },
+  "PA": {
+   "reports_quoting_the_questionnaire": 2,
+   "of_fair_pairs": 15,
+   "table_equals_questionnaire": 0,
+   "table_differs": 2,
+   "sum_questionnaire": 212,
+   "sum_table": 260,
+   "sum_agency": 120,
+   "gap_questionnaire_to_agency": 132,
+   "gap_table_to_agency": 176,
+   "where_they_differ": {
+    "table_closer_to_agency": 1,
+    "questionnaire_closer": 1,
+    "equally_far": 0,
+    "gap_questionnaire": 132,
+    "gap_table": 176
+   }
+  }
+ },
+ "zero_but_outcomes": {
+  "reports_with_a_stated_abuse_total": 435,
+  "state_zero_abuse_allegations": 78,
+  "of_these_list_an_abuse_outcome": 1,
+  "of_these_state_zero_harassment_but_list_a_harassment_outcome": 4
+ }
+}

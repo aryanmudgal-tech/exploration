@@ -1,0 +1,35 @@
+{
+ "reports_with_full_overview_tables": 434,
+ "reports_large_enough_to_test": 205,
+ "pairs_with_20_or_more_equal_cells": 4,
+ "pairs": [
+  {
+   "overview_cells_equal": "21 of 24",
+   "of_which_nonzero": 15,
+   "outcome_cells_equal": "54 of 54",
+   "outcome_nonzero_equal": 25,
+   "outcome_nonzero_cells": 25
+  },
+  {
+   "overview_cells_equal": "20 of 24",
+   "of_which_nonzero": 12,
+   "outcome_cells_equal": "40 of 54",
+   "outcome_nonzero_equal": 1,
+   "outcome_nonzero_cells": 12
+  },
+  {
+   "overview_cells_equal": "20 of 24",
+   "of_which_nonzero": 8,
+   "outcome_cells_equal": "34 of 54",
+   "outcome_nonzero_equal": 0,
+   "outcome_nonzero_cells": 16
+  },
+  {
+   "overview_cells_equal": "20 of 24",
+   "of_which_nonzero": 2,
+   "outcome_cells_equal": "44 of 54",
+   "outcome_nonzero_equal": 2,
+   "outcome_nonzero_cells": 11
+  }
+ ]
+}

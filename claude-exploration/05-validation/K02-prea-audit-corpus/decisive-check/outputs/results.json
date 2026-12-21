@@ -1,0 +1,1820 @@
+{
+ "fair": {
+  "IL+GA+SC state-run | abuse": {
+   "n": 75,
+   "observed": {
+    "exact": 20,
+    "within10": 30,
+    "within25": 46,
+    "25to50": 16,
+    "over50": 13
+   },
+   "within25_or_one_allegation": 56,
+   "sums_differ_by_pct": -5.2,
+   "meets_pass_mark": true,
+   "within1": 44,
+   "within2": 60,
+   "within3": 63,
+   "audit_higher": 24,
+   "audit_lower": 31,
+   "over50_audit_higher": 10,
+   "over50_audit_lower": 3,
+   "over50_agency_zero": 2,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 710,
+   "sum_agency": 749,
+   "mean_abs_diff": 1.88,
+   "mean_abs_diff_window_only": 0.94,
+   "median_abs_diff": 1,
+   "pearson": 0.9723208164230999,
+   "spearman": 0.9412640954528516,
+   "window_only_expected": {
+    "exact": [
+     35.0,
+     28,
+     42
+    ],
+    "within10": [
+     47.0,
+     40,
+     54
+    ],
+    "within25": [
+     61.5,
+     56,
+     67
+    ],
+    "over50": [
+     4.8,
+     2,
+     9
+    ],
+    "within1": [
+     58.8,
+     53,
+     65
+    ],
+    "within3": [
+     71.6,
+     68,
+     74
+    ]
+   },
+   "outside_window_only_95pct": 15
+  },
+  "IL+GA state-run (first look) | abuse": {
+   "n": 60,
+   "observed": {
+    "exact": 17,
+    "within10": 26,
+    "within25": 39,
+    "25to50": 12,
+    "over50": 9
+   },
+   "within25_or_one_allegation": 47,
+   "sums_differ_by_pct": -4.4,
+   "meets_pass_mark": true,
+   "within1": 38,
+   "within2": 49,
+   "within3": 52,
+   "audit_higher": 18,
+   "audit_lower": 25,
+   "over50_audit_higher": 7,
+   "over50_audit_lower": 2,
+   "over50_agency_zero": 2,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 602,
+   "sum_agency": 630,
+   "mean_abs_diff": 1.73,
+   "mean_abs_diff_window_only": 0.99,
+   "median_abs_diff": 1.0,
+   "pearson": 0.9787167842814383,
+   "spearman": 0.9560090391292256,
+   "window_only_expected": {
+    "exact": [
+     28.0,
+     22,
+     34
+    ],
+    "within10": [
+     38.2,
+     32,
+     44
+    ],
+    "within25": [
+     49.6,
+     45,
+     54
+    ],
+    "over50": [
+     4.3,
+     1,
+     8
+    ],
+    "within1": [
+     46.3,
+     41,
+     51
+    ],
+    "within3": [
+     56.8,
+     54,
+     59
+    ]
+   },
+   "outside_window_only_95pct": 9
+  },
+  "SC (added after rules fixed) | abuse": {
+   "n": 15,
+   "observed": {
+    "exact": 3,
+    "within10": 4,
+    "within25": 7,
+    "25to50": 4,
+    "over50": 4
+   },
+   "within25_or_one_allegation": 9,
+   "sums_differ_by_pct": -9.2,
+   "meets_pass_mark": true,
+   "within1": 6,
+   "within2": 11,
+   "within3": 11,
+   "audit_higher": 6,
+   "audit_lower": 6,
+   "over50_audit_higher": 3,
+   "over50_audit_lower": 1,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 108,
+   "sum_agency": 119,
+   "mean_abs_diff": 2.47,
+   "mean_abs_diff_window_only": 0.75,
+   "median_abs_diff": 2,
+   "pearson": 0.8877778086506306,
+   "spearman": 0.8493773809260875,
+   "window_only_expected": {
+    "exact": [
+     7.1,
+     4,
+     10
+    ],
+    "within10": [
+     8.8,
+     6,
+     12
+    ],
+    "within25": [
+     11.9,
+     9,
+     14
+    ],
+    "over50": [
+     0.5,
+     0,
+     2
+    ],
+    "within1": [
+     12.6,
+     10,
+     15
+    ],
+    "within3": [
+     14.8,
+     14,
+     15
+    ]
+   },
+   "outside_window_only_95pct": 6
+  },
+  "IL | abuse": {
+   "n": 26,
+   "observed": {
+    "exact": 4,
+    "within10": 8,
+    "within25": 15,
+    "25to50": 4,
+    "over50": 7
+   },
+   "within25_or_one_allegation": 18,
+   "sums_differ_by_pct": -4.1,
+   "meets_pass_mark": true,
+   "within1": 14,
+   "within2": 19,
+   "within3": 22,
+   "audit_higher": 10,
+   "audit_lower": 12,
+   "over50_audit_higher": 6,
+   "over50_audit_lower": 1,
+   "over50_agency_zero": 2,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 232,
+   "sum_agency": 242,
+   "mean_abs_diff": 2.08,
+   "mean_abs_diff_window_only": 1.06,
+   "median_abs_diff": 1.0,
+   "pearson": 0.9739063378130317,
+   "spearman": 0.9032049221854429,
+   "window_only_expected": {
+    "exact": [
+     11.3,
+     7,
+     16
+    ],
+    "within10": [
+     14.6,
+     11,
+     19
+    ],
+    "within25": [
+     20.6,
+     17,
+     24
+    ],
+    "over50": [
+     2.5,
+     0,
+     5
+    ],
+    "within1": [
+     19.8,
+     16,
+     23
+    ],
+    "within3": [
+     24.5,
+     23,
+     26
+    ]
+   },
+   "outside_window_only_95pct": 3
+  },
+  "GA state-run | abuse": {
+   "n": 34,
+   "observed": {
+    "exact": 13,
+    "within10": 18,
+    "within25": 24,
+    "25to50": 8,
+    "over50": 2
+   },
+   "within25_or_one_allegation": 29,
+   "sums_differ_by_pct": -4.6,
+   "meets_pass_mark": true,
+   "within1": 24,
+   "within2": 30,
+   "within3": 30,
+   "audit_higher": 8,
+   "audit_lower": 13,
+   "over50_audit_higher": 1,
+   "over50_audit_lower": 1,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 2,
+   "sum_audit": 370,
+   "sum_agency": 388,
+   "mean_abs_diff": 1.47,
+   "mean_abs_diff_window_only": 0.93,
+   "median_abs_diff": 1.0,
+   "pearson": 0.9827668081279007,
+   "spearman": 0.9826670509186654,
+   "window_only_expected": {
+    "exact": [
+     16.7,
+     12,
+     21
+    ],
+    "within10": [
+     23.5,
+     19,
+     28
+    ],
+    "within25": [
+     28.9,
+     25,
+     32
+    ],
+    "over50": [
+     1.8,
+     0,
+     4
+    ],
+    "within1": [
+     26.5,
+     23,
+     30
+    ],
+    "within3": [
+     32.2,
+     30,
+     34
+    ]
+   },
+   "outside_window_only_95pct": 6
+  },
+  "GA private and county | abuse": {
+   "n": 11,
+   "observed": {
+    "exact": 5,
+    "within10": 5,
+    "within25": 7,
+    "25to50": 0,
+    "over50": 4
+   },
+   "within25_or_one_allegation": 10,
+   "sums_differ_by_pct": -13.0,
+   "meets_pass_mark": true,
+   "within1": 8,
+   "within2": 8,
+   "within3": 9,
+   "audit_higher": 2,
+   "audit_lower": 4,
+   "over50_audit_higher": 2,
+   "over50_audit_lower": 2,
+   "over50_agency_zero": 1,
+   "over50_max_abs_diff": 4,
+   "sum_audit": 40,
+   "sum_agency": 46,
+   "mean_abs_diff": 1.45,
+   "mean_abs_diff_window_only": 0.52,
+   "median_abs_diff": 1,
+   "pearson": 0.9734351687105428,
+   "spearman": 0.7677159338596802,
+   "window_only_expected": {
+    "exact": [
+     7.7,
+     5,
+     10
+    ],
+    "within10": [
+     8.6,
+     6,
+     11
+    ],
+    "within25": [
+     9.3,
+     7,
+     11
+    ],
+    "over50": [
+     1.2,
+     0,
+     3
+    ],
+    "within1": [
+     9.8,
+     8,
+     11
+    ],
+    "within3": [
+     10.7,
+     10,
+     11
+    ]
+   },
+   "outside_window_only_95pct": 1
+  },
+  "IL+GA+SC, every operator | abuse": {
+   "n": 86,
+   "observed": {
+    "exact": 25,
+    "within10": 35,
+    "within25": 53,
+    "25to50": 16,
+    "over50": 17
+   },
+   "within25_or_one_allegation": 66,
+   "sums_differ_by_pct": -5.7,
+   "meets_pass_mark": true,
+   "within1": 52,
+   "within2": 68,
+   "within3": 72,
+   "audit_higher": 26,
+   "audit_lower": 35,
+   "over50_audit_higher": 12,
+   "over50_audit_lower": 5,
+   "over50_agency_zero": 3,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 750,
+   "sum_agency": 795,
+   "mean_abs_diff": 1.83,
+   "mean_abs_diff_window_only": 0.89,
+   "median_abs_diff": 1.0,
+   "pearson": 0.9726080439027309,
+   "spearman": 0.9452218993631505,
+   "window_only_expected": {
+    "exact": [
+     42.7,
+     35,
+     50
+    ],
+    "within10": [
+     55.5,
+     48,
+     63
+    ],
+    "within25": [
+     70.8,
+     65,
+     77
+    ],
+    "over50": [
+     6.0,
+     2,
+     10
+    ],
+    "within1": [
+     68.6,
+     62,
+     75
+    ],
+    "within3": [
+     82.3,
+     79,
+     85
+    ]
+   },
+   "outside_window_only_95pct": 16
+  },
+  "IL+GA+SC state-run, count >= 5 | abuse": {
+   "n": 40,
+   "observed": {
+    "exact": 5,
+    "within10": 15,
+    "within25": 29,
+    "25to50": 9,
+    "over50": 2
+   },
+   "within25_or_one_allegation": 29,
+   "sums_differ_by_pct": -9.2,
+   "meets_pass_mark": true,
+   "within1": 17,
+   "within2": 28,
+   "within3": 30,
+   "audit_higher": 10,
+   "audit_lower": 25,
+   "over50_audit_higher": 0,
+   "over50_audit_lower": 2,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 621,
+   "sum_agency": 684,
+   "mean_abs_diff": 2.62,
+   "mean_abs_diff_window_only": 1.34,
+   "median_abs_diff": 2.0,
+   "pearson": 0.9636911540814519,
+   "spearman": 0.9098569652854721,
+   "window_only_expected": {
+    "exact": [
+     12.7,
+     7,
+     18
+    ],
+    "within10": [
+     24.6,
+     19,
+     30
+    ],
+    "within25": [
+     37.2,
+     34,
+     40
+    ],
+    "over50": [
+     0.3,
+     0,
+     2
+    ],
+    "within1": [
+     26.9,
+     22,
+     32
+    ],
+    "within3": [
+     36.8,
+     34,
+     39
+    ]
+   },
+   "outside_window_only_95pct": 9
+  },
+  "IL+GA+SC state-run, count < 5 | abuse": {
+   "n": 35,
+   "observed": {
+    "exact": 15,
+    "within10": 15,
+    "within25": 17,
+    "25to50": 7,
+    "over50": 11
+   },
+   "within25_or_one_allegation": 27,
+   "sums_differ_by_pct": 36.9,
+   "meets_pass_mark": false,
+   "within1": 27,
+   "within2": 32,
+   "within3": 33,
+   "audit_higher": 14,
+   "audit_lower": 6,
+   "over50_audit_higher": 10,
+   "over50_audit_lower": 1,
+   "over50_agency_zero": 2,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 89,
+   "sum_agency": 65,
+   "mean_abs_diff": 1.03,
+   "mean_abs_diff_window_only": 0.48,
+   "median_abs_diff": 1,
+   "pearson": 0.7375052862688553,
+   "spearman": 0.7901114497971445,
+   "window_only_expected": {
+    "exact": [
+     22.4,
+     18,
+     27
+    ],
+    "within10": [
+     22.4,
+     18,
+     27
+    ],
+    "within25": [
+     24.4,
+     20,
+     29
+    ],
+    "over50": [
+     4.5,
+     1,
+     8
+    ],
+    "within1": [
+     31.9,
+     29,
+     35
+    ],
+    "within3": [
+     34.8,
+     34,
+     35
+    ]
+   },
+   "outside_window_only_95pct": 6
+  },
+  "IL+GA+SC state-run | both": {
+   "n": 75,
+   "observed": {
+    "exact": 19,
+    "within10": 38,
+    "within25": 56,
+    "25to50": 8,
+    "over50": 11
+   },
+   "within25_or_one_allegation": 58,
+   "sums_differ_by_pct": -3.8,
+   "meets_pass_mark": true,
+   "within1": 41,
+   "within2": 50,
+   "within3": 57,
+   "audit_higher": 21,
+   "audit_lower": 35,
+   "over50_audit_higher": 6,
+   "over50_audit_lower": 5,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 8,
+   "sum_audit": 1359,
+   "sum_agency": 1413,
+   "mean_abs_diff": 2.4,
+   "mean_abs_diff_window_only": 1.46,
+   "median_abs_diff": 1,
+   "pearson": 0.9878613142612042,
+   "spearman": 0.9489007980870721,
+   "window_only_expected": {
+    "exact": [
+     26.8,
+     20,
+     34
+    ],
+    "within10": [
+     46.2,
+     39,
+     53
+    ],
+    "within25": [
+     65.2,
+     60,
+     70
+    ],
+    "over50": [
+     2.2,
+     0,
+     5
+    ],
+    "within1": [
+     49.7,
+     43,
+     56
+    ],
+    "within3": [
+     67.1,
+     63,
+     71
+    ]
+   },
+   "outside_window_only_95pct": 16
+  },
+  "IL | both": {
+   "n": 26,
+   "observed": {
+    "exact": 7,
+    "within10": 13,
+    "within25": 22,
+    "25to50": 2,
+    "over50": 2
+   },
+   "within25_or_one_allegation": 22,
+   "sums_differ_by_pct": -4.4,
+   "meets_pass_mark": true,
+   "within1": 15,
+   "within2": 19,
+   "within3": 20,
+   "audit_higher": 8,
+   "audit_lower": 11,
+   "over50_audit_higher": 0,
+   "over50_audit_lower": 2,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 8,
+   "sum_audit": 567,
+   "sum_agency": 593,
+   "mean_abs_diff": 2.08,
+   "mean_abs_diff_window_only": 1.92,
+   "median_abs_diff": 1.0,
+   "pearson": 0.994157720723284,
+   "spearman": 0.9452371797492273,
+   "window_only_expected": {
+    "exact": [
+     7.6,
+     4,
+     12
+    ],
+    "within10": [
+     14.7,
+     11,
+     19
+    ],
+    "within25": [
+     22.4,
+     19,
+     25
+    ],
+    "over50": [
+     0.6,
+     0,
+     2
+    ],
+    "within1": [
+     15.4,
+     11,
+     19
+    ],
+    "within3": [
+     21.7,
+     19,
+     24
+    ]
+   },
+   "outside_window_only_95pct": 4
+  },
+  "GA state-run | both": {
+   "n": 34,
+   "observed": {
+    "exact": 11,
+    "within10": 21,
+    "within25": 26,
+    "25to50": 4,
+    "over50": 4
+   },
+   "within25_or_one_allegation": 28,
+   "sums_differ_by_pct": -7.2,
+   "meets_pass_mark": true,
+   "within1": 21,
+   "within2": 25,
+   "within3": 28,
+   "audit_higher": 4,
+   "audit_lower": 19,
+   "over50_audit_higher": 1,
+   "over50_audit_lower": 3,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 5,
+   "sum_audit": 571,
+   "sum_agency": 615,
+   "mean_abs_diff": 2.12,
+   "mean_abs_diff_window_only": 1.26,
+   "median_abs_diff": 1.0,
+   "pearson": 0.9888469294159528,
+   "spearman": 0.9808164633612891,
+   "window_only_expected": {
+    "exact": [
+     13.8,
+     9,
+     18
+    ],
+    "within10": [
+     22.6,
+     18,
+     27
+    ],
+    "within25": [
+     30.0,
+     27,
+     33
+    ],
+    "over50": [
+     1.3,
+     0,
+     3
+    ],
+    "within1": [
+     23.5,
+     19,
+     28
+    ],
+    "within3": [
+     31.1,
+     28,
+     34
+    ]
+   },
+   "outside_window_only_95pct": 5
+  },
+  "SC | both": {
+   "n": 15,
+   "observed": {
+    "exact": 1,
+    "within10": 4,
+    "within25": 8,
+    "25to50": 2,
+    "over50": 5
+   },
+   "within25_or_one_allegation": 8,
+   "sums_differ_by_pct": 7.8,
+   "meets_pass_mark": true,
+   "within1": 5,
+   "within2": 6,
+   "within3": 9,
+   "audit_higher": 9,
+   "audit_lower": 5,
+   "over50_audit_higher": 5,
+   "over50_audit_lower": 0,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 8,
+   "sum_audit": 221,
+   "sum_agency": 205,
+   "mean_abs_diff": 3.6,
+   "mean_abs_diff_window_only": 1.1,
+   "median_abs_diff": 3,
+   "pearson": 0.9348261836434794,
+   "spearman": 0.8567567567567566,
+   "window_only_expected": {
+    "exact": [
+     5.5,
+     2,
+     9
+    ],
+    "within10": [
+     8.8,
+     6,
+     12
+    ],
+    "within25": [
+     12.7,
+     10,
+     15
+    ],
+    "over50": [
+     0.3,
+     0,
+     2
+    ],
+    "within1": [
+     10.8,
+     8,
+     14
+    ],
+    "within3": [
+     14.3,
+     13,
+     15
+    ]
+   },
+   "outside_window_only_95pct": 7
+  },
+  "PA | both": {
+   "n": 15,
+   "observed": {
+    "exact": 0,
+    "within10": 4,
+    "within25": 9,
+    "25to50": 3,
+    "over50": 3
+   },
+   "within25_or_one_allegation": 9,
+   "sums_differ_by_pct": 3.7,
+   "meets_pass_mark": true,
+   "within1": 1,
+   "within2": 2,
+   "within3": 2,
+   "audit_higher": 6,
+   "audit_lower": 9,
+   "over50_audit_higher": 3,
+   "over50_audit_lower": 0,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 160,
+   "sum_audit": 1908,
+   "sum_agency": 1840,
+   "mean_abs_diff": 34.27,
+   "mean_abs_diff_window_only": 6.83,
+   "median_abs_diff": 18,
+   "pearson": 0.8005562491544563,
+   "spearman": 0.7892857142857143,
+   "window_only_expected": {
+    "exact": [
+     1.2,
+     0,
+     3
+    ],
+    "within10": [
+     11.7,
+     9,
+     14
+    ],
+    "within25": [
+     14.3,
+     13,
+     15
+    ],
+    "over50": [
+     0.2,
+     0,
+     1
+    ],
+    "within1": [
+     3.4,
+     1,
+     6
+    ],
+    "within3": [
+     6.5,
+     4,
+     10
+    ]
+   },
+   "outside_window_only_95pct": 13
+  },
+  "NY (closed cases) | both": {
+   "n": 4,
+   "observed": {
+    "exact": 2,
+    "within10": 2,
+    "within25": 2,
+    "25to50": 1,
+    "over50": 1
+   },
+   "within25_or_one_allegation": 2,
+   "sums_differ_by_pct": -13.3,
+   "meets_pass_mark": true,
+   "within1": 2,
+   "within2": 3,
+   "within3": 3,
+   "audit_higher": 1,
+   "audit_lower": 1,
+   "over50_audit_higher": 0,
+   "over50_audit_lower": 1,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 4,
+   "sum_audit": 13,
+   "sum_agency": 15,
+   "mean_abs_diff": 1.5,
+   "mean_abs_diff_window_only": 0.54,
+   "median_abs_diff": 1.0,
+   "pearson": 0.4042260417272216,
+   "spearman": 0.6324555320336759,
+   "window_only_expected": {
+    "exact": [
+     2.2,
+     0,
+     4
+    ],
+    "within10": [
+     2.2,
+     0,
+     4
+    ],
+    "within25": [
+     3.0,
+     1,
+     4
+    ],
+    "over50": [
+     0.4,
+     0,
+     1
+    ],
+    "within1": [
+     3.7,
+     2,
+     4
+    ],
+    "within3": [
+     4.0,
+     4,
+     4
+    ]
+   },
+   "outside_window_only_95pct": 1
+  },
+  "IL+GA+SC state-run | ii_abuse": {
+   "n": 75,
+   "observed": {
+    "exact": 32,
+    "within10": 35,
+    "within25": 52,
+    "25to50": 15,
+    "over50": 8
+   },
+   "within25_or_one_allegation": 64,
+   "sums_differ_by_pct": -6.6,
+   "meets_pass_mark": true,
+   "within1": 57,
+   "within2": 66,
+   "within3": 69,
+   "audit_higher": 15,
+   "audit_lower": 28,
+   "over50_audit_higher": 5,
+   "over50_audit_lower": 3,
+   "over50_agency_zero": 3,
+   "over50_max_abs_diff": 11,
+   "sum_audit": 497,
+   "sum_agency": 532,
+   "mean_abs_diff": 1.21,
+   "mean_abs_diff_window_only": 0.71,
+   "median_abs_diff": 1,
+   "pearson": 0.9680435266331575,
+   "spearman": 0.9609942649647553,
+   "window_only_expected": {
+    "exact": [
+     41.7,
+     35,
+     49
+    ],
+    "within10": [
+     49.8,
+     43,
+     57
+    ],
+    "within25": [
+     63.7,
+     58,
+     69
+    ],
+    "over50": [
+     5.0,
+     2,
+     9
+    ],
+    "within1": [
+     63.2,
+     58,
+     68
+    ],
+    "within3": [
+     73.1,
+     70,
+     75
+    ]
+   },
+   "outside_window_only_95pct": 13
+  },
+  "IL+GA+SC state-run | si_abuse": {
+   "n": 75,
+   "observed": {
+    "exact": 36,
+    "within10": 37,
+    "within25": 41,
+    "25to50": 8,
+    "over50": 26
+   },
+   "within25_or_one_allegation": 56,
+   "sums_differ_by_pct": -2.3,
+   "meets_pass_mark": true,
+   "within1": 53,
+   "within2": 64,
+   "within3": 71,
+   "audit_higher": 21,
+   "audit_lower": 18,
+   "over50_audit_higher": 19,
+   "over50_audit_lower": 7,
+   "over50_agency_zero": 9,
+   "over50_max_abs_diff": 7,
+   "sum_audit": 212,
+   "sum_agency": 217,
+   "mean_abs_diff": 1.11,
+   "mean_abs_diff_window_only": 0.44,
+   "median_abs_diff": 1,
+   "pearson": 0.9212148322641502,
+   "spearman": 0.7503513330534117,
+   "window_only_expected": {
+    "exact": [
+     51.9,
+     45,
+     58
+    ],
+    "within10": [
+     53.7,
+     47,
+     60
+    ],
+    "within25": [
+     60.4,
+     55,
+     66
+    ],
+    "over50": [
+     8.9,
+     4,
+     14
+    ],
+    "within1": [
+     68.8,
+     65,
+     72
+    ],
+    "within3": [
+     74.0,
+     72,
+     75
+    ]
+   },
+   "outside_window_only_95pct": 16
+  },
+  "IL+GA+SC state-run | harass": {
+   "n": 75,
+   "observed": {
+    "exact": 21,
+    "within10": 31,
+    "within25": 40,
+    "25to50": 15,
+    "over50": 20
+   },
+   "within25_or_one_allegation": 48,
+   "sums_differ_by_pct": -2.3,
+   "meets_pass_mark": true,
+   "within1": 43,
+   "within2": 54,
+   "within3": 61,
+   "audit_higher": 25,
+   "audit_lower": 29,
+   "over50_audit_higher": 11,
+   "over50_audit_lower": 9,
+   "over50_agency_zero": 3,
+   "over50_max_abs_diff": 9,
+   "sum_audit": 649,
+   "sum_agency": 664,
+   "mean_abs_diff": 1.91,
+   "mean_abs_diff_window_only": 0.94,
+   "median_abs_diff": 1,
+   "pearson": 0.9796815419577047,
+   "spearman": 0.837495357942277,
+   "window_only_expected": {
+    "exact": [
+     37.5,
+     31,
+     44
+    ],
+    "within10": [
+     46.0,
+     39,
+     53
+    ],
+    "within25": [
+     60.2,
+     54,
+     66
+    ],
+    "over50": [
+     4.7,
+     2,
+     8
+    ],
+    "within1": [
+     59.6,
+     54,
+     65
+    ],
+    "within3": [
+     71.4,
+     68,
+     74
+    ]
+   },
+   "outside_window_only_95pct": 20
+  },
+  "IL+GA+SC state-run | ii_harass": {
+   "n": 75,
+   "observed": {
+    "exact": 37,
+    "within10": 41,
+    "within25": 48,
+    "25to50": 13,
+    "over50": 14
+   },
+   "within25_or_one_allegation": 58,
+   "sums_differ_by_pct": -3.1,
+   "meets_pass_mark": true,
+   "within1": 54,
+   "within2": 67,
+   "within3": 68,
+   "audit_higher": 17,
+   "audit_lower": 21,
+   "over50_audit_higher": 10,
+   "over50_audit_lower": 4,
+   "over50_agency_zero": 1,
+   "over50_max_abs_diff": 5,
+   "sum_audit": 380,
+   "sum_agency": 392,
+   "mean_abs_diff": 1.01,
+   "mean_abs_diff_window_only": 0.67,
+   "median_abs_diff": 1,
+   "pearson": 0.9758471238003625,
+   "spearman": 0.8960980544041324,
+   "window_only_expected": {
+    "exact": [
+     43.7,
+     37,
+     51
+    ],
+    "within10": [
+     48.3,
+     42,
+     55
+    ],
+    "within25": [
+     59.3,
+     53,
+     65
+    ],
+    "over50": [
+     5.6,
+     2,
+     10
+    ],
+    "within1": [
+     64.5,
+     59,
+     69
+    ],
+    "within3": [
+     73.0,
+     71,
+     75
+    ]
+   },
+   "outside_window_only_95pct": 11
+  },
+  "IL+GA+SC state-run | si_harass": {
+   "n": 75,
+   "observed": {
+    "exact": 33,
+    "within10": 35,
+    "within25": 40,
+    "25to50": 8,
+    "over50": 27
+   },
+   "within25_or_one_allegation": 53,
+   "sums_differ_by_pct": 0.7,
+   "meets_pass_mark": true,
+   "within1": 51,
+   "within2": 62,
+   "within3": 67,
+   "audit_higher": 20,
+   "audit_lower": 22,
+   "over50_audit_higher": 16,
+   "over50_audit_lower": 11,
+   "over50_agency_zero": 8,
+   "over50_max_abs_diff": 6,
+   "sum_audit": 274,
+   "sum_agency": 272,
+   "mean_abs_diff": 1.23,
+   "mean_abs_diff_window_only": 0.49,
+   "median_abs_diff": 1,
+   "pearson": 0.97306902499439,
+   "spearman": 0.732981580902357,
+   "window_only_expected": {
+    "exact": [
+     51.5,
+     45,
+     58
+    ],
+    "within10": [
+     54.2,
+     48,
+     60
+    ],
+    "within25": [
+     61.7,
+     56,
+     67
+    ],
+    "over50": [
+     7.2,
+     3,
+     12
+    ],
+    "within1": [
+     67.9,
+     64,
+     72
+    ],
+    "within3": [
+     73.6,
+     72,
+     75
+    ]
+   },
+   "outside_window_only_95pct": 15
+  },
+  "PA | ii_both": {
+   "n": 15,
+   "observed": {
+    "exact": 1,
+    "within10": 3,
+    "within25": 5,
+    "25to50": 6,
+    "over50": 4
+   },
+   "within25_or_one_allegation": 5,
+   "sums_differ_by_pct": 12.2,
+   "meets_pass_mark": false,
+   "within1": 1,
+   "within2": 2,
+   "within3": 3,
+   "audit_higher": 8,
+   "audit_lower": 6,
+   "over50_audit_higher": 4,
+   "over50_audit_lower": 0,
+   "over50_agency_zero": 0,
+   "over50_max_abs_diff": 46,
+   "sum_audit": 698,
+   "sum_agency": 622,
+   "mean_abs_diff": 14.13,
+   "mean_abs_diff_window_only": 3.24,
+   "median_abs_diff": 8,
+   "pearson": 0.8652868493820262,
+   "spearman": 0.7695070359376583,
+   "window_only_expected": {
+    "exact": [
+     2.1,
+     0,
+     5
+    ],
+    "within10": [
+     9.3,
+     6,
+     12
+    ],
+    "within25": [
+     13.7,
+     12,
+     15
+    ],
+    "over50": [
+     0.2,
+     0,
+     1
+    ],
+    "within1": [
+     5.6,
+     3,
+     9
+    ],
+    "within3": [
+     10.0,
+     7,
+     13
+    ]
+   },
+   "outside_window_only_95pct": 12
+  },
+  "PA | si_both": {
+   "n": 15,
+   "observed": {
+    "exact": 0,
+    "within10": 1,
+    "within25": 8,
+    "25to50": 4,
+    "over50": 3
+   },
+   "within25_or_one_allegation": 8,
+   "sums_differ_by_pct": -0.8,
+   "meets_pass_mark": true,
+   "within1": 1,
+   "within2": 3,
+   "within3": 4,
+   "audit_higher": 5,
+   "audit_lower": 10,
+   "over50_audit_higher": 3,
+   "over50_audit_lower": 0,
+   "over50_agency_zero": 1,
+   "over50_max_abs_diff": 112,
+   "sum_audit": 1208,
+   "sum_agency": 1218,
+   "mean_abs_diff": 23.87,
+   "mean_abs_diff_window_only": 4.93,
+   "median_abs_diff": 19,
+   "pearson": 0.8564344669165609,
+   "spearman": 0.8525472573205153,
+   "window_only_expected": {
+    "exact": [
+     1.9,
+     0,
+     4
+    ],
+    "within10": [
+     10.6,
+     8,
+     13
+    ],
+    "within25": [
+     13.9,
+     12,
+     15
+    ],
+    "over50": [
+     0.5,
+     0,
+     1
+    ],
+    "within1": [
+     4.8,
+     2,
+     8
+    ],
+    "within3": [
+     8.5,
+     6,
+     11
+    ]
+   },
+   "outside_window_only_95pct": 10
+  }
+ },
+ "every_fair_pair": {
+  "n": 105,
+  "exact": 27,
+  "within10": 41,
+  "within25": 64,
+  "from25to50": 20,
+  "over50": 21,
+  "over50_audit_higher": 15,
+  "over50_audit_lower": 6,
+  "within1": 55,
+  "audit_higher": 33,
+  "audit_lower": 45
+ },
+ "year_test": {
+  "IL+GA+SC state-run": {
+   "comparisons": 70,
+   "closer_to_matching_year": 50,
+   "tie": 4,
+   "closer_to_other_year": 16,
+   "mean_gap_matching": 1.86,
+   "mean_gap_other": 5.31
+  },
+  "IL": {
+   "comparisons": 28,
+   "closer_to_matching_year": 18,
+   "tie": 0,
+   "closer_to_other_year": 10,
+   "mean_gap_matching": 2.11,
+   "mean_gap_other": 5.29
+  },
+  "GA state-run": {
+   "comparisons": 28,
+   "closer_to_matching_year": 22,
+   "tie": 3,
+   "closer_to_other_year": 3,
+   "mean_gap_matching": 1.36,
+   "mean_gap_other": 5.25
+  },
+  "SC": {
+   "comparisons": 14,
+   "closer_to_matching_year": 10,
+   "tie": 1,
+   "closer_to_other_year": 3,
+   "mean_gap_matching": 2.36,
+   "mean_gap_other": 5.5
+  },
+  "PA": {
+   "comparisons": 13,
+   "closer_to_matching_year": 8,
+   "tie": 0,
+   "closer_to_other_year": 5,
+   "mean_gap_matching": 38.23,
+   "mean_gap_other": 45.46
+  }
+ },
+ "window_shift": {
+  "IL+GA+SC state-run | abuse": {
+   "0": [
+    56,
+    1.9
+   ],
+   "15": [
+    60,
+    1.77
+   ],
+   "30": [
+    60,
+    1.76
+   ],
+   "45": [
+    60,
+    1.81
+   ],
+   "60": [
+    60,
+    1.83
+   ],
+   "75": [
+    61,
+    1.92
+   ],
+   "90": [
+    61,
+    1.96
+   ],
+   "120": [
+    61,
+    2.13
+   ],
+   "150": [
+    61,
+    2.38
+   ],
+   "180": [
+    61,
+    2.64
+   ]
+  },
+  "IL | abuse": {
+   "0": [
+    22,
+    1.79
+   ],
+   "15": [
+    23,
+    1.62
+   ],
+   "30": [
+    23,
+    1.55
+   ],
+   "45": [
+    23,
+    1.49
+   ],
+   "60": [
+    23,
+    1.42
+   ],
+   "75": [
+    23,
+    1.42
+   ],
+   "90": [
+    23,
+    1.47
+   ],
+   "120": [
+    23,
+    1.57
+   ],
+   "150": [
+    23,
+    1.78
+   ],
+   "180": [
+    23,
+    2.0
+   ]
+  },
+  "GA state-run | abuse": {
+   "0": [
+    22,
+    1.54
+   ],
+   "15": [
+    23,
+    1.5
+   ],
+   "30": [
+    23,
+    1.54
+   ],
+   "45": [
+    23,
+    1.71
+   ],
+   "60": [
+    22,
+    1.83
+   ],
+   "75": [
+    23,
+    2.04
+   ],
+   "90": [
+    23,
+    2.09
+   ],
+   "120": [
+    23,
+    2.39
+   ],
+   "150": [
+    23,
+    2.69
+   ],
+   "180": [
+    23,
+    3.04
+   ]
+  },
+  "SC | abuse": {
+   "0": [
+    12,
+    2.75
+   ],
+   "15": [
+    14,
+    2.47
+   ],
+   "30": [
+    14,
+    2.47
+   ],
+   "45": [
+    14,
+    2.5
+   ],
+   "60": [
+    15,
+    2.49
+   ],
+   "75": [
+    15,
+    2.51
+   ],
+   "90": [
+    15,
+    2.52
+   ],
+   "120": [
+    15,
+    2.61
+   ],
+   "150": [
+    15,
+    2.81
+   ],
+   "180": [
+    15,
+    3.01
+   ]
+  },
+  "IL+GA+SC state-run | both": {
+   "0": [
+    56,
+    2.46
+   ],
+   "15": [
+    60,
+    2.42
+   ],
+   "30": [
+    60,
+    2.42
+   ],
+   "45": [
+    60,
+    2.46
+   ],
+   "60": [
+    60,
+    2.64
+   ],
+   "75": [
+    61,
+    2.8
+   ],
+   "90": [
+    61,
+    2.89
+   ],
+   "120": [
+    61,
+    3.3
+   ],
+   "150": [
+    61,
+    3.75
+   ],
+   "180": [
+    61,
+    4.22
+   ]
+  },
+  "PA | both": {
+   "0": [
+    13,
+    36.05
+   ],
+   "15": [
+    13,
+    35.46
+   ],
+   "30": [
+    13,
+    34.87
+   ],
+   "45": [
+    13,
+    34.28
+   ],
+   "60": [
+    13,
+    33.68
+   ],
+   "75": [
+    13,
+    33.22
+   ],
+   "90": [
+    13,
+    33.15
+   ],
+   "120": [
+    13,
+    33.0
+   ],
+   "150": [
+    13,
+    33.5
+   ],
+   "180": [
+    13,
+    35.63
+   ]
+  }
+ },
+ "by_overlap": {
+  "274-304 days": {
+   "n": 29,
+   "sum_abs_gap": 58,
+   "sum_agency": 202,
+   "gap_per_100": 28.7
+  },
+  "305-334 days": {
+   "n": 22,
+   "sum_abs_gap": 45,
+   "sum_agency": 278,
+   "gap_per_100": 16.2
+  },
+  "335-366 days": {
+   "n": 24,
+   "sum_abs_gap": 38,
+   "sum_agency": 269,
+   "gap_per_100": 14.1
+  }
+ },
+ "georgia_not_prea": {
+  "sum_abs_gap_all": 50,
+  "sum_abs_gap_without_not_prea": 63,
+  "exact_all": 13,
+  "exact_without": 10
+ },
+ "bad_arithmetic": {
+  "pairs": 6,
+  "of": 86,
+  "typed_total_equals_agency": 1,
+  "typed_total_within_two_of_agency": 6,
+  "largest_gap": 2
+ },
+ "range": {
+  "IL | abuse": {
+   "n": 12,
+   "inside": 7,
+   "below": 2,
+   "above": 3,
+   "inside_or_one_off": 9,
+   "expected_inside_window_only": [
+    7.4,
+    4,
+    10
+   ]
+  },
+  "GA state-run | abuse": {
+   "n": 9,
+   "inside": 4,
+   "below": 3,
+   "above": 2,
+   "inside_or_one_off": 6,
+   "expected_inside_window_only": [
+    6.6,
+    5,
+    8
+   ]
+  },
+  "GA private and county | abuse": {
+   "n": 3,
+   "inside": 3,
+   "below": 0,
+   "above": 0,
+   "inside_or_one_off": 3,
+   "expected_inside_window_only": [
+    2.5,
+    2,
+    3
+   ]
+  },
+  "SC | abuse": {
+   "n": 5,
+   "inside": 0,
+   "below": 4,
+   "above": 1,
+   "inside_or_one_off": 1,
+   "expected_inside_window_only": [
+    2.5,
+    1,
+    4
+   ]
+  },
+  "IL | both": {
+   "n": 12,
+   "inside": 9,
+   "below": 2,
+   "above": 1,
+   "inside_or_one_off": 9,
+   "expected_inside_window_only": [
+    9.4,
+    7,
+    12
+   ]
+  },
+  "GA state-run | both": {
+   "n": 9,
+   "inside": 4,
+   "below": 4,
+   "above": 1,
+   "inside_or_one_off": 5,
+   "expected_inside_window_only": [
+    6.2,
+    4,
+    8
+   ]
+  },
+  "SC | both": {
+   "n": 5,
+   "inside": 1,
+   "below": 3,
+   "above": 1,
+   "inside_or_one_off": 2,
+   "expected_inside_window_only": [
+    2.5,
+    1,
+    4
+   ]
+  },
+  "PA | both": {
+   "n": 10,
+   "inside": 2,
+   "below": 6,
+   "above": 2,
+   "inside_or_one_off": 3,
+   "expected_inside_window_only": [
+    6.8,
+    4,
+    9
+   ]
+  },
+  "NY (closed cases) | both": {
+   "n": 13,
+   "inside": 8,
+   "below": 5,
+   "above": 0,
+   "inside_or_one_off": 11,
+   "expected_inside_window_only": [
+    10.9,
+    8,
+    13
+   ]
+  }
+ }
+}
