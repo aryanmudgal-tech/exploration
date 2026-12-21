@@ -4,7 +4,7 @@ Date of work: 2026-12-21. Labels: VERIFIED (opened today, URL given), INFERENCE 
 
 ## Result in short
 
-Two candidates survived out of about 40 leads.
+Two candidates survived out of about 30 leads.
 
 - **D19-01** is a voter-to-district assignment auditor that county election offices run on their own records. It has written requests, documented hand work and a legislature due to take it up in January 2027. It could be a main project, but it has serious risks.
 - **D19-02** is a compatibility layer for the U.S. Geological Survey (USGS) water-data service that shuts down on 22 February 2027. It is a short release only.
@@ -13,7 +13,7 @@ An honest finding about the assigned starting point: issue trackers were poor gr
 
 ## How the search was run
 
-I ran GitHub issue searches sorted by reactions and comments across roughly 70 organizations and repositories. They covered courts, legal aid, elections, budget, environment, public health, archives, humanitarian mapping and journalism. I read 12 threads through the API and then followed the strongest leads into state reports, committee minutes and public-radio reporting.
+I ran GitHub issue searches sorted by reactions and comments across roughly 70 organizations and repositories. They covered courts, legal aid, elections, budget, environment, public health, archives, humanitarian mapping and journalism. I read about a dozen threads through the API and then followed the strongest leads into state reports, committee minutes and public-radio reporting.
 
 ### D19-01. An auditor that finds voters assigned to the wrong precinct or district
 
@@ -51,7 +51,7 @@ I ran GitHub issue searches sorted by reactions and comments across roughly 70 o
 - The point-in-polygon check is easy. The hard part is false alarms. In an Arkansas pilot, nearly 14% of voters in one case looked misassigned, but the figure was closer to 5% after address-matching errors were resolved. VERIFIED: https://elections.nsgic.org/wp-content/uploads/2023/07/Pilot_Studies_March2021_final.pdf
 - INFERENCE: a usable first version is two to three months of part-time work. A tested tool with several state formats, street-range checks, split precincts and a published accuracy benchmark is five to six months. It is a main project only if that second part is done.
 
-**First users.** Clerks in small Kentucky counties waiting in the state queue; election directors in states that redrew maps; local data reporters. One Georgia county election director already teaches other counties his own checking routine (same WKMS article), which makes him a natural reviewer.
+**First users.** Clerks in small Kentucky counties waiting in the state queue; election directors in states that redrew maps; local data reporters. One Georgia county election director already teaches other counties his own checking routine (same WKMS article), so he is a plausible reviewer (INFERENCE).
 
 **Headline.** "Your ballot may be for the wrong district. A free tool lets any county check." The Louisville story is already told. What I did not find is a multi-state measurement or a free tool.
 
@@ -72,9 +72,9 @@ I ran GitHub issue searches sorted by reactions and comments across roughly 70 o
 | Matched voters whose recorded precinct disagreed with the map | 0 |
 | Matched addresses within 100 feet of a precinct line | 154 of 10,666 |
 
-What this shows: the basic check is easy, and it raised no false alarms among matched records in a county the state already audits. What it does not show: how the method behaves on the 47.5% left unmatched, or in a county that is not audited. No misassigned voter was found. Names were never read into the analysis, and the voter file was deleted afterwards.
+What this shows: the basic check is easy, and it raised no false alarms among matched records in a county the state already audits. What it does not show: how the method behaves on the 47.5% left unmatched, or in a county that is not audited. No misassigned voter was found. Only address, status and precinct fields were used, no names were saved, and the voter file was deleted afterwards.
 
-**Scores.** Impact 4: voting rights and close races, but usually well under 1% of voters. Gap 3: in-house and commercial tools exist; a free tool for offices without mapping staff was not found. Recognition 4: national public radio carried the Louisville story. Adoption 3: stated need, unproven willingness. Sophistication 3: moderate, rising if the matching is properly validated. Feasibility 4. Weighted: 3.55.
+**Scores.** Impact 4: voting rights and close races, but usually well under 1% of voters. Gap 3: in-house and commercial tools exist; a free tool for offices without mapping staff was not found. Recognition 4: NPR carried the Louisville story nationally (EXCERPT). Adoption 3: stated need, unproven willingness. Sophistication 3: moderate, rising if the matching is properly validated. Feasibility 4. Weighted: 3.55.
 
 ### D19-02. A drop-in replacement for the USGS water-data service that shuts down in February 2027
 
@@ -114,7 +114,7 @@ What this shows: the basic check is easy, and it raised no false alarms among ma
 | Missing court opinions | juriscraper #929 (read) | Active work by staff |
 | Court division labels, duplicate dockets | CourtListener (listed) | Internal features |
 | Comparing two versions of a government PDF | EDGI web-monitoring #36 (read) | Real, open since 2017, called critical in 2019; a contribution, not a project |
-| Change logs for public datasets | Harvard binoc (read) | Exists and is active; matches killed idea K26 |
+| Change logs for public datasets | Harvard binoc (read) | Exists and is active; overlaps first-wave idea K26 |
 | Committee membership and hearing links | Congress.gov API #51, #364 (listed) | API features for the Library of Congress |
 | Bulk legal text by section | GPO trackers (listed) | Agency backlog items |
 | Older results only in PDF | OpenElections Wisconsin #28 (read) | Historical backfill; low current consequence |
