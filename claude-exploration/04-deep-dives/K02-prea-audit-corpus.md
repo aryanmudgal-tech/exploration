@@ -12,7 +12,7 @@ Date: 2026-12-21. Labels: **[V-today]** opened or computed by this analyst on 20
 >
 > **Scores.** Impact 3, gap 4, recognition 3, adoption 3, sophistication 2, feasibility 5.
 >
-> **Since 2026-12-18.** Nothing material changed: directory live (3,539 completed audits, up 3), both comment deadlines unchanged, all GAO recommendations open, no competing dataset. New today: a rough probe suggests at least one in five "every standard met" final reports records corrective action in its narrative, and 10 of 40 sampled links in DOJ's own list of state audit reports return "not found".
+> **Since 2026-12-18.** Nothing material changed: directory live (3,539 completed audits, up 3), both comment deadlines unchanged, all GAO recommendations open, no competing dataset. New today: a rough probe suggests at least one in five "every standard met" final reports records corrective action in its narrative, and 10 of 40 sampled links in DOJ's own list of state audit reports return "not found" (both V-today; details in section 4).
 
 ## 1. The problem
 
@@ -42,7 +42,7 @@ GAO made the national point on 2026-05-05: the 2022 final audit of one federal w
 
 1. A reporter, advocate or oversight analyst picks one facility and finds its audit in the directory or on the agency's website [S1, V-today].
 2. They read the PDF for the summary counts and the allegation table.
-3. To compare facilities they repeat this by hand: 500 audits at Prison Policy Initiative in 2017 [S19], 230 by the ICE preprint team [S20], four facilities at GAO [S2].
+3. To compare facilities they repeat this by hand: 500 audits at Prison Policy Initiative in 2017 [S19, V-1], 230 by the ICE preprint team [S20, V-today], four facilities at GAO [S2, V-today].
 4. For older state reports they use DOJ's "State PREA Submissions" spreadsheet, which links to agency websites [S5, V-today].
 5. DOJ's PREA Management Office analyses the structured data internally and publishes nothing [S2, V-today; S23, V-2 summary].
 6. Each agency publishes its own yearly aggregates in its own format (28 CFR 115.89) [S17, V-today]. BJS publishes national and state-system tables, latest 2021-2022, no new tables since October 2026 [S16, V-today]; its public file omits facility names [S14, V-today].
@@ -92,7 +92,7 @@ The slow step is turning PDFs into comparable numbers. Observed causes:
 | BJS adult tables 2021-2022 [S16]; ICPSR study 39545 [S14] | System-level counts; sample of jails | Facility names removed; ICPSR page returned 403 to a scripted request | V-R tables; V-today metadata |
 | Agency annual reports under 115.89 | Scattered PDFs | Varies | Not collected |
 
-Coverage caveats. The corpus holds audits that happened, not all facilities: 503 completed jail audits in four years [S1, V-today]. DOJ's paperwork notice assumes 13,000 facility respondents every three years [S7, V-today]; the directory shows 2,736 facility keys with a completed audit [V-today]. The difference is unexplained. A BJA page has told auditors since late April 2025 to run paper audits outside the online system "until further notice" [S4, S29, V-today], yet monthly completed counts did not dip (106, 108, 103 in April to June 2025 against 96, 99, 98 a year earlier) [S1, V-today]. The December 2025 memo may break comparability of some per-standard fields [S11].
+Coverage caveats. The corpus holds audits that happened, not all facilities: 503 completed jail audits in four years [S1, V-today]. DOJ's paperwork notice assumes 13,000 facility respondents every three years [S7, V-today]; the directory shows 2,736 facility keys with a completed audit [V-today]. The difference is unexplained. A BJA page has told auditors since late April 2025 to run paper audits outside the online system "until further notice" [S4, S29, V-today], yet monthly completed counts did not dip (106, 108, 103 in April to June 2025 against 96, 99, 98 a year earlier) [S1, V-today]. The December 2025 memo may break comparability of some per-standard fields [S11, V-today; INF].
 
 ## 8. Competitive analysis
 
@@ -155,9 +155,9 @@ Not checked because access was refused: DocumentCloud, MuckRock, The Marshall Pr
 Plan only; nobody has been contacted.
 
 1. **Method check: the ICE-preprint authors**, then the UCLA Behind Bars data team. Why now: their paper is under review (reviews received 2026-12-10 [V-2]) and a DOJ-regime file extends it. Artifact: codebook, validation report, one state file.
-2. **Harm review: Just Detention International policy staff.** Why now: the proposed rule and the audit-system notice both close in early January 2027 [S8, S7]. Artifact: two-page neutral note and a state summary.
-3. **Oversight: California Office of the Inspector General.** Why: its 2025 findings were answered with the audit record [S9]. Artifact: the California slice with the corrective-action share.
-4. **Reporters: ProPublica and The Marshall Project, then The Intercept.** Why: active series [S10, S21]. Artifact: histories of the 123 completed Federal Bureau of Prisons audits in the directory [V-today], with page links, timed to NICAR on 2027-03-11 to 14 [S25].
+2. **Harm review: Just Detention International policy staff.** Why now: the proposed rule and the audit-system notice both close in early January 2027 [S8, S7, V-today]. Artifact: two-page neutral note and a state summary.
+3. **Oversight: California Office of the Inspector General.** Why: its 2025 findings were answered with the audit record [S9, V-today]. Artifact: the California slice with the corrective-action share.
+4. **Reporters: ProPublica and The Marshall Project, then The Intercept.** Why: active series [S10, S21, V-today]. Artifact: histories of the 123 completed Federal Bureau of Prisons audits in the directory [V-today], with page links, timed to NICAR on 2027-03-11 to 14 [S25, V-today].
 5. **Trade and state press** only after one of the above has used it.
 
 A route needing nobody's permission: a public comment on the audit-system notice by 2027-01-08, with evidence on table arithmetic and the missing interim-stage field.

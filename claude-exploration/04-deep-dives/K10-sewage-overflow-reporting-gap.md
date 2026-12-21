@@ -1,6 +1,6 @@
 # K10 deep dive: sewage-overflow reporting-gap audit (state records against EPA's national file)
 
-Date: 2026-12-21. Labels: **[V-me]** VERIFIED, opened or computed by this analyst today; **[V-1]**, **[V-2]**, **[V-R]** VERIFIED on 2026-12-18 by the first analyst, the second reviewer or the replication analyst; **[INF]** INFERENCE; **[SPEC]** SPECULATION; **[SRO]** search result only, not opened. S-numbers resolve to URLs in the source key. Every count below is a count of reports filed under one jurisdiction's own rules. Nothing here says that a utility, a state or EPA broke a rule.
+Date: 2026-12-21. Labels: **[V-me]** VERIFIED today by this analyst (opened or computed); **[V-1]**, **[V-2]**, **[V-R]** VERIFIED on 2026-12-18 by the first analyst, the second reviewer or the replication analyst; **[INF]** INFERENCE; **[SPEC]** SPECULATION; **[SRO]** search result only. S-numbers resolve to URLs in the source key. Every count is a count of reports filed under one jurisdiction's own rules; nothing here says that a utility, a state or EPA broke a rule.
 
 > **Summary**
 >
@@ -32,8 +32,8 @@ These are estimates made at different times. But this is the most scrutinised sp
 
 | Who | What they state | Date | Source, label |
 |---|---|---|---|
-| GAO, GAO-23-105285 | EPA lacks consistent national data on combined sewer overflows; three recommendations open; EPA "expects to be fully implemented by December 2028" | Report 2023-01-25; status "as of February 2026" | S7, V-me (summarising fetch), V-1 |
-| EPA, download page | The "in development" caveat quoted above; more data "as more states start collecting and sharing" | Page updated 2025-06-25 | S1, V-me |
+| GAO, GAO-23-105285 | EPA lacks consistent national data on combined sewer overflows; three recommendations open; EPA now expects full implementation by December 2028 | Report 2023-01-25; status as of February 2026 | S7, V-me (summarising fetch), V-1 |
+| EPA, download page | The "in development" caveat quoted above; more data to come as states start sharing | Page updated 2025-06-25 | S1, V-me |
 | EPA, deadline page | 34 states approved to share all Phase 2 data by 2028-12-21 (Rhode Island for one report type); EPA's own tools given the same date; no extension beyond it | Page updated 2026-12-01 | S4, V-me |
 | Associated Press | About half of states do not publicly report overflows; deadline extended from 2025 to 2028 for most states. No dataset published | 2026-03-10 | S8, V-R, V-2 (syndicated copies) |
 | Texas CEQ | As of 19 December 2025 EPA's NeT Sewer tool was not ready to accept Texas data; utilities keep using the state form | Page modified 2026-05-06 | S12, V-me |
@@ -46,7 +46,7 @@ Not found: an inspector-general report on Phase 2 (one search today), a new Fede
 
 1. A utility reports a spill to its state under state rules, or through EPA's NeT-SewerOverflow tool where EPA runs the programme or the state has adopted the tool [S1, S13, V-me].
 2. The state publishes in its own form, if at all: open-data tables (Texas, Maryland), a map layer (North Carolina), workbooks (New York, Connecticut), a portal (Massachusetts), a flat file (California), a rolling 30-day list (Georgia) [S22, V-R; S15, V-me].
-3. Once its deadline arrives, a state with its own system must transfer each report to EPA within 40 days of receipt (40 CFR 127.23) and is responsible for the quality of what it transfers (127.22) [S6, V-me]. EPA republishes its file about weekly (files dated 2026-12-17 and 2026-12-21) [S2, V-me].
+3. Once its deadline arrives, a state with its own system must transfer each report to EPA within 40 days of receipt and answers for the quality of the transfer (40 CFR 127.22, 127.23) [S6, V-me]. EPA republishes its file about weekly [S2, V-me].
 4. A reporter, advocate or analyst opens one state's portal or files a records request. AP did its own national review once [S8]. Local groups run single-state collectors [S16, S26].
 5. Anyone who wants to know whether the state record and the federal record agree compares them by hand. No published comparison was found [V-1, V-2, V-R, V-me].
 
@@ -60,22 +60,22 @@ The slow step is step 5, and it is slow for specific reasons:
 - **Sources stall or vanish.** Georgia shows 30 days only [S15, V-me]. The Texas table has not been updated since 2026-09-24 [S11, V-me]. North Carolina's layer was rebuilt in November 2026 [S22, V-R].
 - **It is nobody's job.** GAO's recommendations go to EPA; each state checks its own transfers; no outside body compares the two [INF].
 
-What is not a bottleneck: the absence itself. Of 6,093 current events, 102 (1.7 percent) come from the 34 extension states and 27 of those states have none [V-me]. That is EPA's published schedule, as the second reviewer found.
+The absence itself is not the bottleneck. Of 6,093 current events, 102 (1.7 percent) come from the 34 extension states and 27 of those states have none [V-me]: that is EPA's published schedule, as the second reviewer found.
 
 ## 5. Proposed product
 
 **First public version (week 8).** One page with four parts.
 
 - **State status table.** One row per jurisdiction: EPA-approved sharing deadline; current events in EPA's file by year and type; route (EPA tool or state system); share of those events with a volume, coordinates and end time; what the state publishes (unit, de-duplicated count, data-through date, link).
-- **Reconciliation pages** where both records exist: Georgia first, then the small Massachusetts and Texas overlaps and the DC and Maryland border case. Two-way match rates at stated tolerances, and every unmatched row listed with a reason or marked unexplained.
+- **Reconciliation pages** where both records exist: Georgia first, then the small Massachusetts and Texas overlaps and the DC and Maryland border case. Two-way match rates at stated tolerances; every unmatched row listed with a reason or marked unexplained.
 - **Snapshots.** Dated copies of sources that expire, with hashes. Georgia's daily list matters most: it publishes spill quantities that EPA's copy of the same state's events does not carry.
 - **Ingestors and a methods note.** Seven state parsers and the EPA baseline, each with its counting rule.
 
-**Downloads.** CSV and Parquet per source: source record id, derived event key, permit id as published, NPDES id where mapped, start and end time, type, volume as reported, rate flag, reached-water flag, county, coordinates rounded, number of source rows collapsed, first and last snapshot seen, match key and method. No names, no street addresses.
+**Downloads.** CSV and Parquet per source: source record id, derived event key, permit ids, start and end time, type, volume as reported with a rate flag, reached-water flag, county, rounded coordinates, source rows collapsed, snapshots seen, match key and method. No names, no street addresses.
 
 **Cadence.** Automated weekly pulls (Georgia daily); a versioned release each quarter with a changelog.
 
-**After six months.** Two or three releases; an alert when a state's first events appear in EPA's file, followed within 30 days by that state's reconciliation; six months of Georgia snapshots; any agency reply printed beside the finding it concerns. A maintained multi-state file only if a named professional asks.
+**After six months.** Two or three releases; an alert when a state's first events appear in EPA's file, followed within 30 days by that state's reconciliation; six months of Georgia snapshots; agency replies printed beside the findings they concern. A maintained multi-state file only if a named professional asks.
 
 **Deliberately not.** No national total, no state or utility ranking, no all-events map, no health-risk or compliance claims, no real-time alerts, nothing for states that publish nothing.
 
@@ -83,23 +83,21 @@ What is not a bottleneck: the absence itself. Of 6,093 current events, 102 (1.7 
 
 All inferred; nobody has asked.
 
-| Who | Role | Use |
-|---|---|---|
-| Georgia EPD; agencies in the 34 extension states; EPA regions | Water data stewards (the role EPA's dashboard addresses [S5, V-me]) | See what actually arrives in EPA's file before 2028; fix field mappings |
-| GAO, Natural Resources and Environment | Analysts tracking GAO-23-105285 | An outside measure of state data reaching EPA |
-| AP; Georgia, Texas and Maryland newsrooms | Climate, water and data reporters | Anniversary follow-ups with row-level links |
-| WWALS Watershed Coalition; Potomac and Houston waterkeeper groups | Staff who keep local spill records | Check whether their state's record matches the federal copy |
-| Environmental Integrity Project, NRDC | Water attorneys and analysts | State counts with definitions for comments |
-| Public-health researchers | Epidemiologists using overflow events as exposure (one-state studies today [S36, V-me, title only]) | Parsers and counting rules |
+- **Water data stewards** at Georgia EPD, in the 34 extension states and in EPA regions (the role EPA's dashboard addresses [S5, V-me]): see what arrives in EPA's file before 2028 and fix field mappings.
+- **GAO Natural Resources and Environment analysts** tracking GAO-23-105285: an outside measure of state data reaching EPA.
+- **Climate, water and data reporters** at AP and at Georgia, Texas and Maryland newsrooms: anniversary follow-ups with row-level links.
+- **Staff who keep local spill records** at WWALS Watershed Coalition and at Potomac and Houston waterkeeper groups: check their state's record against the federal copy.
+- **Water attorneys and analysts** at the Environmental Integrity Project and NRDC: state counts with definitions, for comments.
+- **Epidemiologists** who use overflow events as an exposure measure (one-state studies today [S36, V-me, title only]): parsers and counting rules.
 
 ## 7. Available data
 
 | Dataset | Size, format | Freshness | Terms | Verified |
 |---|---|---|---|---|
 | EPA current and all-versions zips [S2, S3] | 1.2 and 1.6 MB, CSV | Modified 2026-12-21 | Federal, no login | V-me: downloaded, counted |
-| EPA deadline page [S4] | HTML table | 2026-12-01 | Public | V-me: 35 rows read, 34 full extensions |
+| EPA deadline page [S4] | HTML table | 2026-12-01 | Public | V-me: 34 full extensions read |
 | EPA Phase 2 dashboard [S5] | Visualisation app | Refreshed 2026-12-14 [V-2] | Public; needs a browser | V-me: page text only; per-state tool choices not read |
-| Texas SSO table [S11] | 56,545 rows, Socrata | Rows to 2026-08-29; updated 2026-09-24 | No licence field | V-me: count and metadata; V-R: contents |
+| Texas SSO table [S11] | 56,545 rows, Socrata | Rows to 2026-08-29; updated 2026-09-24 | No licence field | V-me: count, metadata; V-R: contents |
 | Maryland overflows [S10] | 3,701 rows, Socrata | 2026-12-21 | "Public Domain" | V-me: count, metadata, January 2026 rows |
 | North Carolina SSO layer [S17] | 3,436 features, ArcGIS REST | Live | None stated; has name fields | V-me: count; V-R: contents |
 | New York workbook [S18] | 11.7 MB XLSX, 28 sheets | Modified 2026-12-16 | None stated; has street addresses | V-me: header; V-R: contents |
@@ -108,9 +106,8 @@ All inferred; nobody has asked.
 | California spill flat file [S21] | 11.5 MB text | Modified 2026-12-21 | None stated | V-me: header; V-R: contents |
 | Georgia 30-day list [S15] | 25 KB spreadsheet, 55 rows | Each business day | None stated; has spill-site addresses | V-me: downloaded, matched |
 | Georgia archive at WWALS [S16] | Daily files since 2026-01-02 [V-2] | Running | Ask permission | Not used: see below |
-| 40 CFR part 127 [S6] | eCFR API, XML | 2026-12-17 | Public | V-me |
 
-**Access limits.** The nonprofit archive's robots.txt names two Claude crawlers; its index was loaded once today in the same batch as robots.txt, then nothing more, and no file was taken. The existing national map's robots.txt names AI crawlers; the site was not opened today. AP and WTOP name automated readers and were not opened [V-R]. Tennessee's viewer and a Washington page return 403; California's map service shows a bot check [V-1]. EPA's extension memos do not extract as text [V-2]. None was worked around.
+**Access limits.** The nonprofit archive's robots.txt names two Claude crawlers; its index was loaded once today in the same batch as robots.txt, and nothing was taken. The existing national map's robots.txt names AI crawlers; the site was not opened today. AP and WTOP name automated readers and were not opened [V-R]. Tennessee's viewer and a Washington page return 403; California's map service shows a bot check [V-1]. EPA's extension memos do not extract as text [V-2]. None was worked around.
 
 ## 8. Competitive analysis
 
@@ -118,8 +115,7 @@ All inferred; nobody has asked.
 |---|---|---|
 | EPA ECHO file and deadline page [S1, S4] | The national schema; which states may wait | Event counts per waiting state; any comparison with state records |
 | National Sewer Spills, independent [S23] | Map and filters over EPA's file only; says absent states report through their own programmes [V-R, one homepage load]. Today's search snippet still gives data through 8 December [V-me, snippet] | State sources; comparison. Could add them quickly [SPEC] |
-| State portals; Georgia's weekly story map [S15, V-me] | One state each | Cross-source checks |
-| WWALS archive [S16, V-2] | Georgia history | Matching with EPA |
+| State portals; Georgia's weekly story map [S15, V-me]; WWALS archive [S16, V-2] | One state each | Cross-source checks |
 | SkyTruth and Tampa Bay Florida parsers [S25, S26] | Florida notices; no pushes since September 2026 and November 2025 [V-me] | Other states |
 | enviolations, one developer [S24] | 74 connectors including North Carolina overflows; no stars, no push since 2026-04-27 [V-me] | Other states, EPA schema, any audit |
 | Student pipeline; cso-insight; CBS News repository [S27, S28, S37, V-1] | EPA file to a sheet; Massachusetts quality checks; outfall locations | Cross-state work |
@@ -127,7 +123,7 @@ All inferred; nobody has asked.
 | Academic work | Single-city or single-state studies; four OpenAlex queries today found no multi-state U.S. event dataset [V-me] | The comparison |
 | Commercial sensor vendors | Sold to utilities [V-1, not opened] | Public records |
 | Britain: Top of the Poops, sewagemap.co.uk [S29, V-1, V-2] | National maps on mandated uniform monitor data; at least seven British repositories pushed since mid-November against no cross-state U.S. one [V-me, GitHub search] | Not transferable until U.S. data are uniform |
-| Near-miss: Houston hackathon project, 2026-12-12 [S33, V-me, description only] | One city's consent-decree promises | Everything else |
+| Near-miss: Houston hackathon project, 2026-12-12 [S33, V-me, description only] | One city's promised sewer fixes | Everything else |
 
 ## 9. Differentiation
 
@@ -135,11 +131,11 @@ The federal-file map exists and the gap is disclosed, so neither is the contribu
 
 Why nobody has done it: local groups need one state; EPA does not audit states in public; national users know totals cannot be summed; and until 2025 the federal file held almost nothing to compare [INF].
 
-What stops others next month: nothing technical. The map's builder, a newsroom or EPA could do this in weeks [SPEC]. There is no moat; the value is in being first, careful and reproducible.
+What stops others next month: nothing. The map's builder, a newsroom or EPA could do this in weeks [SPEC]. The only value is in being first, careful and reproducible.
 
 ## 10. Technical feasibility
 
-**Architecture.** One Python module per source with a declared contract (expected columns, row-count band, date range). Raw files stored with hash and retrieval time. Normalised tables in Parquet, queried with DuckDB. A matcher producing candidate pairs and reasons. A static site and release files built by a scheduled job. No server, no database service. The replication ran all seven state parsers in about ten seconds with the standard library [S22, V-R].
+**Architecture.** One Python module per source with a declared contract (expected columns, row-count band, date range). Raw files stored with hash and retrieval time. Normalised tables in Parquet, queried with DuckDB. A matcher that outputs candidate pairs and reasons. A static site and release files built by a scheduled job; no server. The replication ran all seven state parsers in about ten seconds [S22, V-R].
 
 **Hard parts.**
 
@@ -148,7 +144,7 @@ What stops others next month: nothing technical. The map's builder, a newsroom o
 3. Matching under uncertainty: a tolerance of one day (EPA's Potomac versions differ by exactly five hours, consistent with a time-zone shift [V-me, INF]); a lag cut-off (Georgia events reach EPA a median of 4 days after they start, 27 days at the 90th percentile [V-me]); manual review of what is left.
 4. Silent upstream change: rebuilt layers, new header layouts, files named a year ahead of their contents [S22, V-R].
 
-**Validation.** Reproduce any totals a state publishes itself (Massachusetts and California annual reports, both [SRO]); hand-check every unmatched Georgia row in a test window and a sample of matched ones; sweep tolerances and report how rates move; re-run on a second snapshot; give the state and EPA the draft before publication and print their reply.
+**Validation.** Reproduce totals that states publish themselves (Massachusetts and California annual reports, both [SRO]); hand-check every unmatched Georgia row in a test window and a sample of matched ones; sweep tolerances; re-run on a second snapshot; give the state and EPA the draft before publication and print their replies.
 
 **Today's test.** Georgia start dates 2026-11-18 to 2026-12-10, two state snapshots: 27 of 32 state permit-days appear in EPA's file within a day, and 29 of 44 EPA permit-days appear in the state's list. The unmatched EPA rows sit at seven permits and are not explained by type, receiving water or lag [V-me]. The second reviewer's 25 of 50 included the newest week, where EPA lags. Three weeks of data is a lead, not a finding.
 
@@ -170,24 +166,22 @@ A venue: NICAR 2027, 11 to 14 March in Denver, lists a session on public-interes
 
 ## 12. Public demonstration
 
-- **Launch finding.** "State-run reporting systems deliver sewage spills to EPA's national file without their size": 19 of 1,433 events, against 4,271 of 4,406 through EPA's own tool; Georgia none of 1,357, while Georgia's own list gives a quantity for 47 of 61 rows [V-me].
+- **Launch finding.** Spills reported through state-run systems reach EPA's national file without their size: 19 of 1,433 events against 4,271 of 4,406 through EPA's own tool; Georgia none of 1,357, while Georgia's own list gives a quantity for 47 of 61 rows [V-me].
 - **Visual.** "One spill, three records": the Potomac table.
 - **Lookup.** Choose a state: what EPA holds, what the state publishes, the state's deadline, and whether the two agree.
 - **Caveats on every view.** Reports, not measured spills. Absence from EPA's file is permitted until each state's deadline. EPA's data dictionary requires a rate when no volume is entered [S2 metadata, V-me], but that may bind only EPA's own tool [INF], and the blank fields may be a mapping not yet built [SPEC]. States are never ranked.
 
 ## 13. Impact measurement
 
-| When | Leading | Lagging |
-|---|---|---|
-| 3 months after release | Two named professionals have used or corrected it; seven of seven collectors running | One public citation or agency reply |
-| 6 months | Each newly sharing state reconciled within 30 days | Three citations or reuses; or one data fix (Georgia volumes appear in EPA's file) |
-| 12 months | Five named users | One request to keep it going, which is the trigger for a maintained file. Otherwise sunset |
+- **3 months after release.** Leading: two named professionals have used or corrected it; seven of seven collectors running. Lagging: one public citation or agency reply.
+- **6 months.** Leading: each newly sharing state reconciled within 30 days. Lagging: three citations or reuses, or one data fix (Georgia volumes appear in EPA's file).
+- **12 months.** Leading: five named users. Lagging: one request to keep it going, which is the trigger for a maintained file; otherwise sunset.
 
 ## 14. Failure conditions
 
 - The 48-hour test fails (section 17), judged by 2027-02-15: publish the notebook and stop.
 - The Georgia size finding proves to be an artefact of EPA's download and no other field-level difference is found: stop at the status table.
-- By 2027-03-01 EPA's file holds more than 100 Texas or California events, or the existing map adds state sources with a comparison: release what exists and stop.
+- Before release, EPA, the existing map or a newsroom publishes a state-against-federal comparison with field completeness: publish what exists as a cross-check and stop. (Texas or California rows arriving in EPA's file would retire the third headline in section 18 but feed the reconciliation.)
 - More than two of seven collectors break within 60 days and need over six hours: freeze as a one-off.
 - No citation, reply or reuse by 2027-06-30: archive, keep the quarterly job only. No named user by 2027-12-21: stop.
 - A finding is read as an accusation and wording cannot fix it: withdraw that table.
@@ -195,16 +189,16 @@ A venue: NICAR 2027, 11 to 14 March in Denver, lists a session on public-interes
 ## 15. Verified facts, reasonable inferences, speculation
 
 **Verified today.**
-- EPA's file dated 2026-12-21: 7,110 rows, 6,093 current events, 710 permits, 24 jurisdictions; 1,818 events start in 2025 and 3,360 in 2026; five jurisdictions hold 79.7 percent. Since the 2026-12-17 file: 31 more events, no new jurisdiction [S2, S3].
+- EPA's file dated 2026-12-21: 7,110 rows, 6,093 current events, 710 permits, 24 jurisdictions; 1,818 events start in 2025 and 3,360 in 2026; five jurisdictions hold 79.7 percent; 31 more events than the 2026-12-17 file and no new jurisdiction [S2, S3].
 - Seven portal states hold 4 of the 2025 events (all Texas) and 35 in all years [S2].
 - Completeness by route, the Georgia match, the Potomac records and the state file checks, as given above.
 - 40 CFR part 127 lists discharge volume as a data element and sets the 40-day transfer and the 2028 cap [S6].
-- A Federal Register notice of 2026-10-29 approves Maryland's and Connecticut's agencies, among others, to receive NPDES reports through EPA's NeT tool [S14].
+- A Federal Register notice of 2026-10-29 approves agencies including Maryland's and Connecticut's to receive NPDES reports through EPA's NeT tool [S14].
 
-**Verified by earlier analysts (2026-12-18).** About 12,800 de-duplicated state records for 2025 in seven states holding 34.9 percent of U.S. population; a three-state ratio of 3.28 for 2025, 1.72 for January to August 2026 and 2.5 at 1,000 gallons or more; per-capita rates from 2.5 to 36.2 per 100,000 [S22, V-R].
+**Verified by the replication (2026-12-18).** About 12,800 de-duplicated state records for 2025 in seven states with 34.9 percent of U.S. population; a three-state ratio of 3.28 for 2025, 1.72 for January to August 2026 and 2.5 at 1,000 gallons or more; per-capita rates from 2.5 to 36.2 per 100,000 [S22].
 
 **Inferences.**
-- Maryland and Connecticut events may reach EPA's file before 2028 through EPA's tool, from the October notice; the notice does not name the overflow report.
+- Maryland and Connecticut events may reach EPA's file before 2028 through EPA's tool; the October notice does not name the overflow report.
 - Reconciliation gains value as states start sharing.
 - Massachusetts is absent from the extension list because EPA runs its programme (background knowledge, not checked today).
 - Demand is weak: no ask found, and every hand-built effort is single-state.
@@ -228,7 +222,7 @@ A venue: NICAR 2027, 11 to 14 March in Denver, lists a session on public-interes
 **Assumption.** That a named professional will act on a reconciliation produced by an unaffiliated developer. The technical half is partly tested; demand is not tested at all.
 
 - **Hours 0 to 4.** Pull both EPA zips, Georgia's list, the Maryland table; re-run the replication scripts; freeze hashes.
-- **Hours 4 to 10.** Georgia: match with a seven-day lag cut-off; review every unmatched row on both sides by hand (about 20); tabulate completeness by route; look for Georgia volumes in a second public EPA service to rule out a download artefact.
+- **Hours 4 to 10.** Georgia: match with a seven-day lag cut-off; review each unmatched row on both sides by hand (about 20); tabulate completeness by route; look for Georgia volumes in a second public EPA service to rule out a download artefact.
 - **Hours 10 to 14.** Status table for the 34 extension states; the Potomac box.
 - **Hours 14 to 16.** A two-page note with CSVs, method and caveats.
 - **Then** the developer would write, one at a time, to the five roles in section 11.
@@ -254,13 +248,13 @@ None may say or imply under-reporting or non-compliance.
 2. Will you write to agency staff and reporters yourself and offer a right of reply? Without that, this stops at the 48-hour test.
 3. Will you ask the Georgia nonprofit for permission to use its archive?
 4. Are you comfortable publishing a descriptive finding about a named state agency's data?
-5. Would you file public-records requests? That would change the scope and the timeline.
+5. Would you file public-records requests? That changes the scope and the timeline.
 6. Can you give four hours a quarter until December 2028?
 7. Can the first 16 hours happen in January, so a release can meet the 10 March 2027 anniversary?
 
 ## Source key and method note
 
-Today's figures were computed with short Python scripts (standard library, run with `-I`) on files downloaded today; the scripts are not stored in this repository. Method: EPA events are rows with the current-version flag; jurisdiction is the permit prefix; route is `electronic_submission_type_code` (ES1 EPA tool, ES2 state system); anticipated-bypass notices are excluded from completeness; Georgia matching is on permit and start date within one day.
+Today's figures come from short Python scripts (standard library, run with `-I`) on files downloaded today; the scripts are not stored in this repository. Method: EPA events are rows with the current-version flag; jurisdiction is the permit prefix; route is `electronic_submission_type_code` (ES1 EPA tool, ES2 state system); anticipated-bypass notices are excluded from completeness; Georgia matching is on permit and start date within one day.
 
 - S1 https://echo.epa.gov/tools/data-downloads/sewer-overflow-download-summary
 - S2 https://echo.epa.gov/files/echodownloads/current_sewer_overflow_and_collection_systems_tables.zip
@@ -293,6 +287,6 @@ Today's figures were computed with short Python scripts (standard library, run w
 - S29 https://top-of-the-poops.org/ and https://www.sewagemap.co.uk/
 - S30 https://schedules.ire.org/nicar-2027/nicar-2027-schedule.json
 - S33 https://github.com/Blindspot-Hackathon/Blindspot-Hackathon
-- S36 https://doi.org/10.1289/ehp14213 (found through https://api.openalex.org/works)
+- S36 https://doi.org/10.1289/ehp14213
 - S37 https://github.com/cbs-news-data/combined-sewer-overflows
 - Earlier reviews in this repository: `03-kill-screen/K10-sewage-overflow-record.md`, `03-kill-screen/K10-second-opinion.md`
