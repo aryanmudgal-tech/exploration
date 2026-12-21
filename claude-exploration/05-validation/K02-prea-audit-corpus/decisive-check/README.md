@@ -17,7 +17,7 @@ Labels: **VERIFIED** means read or computed on 2026-12-21, with the source key i
 
 ## The question
 
-Every PREA audit report has a table in which the auditor states how many sexual abuse allegations the facility received in the 12 months before the audit. Under 28 CFR 115.89 the agency that runs the facility must also publish aggregated figures every year. If the two disagree badly, a dataset built from the audit reports would be spreading bad numbers. If they agree, the counts are usable. It had not been checked in this repository: the parent folder's README (section 11) lists it as not done.
+Every PREA audit report has a table in which the auditor states how many sexual abuse allegations the facility received in the 12 months before the audit. Under 28 CFR 115.89 the agency that runs the facility must also publish aggregated figures every year (rule cited in `../README.md`, opened there on 2026-12-18). If the two disagree badly, a dataset built from the audit reports would be spreading bad numbers. If they agree, the counts are usable. It had not been checked in this repository: the parent folder's README (section 11) lists it as not done.
 
 ## How "agree" was judged, and when each rule was fixed
 
@@ -29,7 +29,7 @@ Fixed before any result was seen:
 - Every other audit goes to a second test: does its figure lie between the agency's figures for the two years it straddles?
 - Each result is set beside what would be expected if the audit had simply counted the agency's own records over its own 12 months. This "different months only" benchmark is calculated exactly, not simulated.
 
-**Not fixed beforehand.** I had set no number for "broadly agree" when Illinois and Georgia were compared. That is a weakness. To repair it I added a third state as a fresh test and wrote the mark down first, at 22:39:47 UTC, before requesting any South Carolina audit report. (South Carolina's own 2023 report had been opened by then, because that is how the state was found.) The mark was: at least half of the pairs within 25 percent or within one allegation, and the summed counts within 15 percent. Failing it was to be reported as a contradiction.
+**Not fixed beforehand.** I had set no number for "broadly agree" when Illinois and Georgia were compared. That is a weakness. To repair it I added a third state as a fresh test and wrote the mark down first, at 22:39:47 UTC, before requesting any South Carolina audit report. (South Carolina's own 2023 report had been opened by then, because that is how the state was found.) The mark was: at least half of the pairs within 25 percent or within one allegation, and the summed counts within 15 percent. Fewer than half, or totals more than 25 percent apart, was to be reported as a contradiction, and anything in between as mixed.
 
 ## Which states could be compared
 
@@ -91,7 +91,7 @@ All VERIFIED. Only the first three states match the audit form closely enough fo
 | South Carolina | 15 | 3 | 4 | 7 | 4 | 4 | 6 | 11 | 108 | 119 (-9.2%) |
 | *Georgia, private and county prisons (not in the total above)* | 11 | 5 | 5 | 7 | 0 | 4 | 8 | 9 | 40 | 46 (-13.0%) |
 
-Direction. The audit figure is higher in 24 of the 75 pairs, lower in 31 and equal in 20. Among the 13 pairs more than half apart it is higher in 10 and lower in 3; in 2 of the 13 the agency shows zero. The largest gap among the 13 is seven allegations. The mean gap over all 75 pairs is 1.9 allegations; the different months alone would give 0.9. Fifteen of the 75 pairs lie outside what the different months alone allow, where at most about four would be expected.
+Direction. The audit figure is higher in 24 of the 75 pairs, lower in 31 and equal in 20. Among the 13 pairs more than half apart it is higher in 10 and lower in 3; in 2 of the 13 the agency shows zero. The largest gap among the 13 is seven allegations; the largest of all is ten, at two prisons where the agency shows 47 and 37. The mean gap over all 75 pairs is 1.9 allegations; the different months alone would give 0.9. Fifteen of the 75 pairs lie outside what the different months alone allow, where at most about four would be expected.
 
 The correlation is 0.97, but that partly reflects prison size: large prisons have more allegations in both records. Tests 3 and 4 below deal with that.
 
@@ -121,7 +121,7 @@ In 70 comparisons the agency's figure for an adjoining year differed from the ma
 
 Staff-on-inmate counts match less often than inmate-on-inmate counts, although the totals are close. The numbers per prison are small, and 9 of the 26 large gaps are cases where the agency shows zero.
 
-Pennsylvania's totals are 3.7 percent apart, but 13 of its 15 pairs lie outside what the different months alone allow. The agency's way of counting types rather than reports is a likely reason (INFERENCE). One of its three largest gaps is a repeated table, described below.
+Pennsylvania's totals are 3.7 percent apart, but 13 of its 15 pairs lie outside what the different months alone allow. The agency's way of counting types rather than reports may be part of the reason (INFERENCE), but it cannot explain the three pairs more than half apart, where the audit figure is the higher one. One of those three is a repeated table, described below. Split by who is accused, Pennsylvania's inmate-on-inmate counts match poorly: 5 of 15 within 25 percent, with the audits 12 percent higher in total (698 against 622).
 
 ### 6. Audits that straddle two years
 
@@ -171,7 +171,7 @@ Probably not, and this matters for what the answer means.
 
 What changes around it (all INFERENCE from the results above):
 
-1. **The allegation counts are fit to publish**, described as what the audit report states and with the 12-month window shown. They are the right size, follow the right year and lean only slightly low overall.
+1. **The allegation counts are fit to publish**, described as what the audit report states and with the 12-month window shown. They are about the right size, usually follow the right year and lean only slightly low overall.
 2. **A headline saying that audit counts do not match agency counts is ruled out** by this evidence.
 3. **"One in seven reports has a table that does not add up" stays true but means less.** It should not be used to suggest that the totals are unreliable.
 4. **A stated zero can usually be taken as zero or one for a state prison.** The deep dive's figure of 62 percent zeros is for facilities holding 1 to 50 people. This check did not reach facilities of that kind.
@@ -183,7 +183,7 @@ Suggested wording: "Nearly every PREA audit report in the eight groups studied l
 
 ## Limits
 
-- **Narrow coverage.** The clean test covers state-run prisons in three states. Jails, lockups, juvenile and community facilities and federal prisons were not tested. The pairs are every audit that qualified, not a random sample of the country.
+- **Narrow coverage.** The clean test covers state-run prisons in three states. Jails, lockups, juvenile and community facilities and federal prisons were not tested. The pairs are every audit that qualified and had a report on disk, not a random sample of the country.
 - **Little overlap with the launch finding's own sample.** Of its eight groups, only New York prisons appear here, with four fair pairs. This check is about the same table in the same kind of report, not the same reports.
 - **Few auditors.** Six lead auditors stand behind the 75 main pairs, and in two of the three states one person led every audit compared. The result may partly reflect how those people work. Fifteen stand behind all 105 pairs.
 - **The pass mark came late.** It was set after two of the three main states had been seen.
@@ -255,7 +255,7 @@ python3 -I scripts/07_questionnaire_figures.py WORK/pairs.json WORK/parsed.jsonl
 Two inputs are not in the repository because they hold facility names.
 
 - **The crosswalk** (`WORK/crosswalk.csv`) has the columns state, audit_number, onsite_start, onsite_end, operator (`own` or `contract`), agency_keys and facility_name. To rebuild it, take the completed audits of type Prison from the directory's CSV export and match each facility name to its row in `WORK/agency.json`. Most match once words such as "Correctional Center" are dropped; a few dozen have to be matched by hand. Where one audit covers two agency rows, join them with `+`. Leave out audits that cover only part of an agency row.
-- **The five typed tables** for the scanned reports go in `WORK/PA/ocr_YYYY_ii.txt`, `WORK/PA/ocr_YYYY_si.txt` and `WORK/SC/typed_YYYY_TYPE.txt`: a heading line, one line per prison (name, then the numbers), and the printed totals line last.
+- **The typed tables** for the five scanned reports go in `WORK/PA/ocr_YYYY_ii.txt`, `WORK/PA/ocr_YYYY_si.txt` and `WORK/SC/typed_YYYY_TYPE.txt`: a heading line, one line per prison (name, then the numbers), and the printed totals line last.
 
 The directory and the agencies' pages change, so later counts may differ.
 
